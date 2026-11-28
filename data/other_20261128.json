@@ -3,6 +3,168 @@
     "source": "Web",
     "date": "2026-11-28",
     "time": null,
+    "organization": "media-innovation.jp",
+    "identifier": "不正アクセス",
+    "title": "ミンカブに 不正アクセス 、資産管理サービス「アセプラ」口座連携情報など約 ... - Media Innovation",
+    "url": "https://media-innovation.jp/article/2026/11/28/144084.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "yasashii.asahi.com",
+    "identifier": "不正アクセス",
+    "title": "文部科学省のシステムに 不正アクセス 、個人情報などが流出した可能性があります",
+    "url": "https://yasashii.asahi.com/articles/article_0018857.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "niikei.jp",
+    "identifier": "不正アクセス",
+    "title": "【顧客の個人情報漏えいなし】東北電力フロンティア、外部メール配信サービスへの 不正アクセス ...",
+    "url": "https://www.niikei.jp/2085875/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "techno-edge.net",
+    "identifier": "不正アクセス",
+    "title": "GMOペパボのロリポップで51万件超の情報漏えい、パスワード約10万件を平文保存",
+    "url": "https://www.techno-edge.net/article/2026/11/28/5842.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "venture-solution.jp",
+    "identifier": "不正アクセス",
+    "title": "三井不動産の三井ショッピングパークアプリで 不正アクセス 約311万9千人分の会員情報漏えい",
+    "url": "https://venture-solution.jp/security/cs-119097/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "本人確認画像漏えいは４６２人分 マネックス証券、見舞金５千円 - 東京新聞",
+    "url": "https://www.tokyo-np.co.jp/article/531176"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "マネックス証券で112万件超のメール漏えいを確認、免許証などの書類画像も462人分 …",
+    "url": "https://news.yahoo.co.jp/articles/8a154d35757687d7dbfcbd7f14bde669aa96b7ce"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "【速報】成田空港 搭乗手続き システム に不具合 “サイバー攻撃”の可能性も含め調査 手動対応に ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3119428"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "システム障害",
+    "title": "成田空港 システム障害 は午後6時半頃に復旧 搭乗手続きは一時的に手動に切り替えて対応 原因調査中",
+    "url": "https://news.infoseek.co.jp/article/tbs_3119465/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "成田空港 システム障害 は午後6時半頃に復旧 搭乗手続きは一時的に手動に ... - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3119465"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "セキュリティ対策から始めるDX認定！AI時代のサイバーリスク徹底防衛セミナー ～会社を守り",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000094_000165015/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "サイバー攻撃手口共有――鹿児島県警、官民連携緊急会議（南日本新聞） - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/amp/article/minaminippon/region/minaminippon-20261127204101"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "ランサムウェア",
+    "title": "サイバー攻撃の“予兆”はダークウェブに…個人情報5億件超漏えいとインフラ停止の危機 “全通信 ...",
+    "url": "https://article.auone.jp/f708337d-c685-4823-918e-ec6f4a1efd88"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "limo.media",
+    "identifier": "不正アクセス",
+    "title": "ヤマダデンキのリフォーム管理システムに 不正アクセス 、最大「350万件」に影響の可能性。マイ ...",
+    "url": "https://limo.media/articles/photo/147376"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "ZOZO、最大594万人分の情報流出の恐れ 不正アクセス で - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC281GK0Y6A121C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "tokyonewsmedia.com",
+    "identifier": "不正アクセス",
+    "title": "日経IDの個人情報539万9986件が漏えい 外部サービス「KARTE」 不正アクセス で大手各社に波及",
+    "url": "https://tokyonewsmedia.com/archives/31052"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "不正アクセス",
+    "title": "GMOペパボ、ロリポップ！など4サービスで51万件漏えいか 11万件超のパスワードを平文保存",
+    "url": "https://finance.biggo.jp/news/1e320433-f41d-4fca-8603-a8424a0b84f3"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "venture-solution.jp",
+    "identifier": "不正アクセス",
+    "title": "パーソルキャリア「doda」の求職者情報61万件超が漏えい 委託先への 不正アクセス で",
+    "url": "https://venture-solution.jp/security/cs-119098/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
     "organization": "news.yahoo.co.jp",
     "identifier": "不正アクセス",
     "title": "日経新聞、顧客情報約540万件漏えい（共同通信） - Yahoo!ニュース",

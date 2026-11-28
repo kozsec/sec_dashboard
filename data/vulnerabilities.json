@@ -29,11 +29,11 @@
     "product": null,
     "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01212,
+    "epss_current": 0.05461,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/27",
-    "last_update": "2026/11/27"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-103406",
@@ -53,11 +53,11 @@
     "product": null,
     "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.27157,
+    "epss_current": 0.6275,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/23",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-134624",
@@ -65,11 +65,11 @@
     "product": null,
     "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01793,
+    "epss_current": 0.0186,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/11/23",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-129448",
@@ -149,11 +149,11 @@
     "product": null,
     "title": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.18881,
+    "epss_current": 0.37584,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-90436",
@@ -749,11 +749,11 @@
     "product": null,
     "title": "Fortinet FortiMail Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01473,
+    "epss_current": 0.15652,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/10/01",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-76504",
@@ -1001,11 +1001,11 @@
     "product": null,
     "title": "ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00924,
+    "epss_current": 0.01317,
     "cvss": 9.9,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/09/11",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-42016",
@@ -1097,11 +1097,11 @@
     "product": null,
     "title": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
     "kev": "あり",
-    "epss_current": 0.12474,
+    "epss_current": 0.12975,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/09/09",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-75650",
@@ -1517,11 +1517,11 @@
     "product": "Metabase",
     "title": "Metabase SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.19379,
+    "epss_current": 0.98208,
     "cvss": 10.0,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/08/11",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/28"
   },
   {
     "cve": "CVE-2026-8037",
