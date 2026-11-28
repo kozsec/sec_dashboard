@@ -3,6 +3,159 @@
     "source": "Web",
     "date": "2026-11-28",
     "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "不正アクセス",
+    "title": "マネックス証券、本人確認書類の画像が漏えい 対象者に現金5000円などでお詫びへ",
+    "url": "https://japan.cnet.com/article/35255516/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "okinawatimes.co.jp",
+    "identifier": "情報漏えい",
+    "title": "総事局 情報漏えい か 不正アクセス メール6万8091件 | 沖縄タイムス＋プラス",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1976773"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "webun.jp",
+    "identifier": "不正アクセス",
+    "title": "スパコン機能不全で再開未定 「富岳」 不正アクセス 、研究に影響懸念 - 北日本新聞",
+    "url": "https://webun.jp/articles/-/1137870"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "不正アクセス",
+    "title": "不正アクセス 対策 防御の穴 減らそう ２段階認証やサーバー更新を - 中日新聞",
+    "url": "https://www.chunichi.co.jp/article/1346219?rct=fukui"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "不正アクセス",
+    "title": "不正アクセス 対策 防御の穴 減らそう ２段階認証やサーバー更新を - 47NEWS",
+    "url": "https://www.47news.jp/15301986.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "システム障害",
+    "title": "県警メール１１０番で一時 システム障害 聴覚障害者ら向け、復旧 - 福井新聞",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2758849"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "サイバー攻撃",
+    "title": "米空軍のクラウドに サイバー攻撃 、戦術・兵站のデータを危険にさらす恐れ ロイター報道（写真 ...",
+    "url": "https://www.sankei.com/article/20261128-KLNK2QTHLFMMJJB67EVL2YXC4E/photo/UTIKY4L3ONPWHFBA5NID2A2DT4/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "webun.jp",
+    "identifier": "サイバー攻撃",
+    "title": "日々アレコレ加速する サイバー攻撃 ／社会部 柳田 伍絵 - 北日本新聞",
+    "url": "https://webun.jp/articles/-/1137794"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "相次ぐ サイバー攻撃 個人情報流出の慰謝料はいくらが妥当？ エコノミスト末廣徹氏と考えるAI普及 ...",
+    "url": "https://www.tokyo-np.co.jp/article/531129"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "サイバー攻撃の“予兆”はダークウェブに…個人 情報 5億件超 漏えい とインフラ停止の危機 “全通信 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/gallery/3119478"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "digitaltoday.co.kr",
+    "identifier": "不正アクセス",
+    "title": "米空軍の内部クラウド「Cloud One」に 不正 侵入、AI利用の有無は不明",
+    "url": "https://www.digitaltoday.co.kr/jp/view/132015/hackers-breach-us-air-force-cloud-one-platform-ai-use-unconfirmed"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "minpo.jp",
+    "identifier": "不正アクセス",
+    "title": "日経５４０万件情報漏えい カルテ 不正アクセス | 福島民報デジタル",
+    "url": "https://www.minpo.jp/articles/-/285787"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "フィジカルAIへの サイバー攻撃 リスクは…横浜国立大・吉岡克成教授が語る「実害が出る前に対策 ...",
+    "url": "https://www.tokyo-np.co.jp/article/531379"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "373news.com",
+    "identifier": "サイバー攻撃",
+    "title": "英政府に サイバー攻撃 雇用・年金省 | 国内海外のニュース | 南日本新聞デジタル",
+    "url": "https://373news.com/news/national/detail/2026112901000141/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "nishinippon.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "英政府に サイバー攻撃 雇用・年金省 - 西日本新聞",
+    "url": "https://www.nishinippon.co.jp/item/1565789/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "kyoto-np.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "英政府に サイバー攻撃 - 京都新聞",
+    "url": "https://www.kyoto-np.co.jp/articles/-/1835031"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "英政府に サイバー攻撃 雇用・年金省|47NEWS（よんななニュース）",
+    "url": "https://www.47news.jp/15302165.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-28",
+    "time": null,
     "organization": "media-innovation.jp",
     "identifier": "不正アクセス",
     "title": "ミンカブに 不正アクセス 、資産管理サービス「アセプラ」口座連携情報など約 ... - Media Innovation",
