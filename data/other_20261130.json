@@ -1,0 +1,83 @@
+[
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.mynavi.jp",
+    "identifier": "サイバー攻撃",
+    "title": "Check Pointの管理サーバを狙う サイバー攻撃 、世界22組織以上が被害 - マイナビニュース",
+    "url": "https://news.mynavi.jp/techplus/article/20261130-5414165/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.dellows.jp",
+    "identifier": "ランサムウェア",
+    "title": "サイバー攻撃への備えとパッチ運用を解説するセミナー開催 | Dellows News（デロウズニュース）",
+    "url": "https://news.dellows.jp/1413901/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.mynavi.jp",
+    "identifier": "ランサムウェア",
+    "title": "88%ものセキュリティ責任者が求めるベンダーとツールの統合。その実現を妨げる要因とは",
+    "url": "https://news.mynavi.jp/techplus/kikaku/20261130-5414884/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "dosyahaber.com",
+    "identifier": "システム障害",
+    "title": "AI時代の緊急パッチ対応、米国相次ぐ 障害 から見えた企業の課題 - Dosya Haber",
+    "url": "https://dosyahaber.com/post/ja-968a5a2c-17537384586111"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "GMOが 不正アクセス 被害の会見 - 日経クロステック（xTECH）",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800012/111700348/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "innovatopia.jp",
+    "identifier": "不正アクセス",
+    "title": "NHK文化センターに 不正アクセス 、約121万人分の個人情報が漏えいか 口座・カード情報は含まれず",
+    "url": "https://innovatopia.jp/cyber-security/cyber-security-news/121834/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": "不正アクセス",
+    "title": "NHK文化センターのサイトが 不正アクセス 被害 約121万人分の個人情報が漏えいか",
+    "url": "https://cybersecurity-jp.com/news/119120"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "情報 流出リスクを大幅に減らす「不便なアナログ化」のすすめ 守るべき 情報 を安全な場所に隔離 ...",
+    "url": "https://news.yahoo.co.jp/articles/9cd2acb3a63339677da81130bd584f66d37d0871/images/000"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "楽天G債に逆風、起債見送りと不正アクセス問題で CDS保証料率上昇 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOFL272J40X21C26A1000000/"
+  }
+]
