@@ -3,6 +3,141 @@
     "source": "Web",
     "date": "2026-11-30",
     "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "IIJ、メアドやパスワード最大30万件漏洩 システムに 不正アクセス - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC306FZ0Q6A131C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "shimotsuke.co.jp",
+    "identifier": "不正アクセス",
+    "title": "茂木町もメールアドレス漏えい アララ 不正アクセス 問題 - 下野新聞",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1468943"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "不正アクセス",
+    "title": "AIRDOが利用客のメールアドレス流出を謝罪 外部システムに 不正アクセス ANA完全子会社化は ...",
+    "url": "https://newsdig.tbs.co.jp/articles/hbc/3122412?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "三菱ＵＦＪ銀行、顧客を識別する管理番号約５万件が漏えいの可能性…氏名や ... - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/113bb81d1eda374a6cd764d64456cf8564ee275e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "vietnam.vn",
+    "identifier": "情報漏洩",
+    "title": "HIV感染者に関する 情報漏洩 がもたらす影響。 - Vietnam.vn",
+    "url": "https://www.vietnam.vn/ja/he-luy-tu-lo-thong-tin-nguoi-nhiem-hiv"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "hongkong-bs.com",
+    "identifier": "情報漏洩",
+    "title": "香港のデータ 漏洩 が48％急増、11月の主な被害まとめ",
+    "url": "https://hongkong-bs.com/topics/2026113002/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "通販サイトから個人 情報 が 漏洩 ユーザーの女性に不審メール 今すぐにやるべきことは？【専門家が ...",
+    "url": "https://news.yahoo.co.jp/articles/9676b633b53d23d973dbefc0cbb88d79717e31e2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "情報漏洩",
+    "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード 情報 が ...",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "traicy.com",
+    "identifier": "不正アクセス",
+    "title": "フォートラベル、メール配信サービスへの 不正アクセス で会員情報流出 - TRAICY（トライシー）",
+    "url": "https://www.traicy.com/?p=392198"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "x.com",
+    "identifier": "情報漏えい",
+    "title": "NHKニュース on X: \"武蔵野大学 不正アクセスで8200人余の個人 情報漏えい https://t.co/ns6HPyI4ho ...",
+    "url": "https://x.com/nhk_news/status/2127283246308446713"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "学生主体で サイバー攻撃 監視 金沢工業大とシスコシステムズ日本法人が来春試行 - 47NEWS",
+    "url": "https://www.47news.jp/15309932.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "学生主体で サイバー攻撃 監視 金沢工業大とシスコシステムズ日本法人が来春試行 - 中日新聞",
+    "url": "https://www.chunichi.co.jp/article/1346994"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.lavx.hu",
+    "identifier": "サイバー攻撃",
+    "title": "日本企業、 サイバー攻撃 の急増の打撃を受ける - LavX News",
+    "url": "https://news.lavx.hu/ja/article/nippon-kigyo-saiba-kogeki-no-kyuzo-no-dageki-o-ukeru"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "shinmai.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【 サイバー攻撃 】個人情報、闇サイトで売買 「攻撃前提にした対策を」 - 信濃毎日新聞",
+    "url": "https://www.shinmai.co.jp/news/article/gfkn2026113001000321"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "ＡＩ サイバー攻撃 から顧客守れ…中小企業も危機感 見えてきた壁とは - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/society/ctb67d9fe76a2049d3b4f2c1b64e7cb119"
+  },
+  {
+    "source": "Web",
+    "date": "2026-11-30",
+    "time": null,
     "organization": "sankei.com",
     "identifier": "サイバー攻撃",
     "title": "AIの サイバー攻撃 が侵入した先には、すでに\"罠\"（デセプション）が仕掛けてあった。",

@@ -29,11 +29,11 @@
     "product": null,
     "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
     "kev": "あり",
-    "epss_current": 0.05461,
+    "epss_current": 0.05483,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/27",
-    "last_update": "2026/11/28"
+    "last_update": "2026/11/30"
   },
   {
     "cve": "CVE-2026-103406",
@@ -161,11 +161,11 @@
     "product": null,
     "title": "Apache Axis Unsafe Reflection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02695,
+    "epss_current": 0.06551,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/30"
   },
   {
     "cve": "CVE-2026-115731",
@@ -413,11 +413,11 @@
     "product": null,
     "title": "Linux Kernel Missing Initialization of a Variable Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02959,
+    "epss_current": 0.23562,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/10/28",
-    "last_update": "2026/11/25"
+    "last_update": "2026/11/30"
   },
   {
     "cve": "CVE-2026-48356",
@@ -2069,11 +2069,11 @@
     "product": "Chromium V8",
     "title": "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00974,
+    "epss_current": 0.01077,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/06/09",
-    "last_update": "2026/11/27"
+    "last_update": "2026/11/30"
   },
   {
     "cve": "CVE-2026-7473",
