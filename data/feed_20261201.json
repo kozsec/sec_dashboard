@@ -1,0 +1,47 @@
+[
+  {
+    "source": "公的機関",
+    "date": "2026-12-01",
+    "time": "13:20",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260036.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-01",
+    "time": "07:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+    "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-01",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月1日 2027年度未踏ターゲット事業(量子コンピューティング技術を活用したソフトウェア開発分野)の公募を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/target/2027-quantum/koubo.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-01",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月1日 2027年度未踏ターゲット事業(リザバーコンピューティング技術を活用したソフトウェア開発分野)の公募を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/target/2027-reservoir/koubo.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-01",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月1日 制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）の募集を開始しました",
+    "url": "https://www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html"
+  }
+]

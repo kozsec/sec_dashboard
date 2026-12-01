@@ -6,10 +6,10 @@
     "title": "OSGeo GeoServer XML Injection Vulnerability",
     "kev": "あり",
     "epss_current": null,
-    "cvss": null,
-    "cvss_vector": null,
+    "cvss": 8.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
     "published": "2026/11/27",
-    "last_update": "2026/11/27"
+    "last_update": "2026/12/01"
   },
   {
     "cve": "CVE-2026-129243",
@@ -18,10 +18,10 @@
     "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
     "kev": "あり",
     "epss_current": null,
-    "cvss": null,
-    "cvss_vector": null,
+    "cvss": 8.8,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/11/27",
-    "last_update": "2026/11/27"
+    "last_update": "2026/12/01"
   },
   {
     "cve": "CVE-2026-136716",
