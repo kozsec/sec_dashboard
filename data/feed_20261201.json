@@ -1,5 +1,32 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Nextgen Healthcare Mirth Connect",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "OFFIS DCMTK (DICOM Toolkit)",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "WAGO OS Linux",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+  },
+  {
     "source": "公的機関",
     "date": "2026-12-01",
     "time": "13:20",

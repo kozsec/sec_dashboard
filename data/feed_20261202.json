@@ -1,0 +1,173 @@
+[
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: GeoServerに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: OpenSSLに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のVMware製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のASUS製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のAdobe製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のElastic製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のHPE製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+    "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "07:34",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "06:45",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Black October and This Moment in Cybersecurity",
+    "url": "https://unit42.paloaltonetworks.com/black-october/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
+  }
+]
