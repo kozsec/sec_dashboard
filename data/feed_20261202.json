@@ -1,5 +1,50 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "16:30",
+    "organization": "ユニリタ",
+    "identifier": "3800",
+    "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "15:15",
+    "organization": "ＡＯＫＩ　ＨＤ",
+    "identifier": "8214",
+    "title": "業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590494.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "15:00",
+    "organization": "安楽亭",
+    "identifier": "7562",
+    "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "14:00",
+    "organization": "Ｇ－シンカ",
+    "identifier": "149A",
+    "title": "（開示事項の経過）弊社社内業務システムへの不正アクセスに関するお知らせ（続報：「カイクラ」への影響に関する調査結果）",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590618.pdf"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-02",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Outsourced IT? Make Cyber Essentials easier",
+    "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+  },
+  {
     "source": "公的機関",
     "date": "2026-12-02",
     "time": "09:07",
