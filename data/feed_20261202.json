@@ -1,5 +1,14 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-02",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Defense Critical Infrastructure Community Coordination Guide",
+    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-02",
     "time": "16:30",
@@ -43,6 +52,15 @@
     "identifier": null,
     "title": "Outsourced IT? Make Cyber Essentials easier",
     "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-02",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
   },
   {
     "source": "公的機関",
@@ -214,5 +232,14 @@
     "identifier": null,
     "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "IR 8546 (Draft)",
+    "title": "Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile",
+    "url": "https://csrc.nist.gov/pubs/ir/8546/2pd"
   }
 ]

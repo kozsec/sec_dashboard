@@ -3,6 +3,69 @@
     "source": "Web",
     "date": "2026-12-02",
     "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ＮＴＴデータ、京都銀に提供するローン申し込みサイトに 不正アクセス …１万６６４人分の情報 ...",
+    "url": "https://news.yahoo.co.jp/articles/5f30abfe388a8efcc9b2370287025705ead94cf8"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "dailyshincho.jp",
+    "identifier": "情報漏洩",
+    "title": "楽天証券の 情報漏洩 、集団訴訟に5万人超が参加…賠償請求は「1人5万円以上」？ それでも残る ...",
+    "url": "https://www.dailyshincho.jp/article/2026/12030459/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "グーグル、Androidで詐欺電話や 不正アクセス への対策を強化（ケータイ Watch） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/db2c1961b60e95d872dd2f41a1424c6d1f9f3d22"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "okinawatimes.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 の防御AI導入へ オープンAI | 沖縄タイムス＋プラス",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1979775"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "es.tradingview.com",
+    "identifier": "サイバー攻撃",
+    "title": "各中央銀行、国際決済システムへの サイバー攻撃 懸念＝調査報告書 - TradingView",
+    "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47D05F:0/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "newsweekjapan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "各中央銀行、国際決済システムへの サイバー攻撃 懸念＝調査報告書 | ニューズウィーク日本版 ...",
+    "url": "https://www.newsweekjapan.jp/articles/-/341972?display=b"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "英国の最難関 サイバー 防衛試験、米OpenAI最新モデルは5時間で突破",
+    "url": "https://www.nikkei.com/article/DGXZQOUB02CYR0S6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-02",
+    "time": null,
     "organization": "novaist.jp",
     "identifier": "サイバー攻撃",
     "title": "カナダ政府にAI利用とみられる サイバー攻撃 輸出管理システムの約12万5000文書に影響",

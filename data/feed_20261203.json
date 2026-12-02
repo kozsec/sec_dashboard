@@ -1,0 +1,11 @@
+[
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-03",
+    "time": "00:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+  }
+]
