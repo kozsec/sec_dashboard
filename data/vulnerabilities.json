@@ -1,5 +1,17 @@
 [
   {
+    "cve": "CVE-2026-87887",
+    "company": "Acronis",
+    "product": null,
+    "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+    "kev": "あり",
+    "epss_current": null,
+    "cvss": 7.5,
+    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "published": "2026/12/03",
+    "last_update": "2026/12/03"
+  },
+  {
     "cve": "CVE-2026-120705",
     "company": "OSGeo",
     "product": null,
@@ -53,11 +65,11 @@
     "product": null,
     "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.6275,
+    "epss_current": 0.62874,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/23",
-    "last_update": "2026/11/28"
+    "last_update": "2026/12/03"
   },
   {
     "cve": "CVE-2026-134624",
@@ -161,11 +173,11 @@
     "product": null,
     "title": "Apache Axis Unsafe Reflection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.6022,
+    "epss_current": 0.66633,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/03"
   },
   {
     "cve": "CVE-2026-115731",
@@ -761,11 +773,11 @@
     "product": null,
     "title": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
     "kev": "あり",
-    "epss_current": 0.44067,
+    "epss_current": 0.63987,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/30",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/03"
   },
   {
     "cve": "CVE-2026-86950",
@@ -1169,11 +1181,11 @@
     "product": null,
     "title": "BerriAI LiteLLM Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0109,
+    "epss_current": 0.13541,
     "cvss": 8.8,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/02",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/03"
   },
   {
     "cve": "CVE-2026-48710",
@@ -1865,11 +1877,11 @@
     "product": "Langflow",
     "title": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
     "kev": "あり",
-    "epss_current": 0.3119,
+    "epss_current": 0.69162,
     "cvss": 8.4,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L",
     "published": "2026/07/07",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/03"
   },
   {
     "cve": "CVE-2026-56290",
@@ -2069,11 +2081,11 @@
     "product": "Chromium V8",
     "title": "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02473,
+    "epss_current": 0.02433,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/06/09",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/03"
   },
   {
     "cve": "CVE-2026-7473",

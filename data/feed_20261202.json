@@ -227,6 +227,15 @@
   {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-02",
+    "time": "06:45",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+    "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
     "time": "02:00",
     "organization": "Microsoft Security",
     "identifier": null,

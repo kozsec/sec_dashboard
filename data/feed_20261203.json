@@ -1,5 +1,14 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-03",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-03",
     "time": "17:30",
@@ -61,5 +70,15 @@
     "identifier": null,
     "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
     "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-03",
+    "time": null,
+    "organization": "Acronis",
+    "product": "Acronis Backup",
+    "identifier": "CVE-2026-87887",
+    "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-87887&field_cve=&sort_by=field_date_added"
   }
 ]
