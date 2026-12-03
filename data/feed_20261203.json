@@ -1,5 +1,59 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-03",
+    "time": "17:30",
+    "organization": "Ｇ－ｔｒｉｐｌａ",
+    "identifier": "5136",
+    "title": "連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261203591509.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-03",
+    "time": "15:30",
+    "organization": "Ｇ－イード",
+    "identifier": "6038",
+    "title": "当社提供サービス「marble ASP」への不正アクセスによる 個人情報流出の可能性に関するお知らせとお詫び",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590768.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-03",
+    "time": "15:00",
+    "organization": "オープンＧ",
+    "identifier": "6572",
+    "title": "当社連結子会社のクラウド環境への不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261203591308.pdf"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-03",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Cryptographic agility: part of your PQC migration",
+    "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-03",
+    "time": "11:34",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-03",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Perspectives on the Cryptographic Threat Horizon",
+    "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-03",
     "time": "00:00",
