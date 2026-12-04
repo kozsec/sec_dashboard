@@ -1,5 +1,68 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "19:33",
+    "organization": "クルーズ",
+    "identifier": "2138",
+    "title": "不正アクセスによる個人情報漏洩に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592040.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "organization": "Ｇ－ペイクラウドＨＤ",
+    "identifier": "4015",
+    "title": "当社連結子会社が提供する「アララメッセージ」への不正アクセスに関する調査結果および再発防止策について",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592173.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "organization": "楽天銀行",
+    "identifier": "5838",
+    "title": "当社子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関する経緯と今後の対応について",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592091.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "16:00",
+    "organization": "Ｇ－ミンカブ",
+    "identifier": "4436",
+    "title": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩に関するお知らせ（第２報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592127.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "15:30",
+    "organization": "Ｇ－ヌーラボ",
+    "identifier": "5033",
+    "title": "当社サービス「Cacoo」における不正アクセスに関する調査の結果について（第四報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261204591707.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "15:30",
+    "organization": "バリューＨＲ",
+    "identifier": "6078",
+    "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-04",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-04",
     "time": "02:00",
