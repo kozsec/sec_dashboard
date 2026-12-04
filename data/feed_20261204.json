@@ -1,5 +1,35 @@
 [
   {
+    "source": "CISA KEV",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "Microsoft",
+    "product": "Azure API Management (APIM)",
+    "identifier": "CVE-2026-139934",
+    "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139934&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "Ping Identity",
+    "product": "PingIDM",
+    "identifier": "CVE-2026-80325",
+    "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-80325&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "Ping Identity",
+    "product": "PingIDM",
+    "identifier": "CVE-2026-80326",
+    "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-80326&field_cve=&sort_by=field_date_added"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-04",
     "time": "19:33",

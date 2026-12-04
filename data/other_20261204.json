@@ -3,6 +3,141 @@
     "source": "Web",
     "date": "2026-12-04",
     "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "ダイソーで26万件あまりの 情報漏えい 店舗で直接商品の発注をした客の情報が漏洩（広島・RCC ...",
+    "url": "https://topics.smt.docomo.ne.jp/article/rcc/business/rcc-3136064"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "楽天証券 顧客 情報漏えい 社内規定に反し“本番の顧客情報”使用 - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/d9682ce7b136831b9d16f8458ccd2b68a12a0557"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "共立美容外科ホームページに不正アクセス、問い合わせ・予約フォームから連絡 ... - ScanNetSecurity",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/04/56973.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "京王電鉄 サイバー攻撃による 情報漏えい 謝罪 現時点で補償は検討せず - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/5fb0d51f24535fb9f5f94c1f3ad8b8b349376bf2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 で心配「金銭被害」37％「インフラ停止」「情報漏洩」各21 - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=000000169.000065702&g=prt"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "bbc.com",
+    "identifier": "サイバー攻撃",
+    "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ AIが暗号技術を脅かす恐れめぐり - BBC",
+    "url": "https://www.bbc.com/japanese/articles/cm9w9xny0pzeo"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "第一ライフ、AI「Claude Mythos」で病歴など個人情報防御 サイバー攻撃 に先手 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUB2525B0V21C26A1000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "京王電鉄、 情報漏洩 の対象者数が増加の見通し ランサム攻撃で - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC049070U6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "「109シネマズ」7日は一部除き休館へ 不正アクセス で 4～6日はチケット新規販売停止",
+    "url": "https://topics.smt.docomo.ne.jp/article/tvasahinews/business/tvasahinews-000552731"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "不正アクセス",
+    "title": "子育て支援事業で都民に送付のデジタルギフト約9000万円分不正取得 不正アクセス 原因",
+    "url": "https://www.ncctv.co.jp/news/article/17107594"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "109シネマズ、 不正アクセス で「休館」 7日月曜、一部除く全劇場で - ITmedia NEWS",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "ダイソー、商品の店舗取り寄せ停止 不正アクセス で顧客情報26万件漏洩 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "akiba-pc.watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "TSUKUMO通販サイト利用者の個人情報が流出した可能性、業務委託先への 不正アクセス で",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162204.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "txbiz.tv-tokyo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "楽天証券 顧客への補償検討 不正アクセスで 情報 流出 - テレ東BIZ",
+    "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_353706?utm_source=txweb&utm_medium=txtop"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "109シネマズ、不正アクセスで6日までの券売停止 窓口販売も",
+    "url": "https://www.nikkei.com/article/DGXZQOUC042HR0U6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-04",
+    "time": null,
     "organization": "okinawatimes.co.jp",
     "identifier": "不正アクセス",
     "title": "映画館チケットの新規販売停止 １０９シネマズ、 不正アクセス で - 沖縄タイムス＋プラス",
