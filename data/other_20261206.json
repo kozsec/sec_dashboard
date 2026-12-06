@@ -3,6 +3,132 @@
     "source": "Web",
     "date": "2026-12-06",
     "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": null,
+    "title": "Chrome P-256証明書の信頼停止とは？サイト運営者が今やること - サイバーセキュリティ.com",
+    "url": "https://cybersecurity-jp.com/column/119869"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "サイバー攻撃",
+    "title": "今日のAIニュース（12月6日）｜OpenAIとAnthropic、暗号技術の脆弱性発見を共同発表",
+    "url": "https://crystal-method.com/ja/news/ai-news-daily-2026-12-06/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "news.tv-asahi.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か - テレ朝NEWS",
+    "url": "https://news.tv-asahi.co.jp/news_economy/articles/000553107.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 にAIの暴走… 「デジタル終末」に備える人々のサバイバル術  従来の「災害への備え ...",
+    "url": "https://news.yahoo.co.jp/articles/604180a0acfeab474e44f57cc45aedb0ceb86cdf"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "panewslab.com",
+    "identifier": "ランサムウェア",
+    "title": "Coboが釈明：最近 ランサムウェア 集団に名指しされた「Cobo Group」はCoboではない | PANews",
+    "url": "https://www.panewslab.com/ja/articles/01a2464e-7e37-760d-bd9f-b1410c304b29"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "「鍵管理情報」も…家事代行大手のベアーズ、個人 情報漏洩 で「住所」「口座」含む事案発覚 最大 ...",
+    "url": "https://news.yahoo.co.jp/articles/73ebafa3b123fdb051e1f3291c6db5edf183d736/images/000"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "seventietwo.com",
+    "identifier": "情報漏洩",
+    "title": "「KARTE」 情報漏洩 でクリスマス・年末商戦に深刻な余波 ZOZO、しまむら、ゴールドウイン",
+    "url": "https://www.seventietwo.com/ja/business/Karte_20261206"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "x.com",
+    "identifier": "情報漏洩",
+    "title": "Googleからパスワード 漏洩 通知が届きユーザー対応急ぐ - X",
+    "url": "https://x.com/i/trending/2129447201608765788"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "vietnam.vn",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 による銀行カード情報漏洩のリスクに関する警告。 - Vietnam.vn",
+    "url": "https://www.vietnam.vn/ja/canh-bao-nguy-co-lo-lot-thong-tin-the-ngan-hang-do-tan-cong-mang"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "アンソロピック・OpenAI､暗号技術の弱点を発見 脅威の緊急性は否定 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOGN053AT0V01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "サイバー攻撃",
+    "title": "OpenAIとAnthropic、2027年前半に耐量子暗号へ移行--大幅な前倒し - ZDNET Japan",
+    "url": "https://japan.zdnet.com/article/35255901/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "109シネマズ、8～9日は全19館を休館 不正アクセス 受け - au Webポータル",
+    "url": "https://article.auone.jp/8ca201df-bbeb-49bb-95f4-6355c3e20294"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "oricon.co.jp",
+    "identifier": "不正アクセス",
+    "title": "109シネマズ、 不正アクセス の影響で8・9日を全劇場休館 約170万件の個人情報漏えいの可能性 ...",
+    "url": "https://www.oricon.co.jp/news/2497663/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": "不正アクセス",
+    "title": "サイバーセキュリティクラウドの 不正アクセス 第二報 契約企業担当者の情報漏えいのおそれ",
+    "url": "https://cybersecurity-jp.com/news/119866"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-06",
+    "time": null,
     "organization": "venture-solution.jp",
     "identifier": "不正アクセス",
     "title": "ミンカブのアセプラで 不正アクセス 、15万2924会員の情報漏えいを確認",
