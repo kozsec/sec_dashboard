@@ -5,11 +5,11 @@
     "product": null,
     "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01499,
+    "epss_current": 0.02827,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/04",
-    "last_update": "2026/12/04"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-80325",
@@ -17,11 +17,11 @@
     "product": null,
     "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00697,
+    "epss_current": 0.03063,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/04",
-    "last_update": "2026/12/04"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-80326",
@@ -29,11 +29,11 @@
     "product": null,
     "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00605,
+    "epss_current": 0.02527,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/04",
-    "last_update": "2026/12/04"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-87887",
@@ -53,11 +53,11 @@
     "product": null,
     "title": "OSGeo GeoServer XML Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.22743,
+    "epss_current": 0.40193,
     "cvss": 8.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
     "published": "2026/11/27",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-129243",
@@ -65,11 +65,11 @@
     "product": null,
     "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.71195,
+    "epss_current": 0.38507,
     "cvss": 8.8,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/11/27",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-136716",
@@ -185,11 +185,11 @@
     "product": null,
     "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
     "kev": "あり",
-    "epss_current": 0.83124,
+    "epss_current": 0.84032,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-90817",
@@ -485,11 +485,11 @@
     "product": null,
     "title": "Google Brotli Unchecked Return Value Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99987,
+    "epss_current": 0.99998,
     "cvss": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/27",
-    "last_update": "2026/11/27"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-114625",
@@ -905,11 +905,11 @@
     "product": null,
     "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.28048,
+    "epss_current": 0.34676,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/22",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-93616",
@@ -965,11 +965,11 @@
     "product": null,
     "title": "Linux Kernel Race Condition Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01607,
+    "epss_current": 0.01597,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/18",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-53266",
@@ -1613,11 +1613,11 @@
     "product": "Tomcat",
     "title": "Apache Tomcat Missing Encryption of Sensitive Data Vulnerability",
     "kev": "あり",
-    "epss_current": 0.98503,
+    "epss_current": 0.98393,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/08/04",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-9198",
@@ -1997,11 +1997,11 @@
     "product": "EDS5000",
     "title": "Lantronix EDS5000 Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.21146,
+    "epss_current": 0.20904,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/06/23",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-34910",
@@ -2345,11 +2345,11 @@
     "product": "DirectX",
     "title": "Microsoft DirectX NULL Byte Overwrite Vulnerability",
     "kev": "あり",
-    "epss_current": 0.5108,
+    "epss_current": 0.51362,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/05/20",
-    "last_update": "2026/11/04"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2009-3459",
@@ -2381,11 +2381,11 @@
     "product": "Internet Explorer",
     "title": "Microsoft Internet Explorer Use-After-Free Vulnerability",
     "kev": "あり",
-    "epss_current": 0.82115,
+    "epss_current": 0.82241,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/05/20",
-    "last_update": "2026/11/04"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-41091",
