@@ -1,5 +1,17 @@
 [
   {
+    "cve": "CVE-2026-145693",
+    "company": "Microsoft",
+    "product": null,
+    "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "kev": "あり",
+    "epss_current": null,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+    "published": "2026/12/07",
+    "last_update": "2026/12/07"
+  },
+  {
     "cve": "CVE-2026-139934",
     "company": "Microsoft",
     "product": null,
@@ -209,11 +221,11 @@
     "product": null,
     "title": "Apache Axis Unsafe Reflection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.66633,
+    "epss_current": 0.70714,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/12/03"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2026-115731",
@@ -953,11 +965,11 @@
     "product": null,
     "title": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03011,
+    "epss_current": 0.03234,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/18",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/07"
   },
   {
     "cve": "CVE-2025-39964",

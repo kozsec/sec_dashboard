@@ -3,6 +3,177 @@
     "source": "Web",
     "date": "2026-12-07",
     "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "臨床研究審査委の 情報漏洩 か 厚労省、不正アクセスで - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA07B8E0X01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "情報漏洩",
+    "title": "｢役員をおちょくるな！｣標的型メール訓練に激怒､｢うちは 漏洩 と無関係｣…サイバー防御を阻む経営 ...",
+    "url": "https://toyokeizai.net/articles/-/966507?page=3"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "okinawatimes.co.jp",
+    "identifier": "情報漏えい",
+    "title": "臨床研究審査委の 情報漏えい 恐れと厚労省 | 共同通信 フラッシュニュース | 沖縄タイムス＋プラス",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1983177"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "情報漏えい",
+    "title": "研究審査委の 情報漏えい か 厚労省、不正アクセスで | 全国のニュース | 福井新聞Ｄ刊",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2766010"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "chainalysis.com",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー 脅威の新たな時代における信頼の獲得 - Chainalysis",
+    "url": "https://www.chainalysis.com/ja/blog/earning-trust-in-the-new-era-of-cyberthreats/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "サイバー攻撃",
+    "title": "ＬＧグループ電池部門に サイバー攻撃 、全工場停止 別部門でも疑い - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261207040"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "脆弱性を見つけてから 攻撃 まで｢わずか90秒｣…AIが変えた サイバー セキュリティの常識にAWSは ...",
+    "url": "https://toyokeizai.net/articles/-/966548?page=4"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "SaaS管理「applog」に 不正アクセス 連携サービスのID・パスやAPIキーなど漏えい - ITmedia",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "北海道4市町で住民 情報漏洩 の恐れ 知らぬ間に再委託、データ残存 - 日経クロステック（xTECH）",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "システム障害",
+    "title": "ZOZOで取引先1506社の口座情報が流出、顧客最大594万人分も漏洩の恐れ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00598/011300393/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "fr.tradingview.com",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 がアジアの企業を悩ませている――製造現場からIPO計画に至るまで - TradingView",
+    "url": "https://fr.tradingview.com/news/reuters.com,2026:newsml_L4N47I0FT:0/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "重要インフラ企業、非当事国でも サイバー 被害 データセンターなど防護必須 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA0494R0U6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "三重： サイバー攻撃 相談６６１件 前年同期比１．４倍 県警に法人専用窓口 - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/mie/news/20261207-GYTNT00086/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "vietnam.vn",
+    "identifier": "サイバー攻撃",
+    "title": "LGエナジーソリューションズは、 サイバー攻撃 後、生産を部分的に復旧させた。 - Vietnam.vn",
+    "url": "https://www.vietnam.vn/ja/lg-energy-solution-khoi-phuc-mot-phan-san-xuat-sau-vu-tan-cong-mang"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "act1.co.jp",
+    "identifier": "不正アクセス",
+    "title": "北陸電力「ほくリンク」に 不正アクセス の疑い 身に覚えのないポイント減少9件 - 株式会社アクト",
+    "url": "https://act1.co.jp/2026-12-07-04/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "西武ＨＤ、２８６万人の 情報漏えい ＝鉄道やホテル会員（時事通信） - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/jiji/business/jiji-2026120700931"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人 情報漏えい …",
+    "url": "https://news.yahoo.co.jp/articles/aedb3f1bdc7f4e0bcc613027349b4cf45e2ae8ff"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "id.tradingview.com",
+    "identifier": "情報漏洩",
+    "title": "ＷＨＩＨＤ、上場中止 情報漏洩 事案への対応を優先 - TradingView",
+    "url": "https://id.tradingview.com/news/dzh_financial:8b7b573cf8457:0/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "年末年始に サイバー攻撃 を受けた企業と被害を食い止めた企業､その明暗を分けるのは高度な ...",
+    "url": "https://toyokeizai.net/articles/-/966634"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-07",
+    "time": null,
     "organization": "news.yahoo.co.jp",
     "identifier": "ランサムウェア",
     "title": "【防犯啓発】多発する｢サイバー攻撃｣被害防止へ…県警が｢サイバーセキュリティ講話｣開催（静岡）",
