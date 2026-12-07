@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "source": "NCO",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "新着情報",
+    "title": "「官民ハイレベルダイアログ」の開催について",
+    "url": "https://www.cyber.go.jp/news/cyber_dialogue2026.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-07",
+    "time": "16:40",
+    "organization": "ユニリタ",
+    "identifier": "3800",
+    "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261207592745.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-07",
+    "time": "15:40",
+    "organization": "オロ",
+    "identifier": "3983",
+    "title": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
+  }
+]
