@@ -3,6 +3,159 @@
     "source": "Web",
     "date": "2026-12-08",
     "time": null,
+    "organization": "nikkansports.com",
+    "identifier": "不正アクセス",
+    "title": "日刊スポーツに 不正アクセス 疑い 新聞制作システムに障害、調査継続 - お知らせ",
+    "url": "https://www.nikkansports.com/info/news/202612080001790.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "日刊スポーツでシステム障害、ランサム攻撃か 各社の新聞製作に影響",
+    "url": "https://www.asahi.com/articles/ASVD83PQBVD8UTIL02QM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "情報漏洩",
+    "title": "生データを入力したことがある」が約6割】生成AIの業務利用と 情報漏洩 リスクに関する実態調査",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000088_000076295/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "zakzak.co.jp",
+    "identifier": "システム障害",
+    "title": "日刊スポーツで システム障害 、復旧見通し立たず 全国の番組表に影響拡大（写真・画像 1/1）",
+    "url": "https://www.zakzak.co.jp/article/20261208-OSXX4A6ZGZEOZIBTV7EATCK4BA/photo/QZUCHFJIMRDHZIQFODP6BY7TPQ/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "news.jp",
+    "identifier": "システム障害",
+    "title": "新聞のテレビ欄配信が困難に 日刊スポーツ、ランサム攻撃か - NEWSjp",
+    "url": "https://news.jp/i/1502982543028749229"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "システム障害",
+    "title": "日刊スポーツの番組表作成 システム 起動せず、提供先の新聞社に影響…「ランサムウェア」の不正 ...",
+    "url": "https://news.infoseek.co.jp/article/yomiuri_20261209_gyt1t00026/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "vietnam.vn",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 は世界中の企業に深刻な影響を与えている。 - Vietnam.vn",
+    "url": "https://www.vietnam.vn/ja/tan-cong-mang-tac-dong-manh-den-doanh-nghiep-toan-cau"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "新聞のテレビ欄配信が困難に システム障害、ランサム 攻撃 の可能性",
+    "url": "https://www.nikkei.com/article/DGXZQOUC08AY10Y6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "キッセイ薬品グループ会社に不正アクセス、個人情報１万６７０６件流出…一部はマイナンバーや ...",
+    "url": "https://www.yomiuri.co.jp/economy/20261208-GYT1T00209/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "fnn.jp",
+    "identifier": "サイバー攻撃",
+    "title": "“情報は漏れて当たり前”の時代 サイバー攻撃 による被害が多発 今できる対策は？",
+    "url": "https://www.fnn.jp/articles/-/1161202"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "watch.impress.co.jp",
+    "identifier": "情報漏洩",
+    "title": "セキュリティ基盤「Josys」で不正アクセス サービス一部再開 - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2162877.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "雑貨店「3COINS」など展開するグループに 不正アクセス 退会者含む約９６０万件の会員情報流出 ...",
+    "url": "https://news.yahoo.co.jp/articles/0e967fc85f7777b7200f39dab4d34c7646a71aaf"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏えい",
+    "title": "遠足の 情報 共有で 小学校の児童と職員計36人の個人 情報 が 漏えい メッセージアプリのグループ ...",
+    "url": "https://news.ntv.co.jp/n/teny/category/society/tef1bbe87189ea46aa886b3cbb921881b9"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "不正アクセス",
+    "title": "日刊スポーツの番組表作成システム起動せず、提供先の新聞社に影響…「ランサムウェア」の 不正 ...",
+    "url": "https://www.yomiuri.co.jp/national/20261209-GYT1T00026/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "newspicks.com",
+    "identifier": "情報漏洩",
+    "title": "国内で 漏えい した 情報 の件数、1年で13倍超に 約6.7億件、約96％が下半期に集中 - NewsPicks",
+    "url": "https://newspicks.com/news/18075062/?block=headline&ref=index"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "サイバー攻撃",
+    "title": "SCS評価制度を活用して「深刻化する サイバー攻撃 」に備える企業向けセミナーを開催 - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=000000020.000170793&g=prt"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "afpbb.com",
+    "identifier": "サイバー攻撃",
+    "title": "韓国LGの工場停止、 サイバー攻撃 後の点検にもリスク…専門家「設備に影響しない調査を」",
+    "url": "https://www.afpbb.com/articles/-/3666254"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-08",
+    "time": null,
     "organization": "toyokeizai.net",
     "identifier": "ランサムウェア",
     "title": "年末年始にサイバー攻撃を受けた企業と被害を食い止めた企業､その明暗を分けるのは高度な ...",

@@ -1,5 +1,86 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Mendix OIDC Provider",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Malcolm",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Hitachi Energy RTU500 series CMU",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Desigo CC, Siveillance Control",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CEFALY Connected",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Industrial Edge Management Pro/Virtual",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Schneider Electric Oracle Java SE and OpenJDK",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Mendix Runtime",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Industrial Edge",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-08",
     "time": "16:00",
@@ -36,6 +117,15 @@
     "url": "https://www.release.tdnet.info/inbs/140120261208593063.pdf"
   },
   {
+    "source": "海外",
+    "date": "2026-12-08",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+    "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-08",
     "time": "08:00",
@@ -43,5 +133,14 @@
     "identifier": null,
     "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
     "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "CSWP 40 (Final)",
+    "title": "NIST Privacy Framework 1.1",
+    "url": "https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final"
   }
 ]
