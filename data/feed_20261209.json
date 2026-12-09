@@ -1,14 +1,5 @@
 [
   {
-    "source": "IPA",
-    "date": "2026-12-09",
-    "time": null,
-    "organization": "IPA",
-    "identifier": "セキュリティ",
-    "title": "人材育成 2026年12月9日 「・キャンプ2027ワークショップ（冬）」の募集を開始しました",
-    "url": "https://www.ipa.go.jp/jinzai/security-camp/workshop.html"
-  },
-  {
     "source": "適時開示",
     "date": "2026-12-09",
     "time": "18:15",
@@ -61,6 +52,15 @@
     "identifier": null,
     "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
     "url": "https://www.jpcert.or.jp/at/2026/at260037.html"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-09",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
   },
   {
     "source": "公的機関",
@@ -171,6 +171,75 @@
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
   },
   {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Meta Platforms",
+    "product": "WhatsApp",
+    "identifier": "CVE-2026-23871",
+    "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-23871&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Linux",
+    "product": "Kernel",
+    "identifier": "CVE-2026-52910",
+    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-52910&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Microsoft",
+    "product": ".NET Framework",
+    "identifier": "CVE-2026-142748",
+    "title": "Microsoft .NET Framework Code Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142748&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "F5",
+    "product": "BIG-IP APM",
+    "identifier": "CVE-2026-145717",
+    "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "F5",
+    "product": "AI Guardrails and Red Team",
+    "identifier": "CVE-2026-144435",
+    "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-144435&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Cisco",
+    "product": "Secure Email Gateway",
+    "identifier": "CVE-2026-131530",
+    "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-131530&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "人材育成 2026年12月9日 「・キャンプ2027ワークショップ（冬）」の募集を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/security-camp/workshop.html"
+  },
+  {
     "source": "IPA",
     "date": "2026-12-09",
     "time": null,
@@ -178,5 +247,14 @@
     "identifier": "セキュリティ",
     "title": "人材育成 2026年12月9日 「・キャンプ2027フォーラム」の募集を開始しました",
     "url": "https://www.ipa.go.jp/jinzai/security-camp/forum.html"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "SP 800 (Draft)",
+    "title": "Recommendation for Block Cipher Modes of Operation: Methods and Techniques",
+    "url": "https://csrc.nist.gov/pubs/sp/800/38/a/r1/ipd"
   }
 ]

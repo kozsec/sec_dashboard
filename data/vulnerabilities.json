@@ -1,5 +1,77 @@
 [
   {
+    "cve": "CVE-2026-23871",
+    "company": "Meta Platforms",
+    "product": null,
+    "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.0048,
+    "cvss": 3.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+    "published": "2026/12/09",
+    "last_update": "2026/12/09"
+  },
+  {
+    "cve": "CVE-2026-52910",
+    "company": "Linux",
+    "product": null,
+    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.00157,
+    "cvss": 7.8,
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/12/09",
+    "last_update": "2026/12/09"
+  },
+  {
+    "cve": "CVE-2026-142748",
+    "company": "Microsoft",
+    "product": null,
+    "title": "Microsoft .NET Framework Code Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.09176,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/12/09",
+    "last_update": "2026/12/09"
+  },
+  {
+    "cve": "CVE-2026-145717",
+    "company": "F5",
+    "product": null,
+    "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "kev": "あり",
+    "epss_current": null,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/12/09",
+    "last_update": "2026/12/09"
+  },
+  {
+    "cve": "CVE-2026-144435",
+    "company": "F5",
+    "product": null,
+    "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "kev": "あり",
+    "epss_current": null,
+    "cvss": 8.5,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/12/09",
+    "last_update": "2026/12/09"
+  },
+  {
+    "cve": "CVE-2026-131530",
+    "company": "Cisco",
+    "product": null,
+    "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "kev": "あり",
+    "epss_current": null,
+    "cvss": 6.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "published": "2026/12/09",
+    "last_update": "2026/12/09"
+  },
+  {
     "cve": "CVE-2026-145693",
     "company": "Microsoft",
     "product": null,
@@ -17,11 +89,11 @@
     "product": null,
     "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.04036,
+    "epss_current": 0.09728,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/04",
-    "last_update": "2026/12/08"
+    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2026-80325",
@@ -53,11 +125,11 @@
     "product": null,
     "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01841,
+    "epss_current": 0.04833,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/12/03",
-    "last_update": "2026/12/04"
+    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2026-120705",
@@ -89,11 +161,11 @@
     "product": null,
     "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
     "kev": "あり",
-    "epss_current": 0.54725,
+    "epss_current": 0.55343,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/27",
-    "last_update": "2026/12/08"
+    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2026-103406",
@@ -1289,11 +1361,11 @@
     "product": null,
     "title": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
     "kev": "あり",
-    "epss_current": 0.76468,
+    "epss_current": 0.78749,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/09/02",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2026-83549",
@@ -1481,11 +1553,11 @@
     "product": "MLflow",
     "title": "MLflow Server-Side Request Forgery Vulnerability",
     "kev": "あり",
-    "epss_current": 0.53744,
+    "epss_current": 0.47371,
     "cvss": 8.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
     "published": "2026/08/19",
-    "last_update": "2026/12/08"
+    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2026-33824",
@@ -2273,11 +2345,11 @@
     "product": "TanStack",
     "title": "TanStack Unspecified Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03278,
+    "epss_current": 0.03335,
     "cvss": 9.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
     "published": "2026/05/27",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2026-8398",

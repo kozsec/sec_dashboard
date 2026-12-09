@@ -3,6 +3,168 @@
     "source": "Web",
     "date": "2026-12-09",
     "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "システム障害",
+    "title": "Amadeusの システム障害 で世界の航空会社がまひ…Korean Air・Asiana Airlinesも発券・予約に支障",
+    "url": "https://finance.biggo.jp/news/79dcb552-ab8c-4c72-8207-15921d662d3f"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "不正アクセス",
+    "title": "北陸電力送配電に 不正アクセス 、顧客339人の免許証やマイナカードの画像漏えい - 中日新聞",
+    "url": "https://www.chunichi.co.jp/article/1351371"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "情報漏洩",
+    "title": "北陸電力送配電で不正アクセス、339人分の本人確認書類が流出 - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/d7dfd4b6-011f-4155-8e3a-132b079ce5c0"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "hochi.news",
+    "identifier": "ランサムウェア",
+    "title": "「今朝の紙面いくつかに影響が出ているようです」…日刊スポーツ「システム障害」…「ＴＨＥ ...",
+    "url": "https://hochi.news/articles/20261209-OHT1T51005.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "北陸電力送配電 不正アクセスで免許証・マイナカードなど339人の 情報漏えい - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3146545"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "JALとANAの システム障害 が復旧 原因は委託先ITインフラの「設定変更」 - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/bfc3c1a1f767451ec941c2e99793ceaff4cc2dea"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "techno-edge.net",
+    "identifier": "ランサムウェア",
+    "title": "日刊スポーツの新聞制作システムに障害、 ランサムウェア 被害の疑い 他紙のテレビ番組表にも影響",
+    "url": "https://www.techno-edge.net/article/img/2026/12/09/5951/36553.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "情報漏洩",
+    "title": "新潟県運営の婚活マッチングシステムで 情報漏洩 退会者含む全員分が不正アクセスで",
+    "url": "https://news.ksb.co.jp/ann/article/17117045"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "tradingview.com",
+    "identifier": "サイバー攻撃",
+    "title": "バッテリーメーカーのLGエナジーソリューション、 サイバー攻撃 を受けていた全工場で操業を再開",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K12S:0/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "富士通、ロボットへの サイバー攻撃 を97%検知 物理AI基盤を公開 - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/25b8e469-0a4a-4b78-bf2c-479367a1c964"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "英、 サイバー攻撃 の身代金支払い禁止へ 病院・発電所・公共機関が対象",
+    "url": "https://www.nikkei.com/article/DGXZQOGR09CWN0Z01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "ロボットへの サイバー攻撃 防ぐ技術 富士通が公開 ネットから現実へ広がる脅威 | KSBニュース",
+    "url": "https://news.ksb.co.jp/ann/article/17118496"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "東北電力「よりそうｅねっと」会員65人分の個人情報が漏えいした可能性 ポイント交換サービスを ...",
+    "url": "https://news.yahoo.co.jp/articles/6f208e1f89831bb9b362fb9a4001ed441821b677"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "act1.co.jp",
+    "identifier": "情報漏えい",
+    "title": "国民民主党に不正アクセス 党員・サポーター879人の個人 情報 が 漏えい - 株式会社アクト",
+    "url": "https://act1.co.jp/2026-12-09-05/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用 情報漏洩 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "【速報】羽田空港など複数の空港で システム障害 さきほど復旧も110便以上が欠航 保安検査など ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3144936?page=2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "システム障害",
+    "title": "東海道・山陽新幹線に臨時列車 システム障害 による航空便欠航など受け - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/society/4095fadfe8c24402995c01fea88ba22e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "システム障害",
+    "title": "東海道新幹線で臨時列車を運行 JAL・ANA システム障害 で欠航・遅延受け - NCC長崎文化放送",
+    "url": "https://www.ncctv.co.jp/news/article/17119485"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
     "organization": "ishikawa-tv.com",
     "identifier": "不正アクセス",
     "title": "北陸電力送配電のシステムに 不正アクセス マイナンバーカードや運転免許証339人分が漏えい",
