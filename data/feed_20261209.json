@@ -1,0 +1,137 @@
+[
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "12:11",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260038.html"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "12:11",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260037.html"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: OpenSSLに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#5"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Android 17 QPR2に複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#6"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のHPE製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#9"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-09",
+    "time": "04:31",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "人材育成 2026年12月9日 「・キャンプ2027フォーラム」の募集を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/security-camp/forum.html"
+  }
+]
