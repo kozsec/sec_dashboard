@@ -1,5 +1,50 @@
 [
   {
+    "source": "IPA",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "人材育成 2026年12月9日 「・キャンプ2027ワークショップ（冬）」の募集を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/security-camp/workshop.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "18:15",
+    "organization": "オロ",
+    "identifier": "3983",
+    "title": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ（第2報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261209594077.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "17:30",
+    "organization": "まぐまぐ",
+    "identifier": "4059",
+    "title": "当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "16:00",
+    "organization": "カーブスＨＤ",
+    "identifier": "7085",
+    "title": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "15:30",
+    "organization": "日産証券グループ",
+    "identifier": "8705",
+    "title": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+  },
+  {
     "source": "公的機関",
     "date": "2026-12-09",
     "time": "12:11",

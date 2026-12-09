@@ -3,6 +3,321 @@
     "source": "Web",
     "date": "2026-12-09",
     "time": null,
+    "organization": "ishikawa-tv.com",
+    "identifier": "不正アクセス",
+    "title": "北陸電力送配電のシステムに 不正アクセス マイナンバーカードや運転免許証339人分が漏えい",
+    "url": "https://www.ishikawa-tv.com/news/itc/00009445/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "不正アクセス",
+    "title": "“いつもと違う新聞テレビ欄” 日刊スポーツに 不正アクセス 疑いで新聞製作システムが起動せず ...",
+    "url": "https://newsdig.tbs.co.jp/articles/mbc/3145479?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "モンベルに 不正アクセス 、個人情報が漏えい 対象は延べ約439万件 - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2163319.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "看護職員の個人情報8000件が漏えいか…研修管理システムに 不正アクセス … - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "システム障害",
+    "title": "日本航空・全日空の システム障害 が復旧 運航影響は続く - NCC長崎文化放送",
+    "url": "https://www.ncctv.co.jp/news/article/17119266"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "システム障害",
+    "title": "東海道新幹線で臨時列車を運行 JAL・ANA システム障害 で欠航・遅延受け - KSBニュース",
+    "url": "https://news.ksb.co.jp/ann/article/17119483"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "システム障害",
+    "title": "複数空港で システム障害 日本航空で 116便欠航…1万 4000人超影響 復旧も混乱続く",
+    "url": "https://news.ntv.co.jp/category/society/fa4358bba36f4c8f93f1ea4e5b20cf64"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.tv-asahi.co.jp",
+    "identifier": "システム障害",
+    "title": "東海道新幹線で臨時列車を運行 JAL・ANA システム障害 で欠航・遅延受け - テレ朝NEWS",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000553957.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "【続報】新千歳空港などで システム障害 午後4時すぎに解消 原因はシステム管理会社の ...",
+    "url": "https://newsdig.tbs.co.jp/articles/hbc/3145200?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "bbc.com",
+    "identifier": "サイバー攻撃",
+    "title": "AIの安全性めぐり世界には「時間が残されていない」……米MSトップが警告 - BBCニュース",
+    "url": "https://www.bbc.com/japanese/articles/c65y1e9lyxlpo"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "世界で空港システム障害、 サイバー攻撃 は否定 JAL国内線100便超欠航 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "afpbb.com",
+    "identifier": "サイバー攻撃",
+    "title": "ネスレ ランサムウェアによる サイバー攻撃 被害か - AFPBB News",
+    "url": "https://www.afpbb.com/articles/-/3666527"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "国民民主党に数万回の サイバー攻撃 、最大924人の個人情報が漏えいか 新システムへの移行 ...",
+    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏えい",
+    "title": "339人分の個人 情報 が 漏えい 北陸電力送配電 去年7月1日以降に「Bルートサービス」へ申し込んだ ...",
+    "url": "https://news.ntv.co.jp/n/fbc/category/society/fbb1846251e9ef4bb0a0b3df16d6a23014"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「私も6529人の1人」登録していた県議からも憤りの声 新潟県の婚活システム 情報漏えい 問題 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3146020"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "times.abema.tv",
+    "identifier": "情報漏えい",
+    "title": "国民民主党にサイバー攻撃 個人 情報 879人分が 漏えい システム設計上に不備 - ABEMA TIMES",
+    "url": "https://times.abema.tv/articles/-/10296026"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "情報漏えい",
+    "title": "国民民主、党員らの個人 情報流出 サイバー攻撃で約９００人分 - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=2026120901006&g=pol"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "okinawatimes.co.jp",
+    "identifier": "情報漏えい",
+    "title": "国民サイトが不正アクセス ８７９人 情報漏えい | 共同通信 ニュース | 沖縄タイムス＋プラス",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1984811"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「モンベル」延べ４３９万人分の会員 情報漏えい …「不審なメール届いた」と問い合わせも",
+    "url": "https://www.yomiuri.co.jp/economy/20261209-GYT1T00318/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "情報漏えい",
+    "title": "国民サイトが不正アクセス ８７９人 情報漏えい ：中日新聞Web",
+    "url": "https://www.chunichi.co.jp/article/1351302"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "国民サイトが不正アクセス 879人 情報漏えい - 47NEWS",
+    "url": "https://www.47news.jp/15354830.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "破棄すべきカード番号が残り、 情報漏洩 サイバー攻撃の対象になる事案相次ぐ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/092400133/113000210/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "情報漏洩",
+    "title": "県運営の“婚活”全員の 情報漏洩 年収に身長…“退会者分”まで 新潟 - NCC長崎文化放送",
+    "url": "https://www.ncctv.co.jp/news/article/17119611"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "モンベル、顧客 情報 439万件が 漏洩 不正アクセスで - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUF0971U0Z01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.tv-asahi.co.jp",
+    "identifier": "情報漏洩",
+    "title": "県運営の“婚活”全員の 情報漏洩 年収に身長…“退会者分”まで 新潟 - テレ朝NEWS",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000553898.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "国民民主党員ら879人の個人 情報 流出 管理システムに不正アクセス - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVD931HGVD9UTFK012M.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "国民民主、党員ら800人超の個人 情報 が 漏洩 サイバー攻撃受け",
+    "url": "https://www.nikkei.com/article/DGXZQOUA0956A0Z01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "日刊スポーツに サイバー攻撃 、番組表配信網に波及 全国紙の朝刊に緊急版 - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/fe06aa71-089c-4c9e-8b86-abd0728ac4f6"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 による情報漏えい…愛知県警と民間企業が対策協議 官民連携の必要性を確認",
+    "url": "https://news.ntv.co.jp/n/ctv/category/society/ctca676caf197646778abbcdd65533adef"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "watch.impress.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "個人情報漏えい6億件 被害は“異次元“、AIによる 攻撃 は“初級編” - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2163273.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【速報】羽田空港など複数の空港でシステム障害 さきほど復旧も110便以上が欠航 保安検査など ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3144936"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "新聞テレビ欄に“緊急”の文字 日刊スポーツにランサムウェア 攻撃 か テレビやラジオの番組表を作成 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/cbc/3145215?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "newsweekjapan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "世界的 サイバー攻撃 に「イラン関与の可能性が極めて高い」と英安保担当相",
+    "url": "https://www.newsweekjapan.jp/articles/-/342765"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "LGエナジーソリューション、 サイバー攻撃 で世界15工場が停止 2日以内に13工場が生産再開",
+    "url": "https://finance.biggo.jp/news/9d489157-bcc4-4120-965e-7039c334bfce"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "ロボットへの サイバー攻撃 防ぐ技術 富士通が公開 ネットから現実へ広がる脅威 | 長崎ニュース",
+    "url": "https://www.ncctv.co.jp/news/article/17118501"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-09",
+    "time": null,
     "organization": "techno-edge.net",
     "identifier": "情報漏えい",
     "title": "11月末で約6億6600万件と前年通年の約13.4倍に 約半分はサービス提供元への攻撃、ＭＭ総研調査",
