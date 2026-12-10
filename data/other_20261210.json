@@ -3,6 +3,69 @@
     "source": "Web",
     "date": "2026-12-10",
     "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "“いつもと違う新聞テレビ欄” 日刊スポーツに不正アクセス疑いで新聞製作システムが起動せず 鹿児島",
+    "url": "https://newsdig.tbs.co.jp/articles/mbc/3145479?page=2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "ランサムウェア",
+    "title": "エヌビディア、流出データの大半はサプライヤー由来と説明 顧客・従業員情報の漏洩を否定",
+    "url": "https://finance.biggo.jp/news/2aa948c2-3382-42f4-a3bf-7b5f8cea70f1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "東建コーポが決算発表延期、 ランサムウェア で仮想化環境暗号化 バックアップ一部破壊 …",
+    "url": "https://news.yahoo.co.jp/articles/f2e1158f5edf1dcc6912f0d640060a401a1e59ee"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "shinmai.co.jp",
+    "identifier": "システム障害",
+    "title": "郵便、宅配便に遅れの恐れ 空港 システム障害 で - 信濃毎日新聞",
+    "url": "https://www.shinmai.co.jp/news/article/gfkn2026120901001676"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "ryukyushimpo.jp",
+    "identifier": "システム障害",
+    "title": "羽田など複数空港で システム障害 日航116便欠航、1.4万人に影響 - 琉球新報",
+    "url": "https://ryukyushimpo.jp/economics/entry-5633312.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "nagasaki-np.co.jp",
+    "identifier": "システム障害",
+    "title": "長崎空港でも搭乗 システム障害 …ＪＡＬ７便が欠航、遅延【９日】 - 長崎新聞 2026/12/10 [10:27 ...",
+    "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=95ba6048ba4c42cc954a4a999dcb3b03"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "nishinippon.co.jp",
+    "identifier": "システム障害",
+    "title": "郵便、宅配便に遅れの恐れ 空港 システム障害 で - 西日本新聞",
+    "url": "https://www.nishinippon.co.jp/item/1569854/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
     "organization": "chosun.com",
     "identifier": "サイバー攻撃",
     "title": "LGエナジーソリューション、 サイバー攻撃 から3日で全15工場再稼働",
