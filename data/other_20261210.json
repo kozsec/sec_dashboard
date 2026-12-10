@@ -1,0 +1,290 @@
+[
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "chosun.com",
+    "identifier": "サイバー攻撃",
+    "title": "LGエナジーソリューション、 サイバー攻撃 から3日で全15工場再稼働",
+    "url": "https://www.chosun.com/jp/economy-jp/2026/12/09/6L4SSLTV7NC4TP4VXQENE44BJY/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "NHNテコラスへの 不正アクセス 、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止 ...",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "不正アクセス",
+    "title": "東電エナジーパートナーに 不正アクセス 、最大91万件の顧客情報が漏えいか - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/c10ff87e-486b-4e7b-9489-5d859d755489"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "jrc.or.jp",
+    "identifier": "システム障害",
+    "title": "システム障害 による献血受付の一時停止及び復旧について - 日本赤十字社",
+    "url": "https://www.jrc.or.jp/information/2026/1209_057439.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "tokyonewsmedia.com",
+    "identifier": "システム障害",
+    "title": "日刊スポーツ新聞東京本社で新聞製作 システム障害 番組表を受託する約30社に影響",
+    "url": "https://tokyonewsmedia.com/archives/31525"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "システム障害",
+    "title": "空港 システム障害 の影響で「ゆうパック」配達に一部遅れ - ITmedia NEWS",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003906/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.dellows.jp",
+    "identifier": null,
+    "title": "TOPPAN、AI活用のセキュリティ対策 支援 を提供開始 | Dellows News（デロウズニュース）",
+    "url": "https://news.dellows.jp/1606219/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "okinawatimes.co.jp",
+    "identifier": null,
+    "title": "電通総研、S＆Jの3社が サイバー危機対応を学べるオンライン講座を提供開始 | PRワイヤー",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1985358"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": null,
+    "title": "サイバー被害110番とは？法人専用の通報窓口と通報の流れを解説",
+    "url": "https://cybersecurity-jp.com/column/120531"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "北陸電力送配電で不正アクセス、339人分の「運転免許証」「マイナンバーカード」の写しが 漏洩",
+    "url": "https://news.yahoo.co.jp/articles/05deff23339d5a0c06f91d8221d8621d0ce9b87a"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "情報漏洩",
+    "title": "バイナンス、ユーザーの取引 情報 が流出した通知 漏洩 の脆弱性を修正＝研究者",
+    "url": "https://finance.biggo.jp/news/64a79e53-4ecb-4f35-a2ff-3369417bbc53"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "重要インフラへの攻撃、日本も標的に 「人命失われる事態、現実的」 - 朝日新聞",
+    "url": "http://www.asahi.com/articles/ASVD93HJVVD9UTIL022M.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "cainz.co.jp",
+    "identifier": "情報漏洩",
+    "title": "第三者による不正アクセスに伴うお客様 情報 の 漏えい に関するお詫びとお知らせ - カインズ",
+    "url": "https://www.cainz.co.jp/news/19269/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「モンベル」延べ４３９万人分の会員 情報漏えい …「不審なメール届いた」と問い合わせも",
+    "url": "https://news.infoseek.co.jp/article/yomiuri_20261209_gyt1t00318/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "情報漏えい",
+    "title": "「 情報漏えい 、その時企業はどう動く？～経営企画・法務・役員クラスに届ける、実践的 ...",
+    "url": "https://www.sankei.com/article/20261210-PXO2KQEI6RFELGKRHFBXWBC7TM/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ヤマダ、リフォーム顧客 情報 最大約100万件 漏えい か 氏名や住所、図面、見積もりなど …",
+    "url": "https://news.yahoo.co.jp/articles/79ab8728f63c20babc5b46975107398b2175d7ac"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "日刊スポーツの新聞制作システムに障害、ランサムウェア被害の疑い 他紙のテレビ番組表にも影響",
+    "url": "https://news.yahoo.co.jp/articles/9d304465cb0a80a331db1bebb41e09df580a7f57"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "bbc.com",
+    "identifier": "不正アクセス",
+    "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く - BBCニュース",
+    "url": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "カインズ、「リフォーム」サイトに 不正アクセス 顧客情報漏洩か - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOCC104GY0Q6A211C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "act1.co.jp",
+    "identifier": "不正アクセス",
+    "title": "カインズのリフォームサイトに 不正アクセス 1万7,127件漏えいの可能性 - 株式会社アクト",
+    "url": "https://act1.co.jp/2026-12-10-07/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "不正アクセス",
+    "title": "メールアドレスの漏えいが判明 市が対象者に説明とお詫び（山形・尾花沢市） - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3148322?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "システム障害",
+    "title": "システム障害 でJAL青森発着6便欠航 - 47NEWS",
+    "url": "https://www.47news.jp/15353900.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "373news.com",
+    "identifier": "システム障害",
+    "title": "「 システム障害 と知って驚いた」――鹿児島空港で日航の羽田・伊丹発着10便が欠航 - 南日本新聞",
+    "url": "https://373news.com/news/local/detail/244119"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "世界的 サイバー攻撃 、イラン関与の可能性高いと英安保担当相 - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/da4bae9a270abcea5e498cd8efa7bd058efa26d8"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "“物理的危害”可能性も…フィジカルAIを サイバー攻撃 から守るシステム公開 - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/society/ced02f6bf361468b848e1b9aed7c7d11"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "Kodak、AI時代にマイクロフィルム復活 サイバー攻撃 対策の需要受け製造再開へ - ITmedia",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "neweconomy.jp",
+    "identifier": "サイバー攻撃",
+    "title": "KimiとClaude、英AISIの最難関 サイバー攻撃 試験を突破できず - あたらしい経済",
+    "url": "https://www.neweconomy.jp/posts/633872"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "newsweekjapan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 でプーチン政権の「機密データ」が漏洩…暴かれたロシア軍「本当の限界」の中身",
+    "url": "https://www.newsweekjapan.jp/articles/-/342718?display=b"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【速報】国民民主のサイト、 サイバー攻撃 で閲覧停止 - 47NEWS",
+    "url": "https://www.47news.jp/15359724.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "サイバー攻撃",
+    "title": "国民民主党サイトに不正アクセス 879人の個人情報が漏洩 氏名や住所、電話番号など",
+    "url": "https://www.sankei.com/article/20261209-CDR2GPLQQBOPVFRX43KNNBRYX4/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "日本航空の システム障害 長崎空港でも6便欠航・約300人に影響 10日朝の羽田便も欠航へ",
+    "url": "https://newsdig.tbs.co.jp/articles/nbc/3146276?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "空港で システム障害 JAL1万4000人超に影響（ABEMA TIMES） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/4afdf2809bb3aad1f744fcdaf0784777ac8748f1"
+  }
+]

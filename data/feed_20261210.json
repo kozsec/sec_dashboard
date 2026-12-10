@@ -1,5 +1,77 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "16:00",
+    "organization": "日産証券グループ",
+    "identifier": "8705",
+    "title": "個人情報の漏洩に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593631.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-10",
+    "time": "15:56",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-10",
+    "time": "15:50",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260036.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "東建コーポ",
+    "identifier": "1766",
+    "title": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "Ｇ－モイ",
+    "identifier": "5031",
+    "title": "当社サーバーへの不正アクセスに関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594405.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "Ｇ－モイ",
+    "identifier": "5031",
+    "title": "当社サーバーへの不正アクセスに伴う特別損失の計上及び業績予想の修正並びに役員報酬の減額に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594439.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "Ｇ－エブリー",
+    "identifier": "607A",
+    "title": "不正アクセスによる個人情報等の漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594569.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-10",
+    "time": "07:30",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-10",
     "time": "02:40",
@@ -7,5 +79,23 @@
     "identifier": null,
     "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
     "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月10日 ITパスポート試験（令和8年10月実施）の合格証書は12月9日（水曜日）発送済です",
+    "url": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pass.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-10",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "試験情報 2026年12月10日 情報マネジメント試験・基本情報技術者試験（令和8年10月実施）の合格証書は12月9日（水曜日）発送済です",
+    "url": "https://www.ipa.go.jp/shiken/mousikomi/cbt_sg_fe.html#cbt04"
   }
 ]
