@@ -1,5 +1,86 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Systerel S2OPC",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Sunhillo Sureline",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Dynon SkyView HDX EFIS",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Sungrow Logger1000A",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-10",
     "time": "19:00",
@@ -70,6 +151,15 @@
     "identifier": "607A",
     "title": "不正アクセスによる個人情報等の漏えいに関するお詫びとお知らせ",
     "url": "https://www.release.tdnet.info/inbs/140120261210594569.pdf"
+  },
+  {
+    "source": "セキュリティベンダー",
+    "date": "2026-12-10",
+    "time": "09:00",
+    "organization": "トレンドマイクロ",
+    "identifier": null,
+    "title": "2026年12月 セキュリティアップデート解説：Microsoft社は1,329件、Adobe社は116件の脆弱性に対応",
+    "url": "https://www.trendmicro.com/ja_jp/research/26/l/the-december-2026-security-update-review.html"
   },
   {
     "source": "海外セキュリティベンダー",

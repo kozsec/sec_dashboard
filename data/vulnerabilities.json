@@ -5,11 +5,11 @@
     "product": null,
     "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0048,
+    "epss_current": 0.01474,
     "cvss": 3.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
     "published": "2026/12/09",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-52910",
@@ -17,11 +17,11 @@
     "product": null,
     "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00157,
+    "epss_current": 0.00407,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/09",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-142748",
@@ -29,11 +29,11 @@
     "product": null,
     "title": "Microsoft .NET Framework Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.09176,
+    "epss_current": 0.99064,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/09",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-145717",
@@ -41,11 +41,11 @@
     "product": null,
     "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.04357,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/09",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-144435",
@@ -53,11 +53,11 @@
     "product": null,
     "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.0249,
     "cvss": 8.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/09",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-131530",
@@ -65,11 +65,11 @@
     "product": null,
     "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.02379,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/12/09",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-145693",
@@ -185,11 +185,11 @@
     "product": null,
     "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.62874,
+    "epss_current": 0.78206,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/23",
-    "last_update": "2026/12/03"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-134624",
@@ -557,11 +557,11 @@
     "product": null,
     "title": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
     "kev": "あり",
-    "epss_current": 0.76191,
+    "epss_current": 0.759,
     "cvss": 9.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
     "published": "2026/10/27",
-    "last_update": "2026/12/04"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-111497",
@@ -689,11 +689,11 @@
     "product": null,
     "title": "Fortinet Multiple Products Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01305,
+    "epss_current": 0.01365,
     "cvss": 6.0,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H",
     "published": "2026/10/16",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-21589",
@@ -1529,11 +1529,11 @@
     "product": "Server",
     "title": "TrueConf Server Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02193,
+    "epss_current": 0.27466,
     "cvss": 9.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/08/20",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-72529",
@@ -1565,11 +1565,11 @@
     "product": "Internet Key Exchange (IKE) Service Extensions",
     "title": "Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability",
     "kev": "あり",
-    "epss_current": 0.78001,
+    "epss_current": 0.7825,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/18",
-    "last_update": "2026/12/08"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-59310",
@@ -1661,11 +1661,11 @@
     "product": "LoadMaster",
     "title": "Progress LoadMaster Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99606,
+    "epss_current": 0.99794,
     "cvss": 9.6,
     "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/08/07",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-63077",
@@ -1865,11 +1865,11 @@
     "product": "FortiSandbox",
     "title": "Fortinet FortiSandbox OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.93575,
+    "epss_current": 0.93725,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/07/16",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-46817",
@@ -1913,11 +1913,11 @@
     "product": "SharePoint Server",
     "title": "Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability",
     "kev": "あり",
-    "epss_current": 0.76998,
+    "epss_current": 0.77317,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
     "published": "2026/07/14",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-15409",
@@ -1925,11 +1925,11 @@
     "product": "SMA1000 Appliances",
     "title": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
     "kev": "あり",
-    "epss_current": 0.91485,
+    "epss_current": 0.91476,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/07/14",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-15410",
