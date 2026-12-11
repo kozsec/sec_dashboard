@@ -1,0 +1,20 @@
+[
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "03:38",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+  }
+]

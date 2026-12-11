@@ -1,5 +1,14 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-11",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-11",
     "time": "19:25",
@@ -117,6 +126,16 @@
     "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
   },
   {
+    "source": "CISA KEV",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "Vite",
+    "product": "Vite",
+    "identifier": "CVE-2026-140097",
+    "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-140097&field_cve=&sort_by=field_date_added"
+  },
+  {
     "source": "IPA",
     "date": "2026-12-11",
     "time": null,
@@ -133,5 +152,23 @@
     "identifier": "試験情報",
     "title": "2026年12月11日 令和8年度前期試験の合格発表スケジュールを掲載しました",
     "url": "https://www.ipa.go.jp/shiken/2026/r08zenki_schedule.html"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "IR 8605 (Draft)",
+    "title": "Control Overlays for Securing SI Systems: Overview and Methodology",
+    "url": "https://csrc.nist.gov/pubs/ir/8605/ipd"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "Draft",
+    "title": "Control Overlays for Securing SI Systems: Controls for Securing Predictive SI Systems",
+    "url": "https://csrc.nist.gov/pubs/ir/8605/a/ipd"
   }
 ]

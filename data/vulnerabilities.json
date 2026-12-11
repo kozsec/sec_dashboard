@@ -1,11 +1,23 @@
 [
   {
+    "cve": "CVE-2026-140097",
+    "company": "Vite",
+    "product": null,
+    "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.0233,
+    "cvss": 9.1,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/12/11",
+    "last_update": "2026/12/11"
+  },
+  {
     "cve": "CVE-2026-23871",
     "company": "Meta Platforms",
     "product": null,
     "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01474,
+    "epss_current": 0.01586,
     "cvss": 3.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
     "published": "2026/12/09",
@@ -17,7 +29,7 @@
     "product": null,
     "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00407,
+    "epss_current": 0.0036,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/09",
@@ -29,7 +41,7 @@
     "product": null,
     "title": "Microsoft .NET Framework Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99064,
+    "epss_current": 0.9999,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/09",
@@ -41,7 +53,7 @@
     "product": null,
     "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
     "kev": "あり",
-    "epss_current": 0.04357,
+    "epss_current": 0.1246,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/09",
@@ -65,7 +77,7 @@
     "product": null,
     "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02379,
+    "epss_current": 0.09974,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/12/09",
@@ -77,11 +89,11 @@
     "product": null,
     "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03058,
+    "epss_current": 0.23785,
     "cvss": 9.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
     "published": "2026/12/07",
-    "last_update": "2026/12/08"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-139934",
@@ -149,11 +161,11 @@
     "product": null,
     "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.38507,
+    "epss_current": 0.3674,
     "cvss": 8.8,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/11/27",
-    "last_update": "2026/12/07"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-136716",
@@ -281,11 +293,11 @@
     "product": null,
     "title": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.37584,
+    "epss_current": 0.34317,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/11/28"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-90436",
@@ -293,11 +305,11 @@
     "product": null,
     "title": "Apache Axis Unsafe Reflection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.69493,
+    "epss_current": 0.6795,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
-    "last_update": "2026/12/08"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-115731",
@@ -365,11 +377,11 @@
     "product": null,
     "title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02678,
+    "epss_current": 0.02331,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/11/10",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-111560",
@@ -473,11 +485,11 @@
     "product": null,
     "title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
     "kev": "あり",
-    "epss_current": 0.57072,
+    "epss_current": 0.48817,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/03",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-118527",
@@ -509,11 +521,11 @@
     "product": null,
     "title": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
     "kev": "あり",
-    "epss_current": 0.76447,
+    "epss_current": 0.73405,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/10/29",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-76418",
@@ -545,11 +557,11 @@
     "product": null,
     "title": "Linux Kernel Missing Initialization of a Variable Vulnerability",
     "kev": "あり",
-    "epss_current": 0.23562,
+    "epss_current": 0.20541,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/10/28",
-    "last_update": "2026/11/30"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-48356",
@@ -569,11 +581,11 @@
     "product": null,
     "title": "Google Brotli Unchecked Return Value Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99998,
+    "epss_current": 0.99987,
     "cvss": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/27",
-    "last_update": "2026/12/07"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-114625",
@@ -701,11 +713,11 @@
     "product": null,
     "title": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
     "kev": "あり",
-    "epss_current": 0.90952,
+    "epss_current": 0.87758,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/15",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-105134",
@@ -785,11 +797,11 @@
     "product": null,
     "title": " ISC BIND Data Processing Errors Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99584,
+    "epss_current": 0.99585,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
     "published": "2026/10/08",
-    "last_update": "2026/10/25"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2016-3081",
@@ -809,11 +821,11 @@
     "product": null,
     "title": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03753,
+    "epss_current": 0.03194,
     "cvss": 4.9,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/10/08",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2021-3199",
@@ -833,11 +845,11 @@
     "product": null,
     "title": "ProFTPD Improper Access Control Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99497,
+    "epss_current": 0.9895,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/10/08",
-    "last_update": "2026/10/10"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-88779",
@@ -893,11 +905,11 @@
     "product": null,
     "title": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
     "kev": "あり",
-    "epss_current": 0.63987,
+    "epss_current": 0.60827,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/30",
-    "last_update": "2026/12/03"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-86950",
@@ -917,11 +929,11 @@
     "product": null,
     "title": "WordPress Core Remote File Inclusion Vulnerability",
     "kev": "あり",
-    "epss_current": 0.95769,
+    "epss_current": 0.93198,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/25",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-67279",
@@ -929,11 +941,11 @@
     "product": null,
     "title": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.13542,
+    "epss_current": 0.35599,
     "cvss": 6.9,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/25",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-65660",
@@ -941,11 +953,11 @@
     "product": null,
     "title": "Microsoft SharePoint Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.09852,
+    "epss_current": 0.08189,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/25",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-5430",
@@ -965,11 +977,11 @@
     "product": null,
     "title": "Adobe Commerce and Magento Incorrect Authorization Vulnerability ",
     "kev": "あり",
-    "epss_current": 0.91677,
+    "epss_current": 0.90491,
     "cvss": 9.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
     "published": "2026/09/24",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-93952",
@@ -989,11 +1001,11 @@
     "product": null,
     "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.34676,
+    "epss_current": 0.32917,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/22",
-    "last_update": "2026/12/07"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-93616",
@@ -1049,11 +1061,11 @@
     "product": null,
     "title": "Linux Kernel Race Condition Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01597,
+    "epss_current": 0.01247,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/18",
-    "last_update": "2026/12/07"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-53266",
@@ -1061,11 +1073,11 @@
     "product": null,
     "title": "Linux Kernel Out-of-Bounds Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00934,
+    "epss_current": 0.00729,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/09/18",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-76460",
@@ -1109,11 +1121,11 @@
     "product": null,
     "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.4016,
+    "epss_current": 0.38589,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/14",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-85706",
@@ -1121,11 +1133,11 @@
     "product": null,
     "title": "GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.97355,
+    "epss_current": 0.95495,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
     "published": "2026/09/11",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-84869",
@@ -1145,11 +1157,11 @@
     "product": null,
     "title": "JFrog Artifactory Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.20041,
+    "epss_current": 0.1696,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
     "published": "2026/09/11",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-42018",
@@ -1157,11 +1169,11 @@
     "product": null,
     "title": "JFrog Artifactory Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.51329,
+    "epss_current": 0.46296,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/09/11",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-86060",
@@ -1217,11 +1229,11 @@
     "product": null,
     "title": "Google Chromium V8 Out of Bounds Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03849,
+    "epss_current": 0.03004,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/09/09",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-20079",
@@ -1289,11 +1301,11 @@
     "product": null,
     "title": "Google Chromium V8 Type Confusion Vulnerability",
     "kev": "あり",
-    "epss_current": 0.60004,
+    "epss_current": 0.55703,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/09/04",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-59822",
@@ -1301,11 +1313,11 @@
     "product": null,
     "title": "BerriAI LiteLLM Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.13541,
+    "epss_current": 0.12235,
     "cvss": 8.8,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/02",
-    "last_update": "2026/12/03"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-48710",
@@ -1337,11 +1349,11 @@
     "product": null,
     "title": "JFrog Artifactory Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.89947,
+    "epss_current": 0.87533,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/02",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-9586",
@@ -1409,11 +1421,11 @@
     "product": null,
     "title": "Ajax.NET Professional Deserialization of Untrusted Data Vulnerability",
     "kev": "あり",
-    "epss_current": 0.82578,
+    "epss_current": 0.79342,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/26",
-    "last_update": "2026/09/24"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2015-3246",
@@ -1481,11 +1493,11 @@
     "product": null,
     "title": "Gitea Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99047,
+    "epss_current": 0.98541,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/25",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-21962",
@@ -1493,11 +1505,11 @@
     "product": null,
     "title": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
     "kev": "あり",
-    "epss_current": 0.74282,
+    "epss_current": 0.72111,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
     "published": "2026/08/24",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-69836",
@@ -1601,11 +1613,11 @@
     "product": "macOS",
     "title": "Apple macOS Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.18057,
+    "epss_current": 0.15192,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/18",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2025-62593",
@@ -1625,11 +1637,11 @@
     "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) ",
     "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02177,
+    "epss_current": 0.01867,
     "cvss": 8.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
     "published": "2026/08/11",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-68820",
@@ -1649,11 +1661,11 @@
     "product": "Metabase",
     "title": "Metabase SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99095,
+    "epss_current": 0.98653,
     "cvss": 10.0,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/08/11",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-8037",
@@ -1673,11 +1685,11 @@
     "product": "TeamCity",
     "title": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
     "kev": "あり",
-    "epss_current": 0.93936,
+    "epss_current": 0.92817,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/05",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-18556",
@@ -1709,11 +1721,11 @@
     "product": "Langflow",
     "title": "IBM Langflow Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.70879,
+    "epss_current": 0.68055,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/04",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-18577",
@@ -1793,11 +1805,11 @@
     "product": "Core",
     "title": "WordPress Core SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.89128,
+    "epss_current": 0.87826,
     "cvss": 5.9,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/07/21",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-63030",
@@ -1805,11 +1817,11 @@
     "product": "Core",
     "title": "WordPress Core Interpretation Conflict Vulnerability",
     "kev": "あり",
-    "epss_current": 0.96261,
+    "epss_current": 0.93994,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/07/21",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-0770",
@@ -1997,11 +2009,11 @@
     "product": "Langflow",
     "title": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
     "kev": "あり",
-    "epss_current": 0.69162,
+    "epss_current": 0.64843,
     "cvss": 8.4,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L",
     "published": "2026/07/07",
-    "last_update": "2026/12/03"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-56290",
@@ -2021,11 +2033,11 @@
     "product": "ColdFusion",
     "title": "Adobe ColdFusion Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99903,
+    "epss_current": 0.99871,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/07/07",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-45659",
@@ -2057,11 +2069,11 @@
     "product": "Windchill and FlexPLM",
     "title": "PTC Windchill and FlexPLM Improper Input Validation Vulnerability",
     "kev": "あり",
-    "epss_current": 0.46049,
+    "epss_current": 0.42329,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:U/V:C/RE:X/U:Red",
     "published": "2026/06/25",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-20230",
@@ -2093,11 +2105,11 @@
     "product": "UniFi OS",
     "title": "Ubiquiti UniFi OS Improper Input Validation Vulnerability",
     "kev": "あり",
-    "epss_current": 0.90032,
+    "epss_current": 0.88076,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/06/23",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-34909",
@@ -2105,11 +2117,11 @@
     "product": "UniFi OS",
     "title": "Ubiquiti UniFi OS Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.88319,
+    "epss_current": 0.85272,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/06/23",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-34908",
@@ -2117,11 +2129,11 @@
     "product": "UniFi OS",
     "title": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
     "kev": "あり",
-    "epss_current": 0.88899,
+    "epss_current": 0.84338,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/06/23",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-20253",
@@ -2201,11 +2213,11 @@
     "product": "Chromium V8",
     "title": "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02433,
+    "epss_current": 0.02119,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/06/09",
-    "last_update": "2026/12/03"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-7473",
@@ -2261,11 +2273,11 @@
     "product": "Serv-U",
     "title": "SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability",
     "kev": "あり",
-    "epss_current": 0.87267,
+    "epss_current": 0.8546,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
     "published": "2026/06/05",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-45247",
@@ -2321,11 +2333,11 @@
     "product": "PAN-OS",
     "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
     "kev": "あり",
-    "epss_current": 0.96119,
+    "epss_current": 0.95003,
     "cvss": 7.8,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:H/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:N/R:A/V:D/RE:M/U:Red",
     "published": "2026/05/29",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-48027",
@@ -2381,11 +2393,11 @@
     "product": "Core",
     "title": "Drupal Core SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.90766,
+    "epss_current": 0.89405,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/05/22",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2025-34291",
@@ -2393,11 +2405,11 @@
     "product": "Langflow",
     "title": "Langflow Origin Validation Error Vulnerability",
     "kev": "あり",
-    "epss_current": 0.93656,
+    "epss_current": 0.92234,
     "cvss": 9.4,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/05/21",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/11"
   },
   {
     "cve": "CVE-2026-34926",

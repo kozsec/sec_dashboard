@@ -81,6 +81,15 @@
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
   },
   {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-10",
     "time": "19:00",
