@@ -4,20 +4,35 @@
     "description": "CISA BOD 26-04に基づく、リスクを踏まえたセキュリティ更新の優先順位付け。",
     "url": "./article/BOD26-04/index.html",
     "major_category": "Security",
-    "sub_category": "脆弱性管理"
+    "middle_category": "脆弱性管理",
+    "minor_category": "脆弱性対応",
+    "last_updated": "2026/10/26"
   },
   {
     "title": "個人情報の分類",
     "description": "個人情報の定義・分類と、漏えい時の報告に関する整理。",
     "url": "./article/PII_define/index.html",
     "major_category": "Security",
-    "sub_category": "個人情報保護"
+    "middle_category": "個人情報保護",
+    "minor_category": "法令・制度",
+    "last_updated": "2026/10/26"
   },
   {
     "title": "Nmapでのネットワーク調査（Mac編）",
     "description": "Nmapを用いたホスト探索、ポートスキャン、機器特定とネットワーク図への整理。",
     "url": "./article/nmap/index.html",
     "major_category": "Security",
-    "sub_category": "ツール"
+    "middle_category": "セキュリティツール",
+    "minor_category": "ネットワーク調査",
+    "last_updated": "2026/10/28"
+  },
+  {
+    "title": "5S",
+    "description": "整理・整頓・清掃・清潔・躾から考える、職場管理の基本活動。",
+    "url": "./article/5s/index.html",
+    "major_category": "Business",
+    "middle_category": "現場管理",
+    "minor_category": "5S",
+    "last_updated": "2026/12/12"
   }
 ]
