@@ -13,52 +13,77 @@ fetch("./config/articles.json")
 
         const filters = document.createElement("div");
         filters.className = "article-filters";
-        const selected = { major_category: new Set(), sub_category: new Set() };
+        const selected = { major_category: "", middle_category: "", minor_category: "" };
         const definitions = [
             { key: "major_category", label: "大カテゴリ" },
-            { key: "sub_category", label: "中カテゴリ" }
+            { key: "middle_category", label: "中カテゴリ" },
+            { key: "minor_category", label: "小カテゴリ" }
         ];
+        const selects = {};
 
-        definitions.forEach(({ key, label }) => {
+        definitions.forEach(({ key, label }, index) => {
             const section = document.createElement("section");
             section.className = "article-filter-section";
             const heading = document.createElement("h3");
             heading.textContent = label;
-            const options = document.createElement("div");
-            options.className = "article-filter-options";
-            [...new Set(articles.map(article => article[key]).filter(Boolean))]
-                .sort((a, b) => a.localeCompare(b, "ja"))
-                .forEach(value => {
-                    const button = document.createElement("button");
-                    button.type = "button";
-                    button.className = "article-filter-button";
-                    button.textContent = value;
-                    button.setAttribute("aria-pressed", "false");
-                    button.addEventListener("click", () => {
-                        if (selected[key].has(value)) selected[key].delete(value);
-                        else selected[key].add(value);
-                        button.classList.toggle("is-selected", selected[key].has(value));
-                        button.setAttribute("aria-pressed", String(selected[key].has(value)));
-                        render();
-                    });
-                    options.appendChild(button);
-                });
-            section.append(heading, options);
+            const select = document.createElement("select");
+            select.className = "article-category-select";
+            select.setAttribute("aria-label", label);
+            select.addEventListener("change", () => {
+                selected[key] = select.value;
+                if (key === "major_category") {
+                    selected.middle_category = "";
+                    selected.minor_category = "";
+                } else if (key === "middle_category") {
+                    selected.minor_category = "";
+                }
+                updateFilters();
+                render();
+            });
+            selects[key] = select;
+            section.append(heading, select);
             filters.appendChild(section);
         });
+
+        function matchingArticles(level) {
+            return articles.filter(article =>
+                (!selected.major_category || article.major_category === selected.major_category) &&
+                (level < 2 || !selected.middle_category || article.middle_category === selected.middle_category) &&
+                (level < 3 || !selected.minor_category || article.minor_category === selected.minor_category)
+            );
+        }
+
+        function updateFilters() {
+            definitions.forEach(({ key }, index) => {
+                const select = selects[key];
+                const previous = selected[key];
+                const available = matchingArticles(index).map(article => article[key]).filter(Boolean);
+                const values = [...new Set(available)].sort((a, b) => a.localeCompare(b, "ja"));
+                select.replaceChildren();
+                const placeholder = document.createElement("option");
+                placeholder.value = "";
+                placeholder.textContent = `${definitions[index].label}を選択`;
+                select.appendChild(placeholder);
+                values.forEach(value => {
+                    const option = document.createElement("option");
+                    option.value = value;
+                    option.textContent = value;
+                    select.appendChild(option);
+                });
+                if (values.includes(previous)) select.value = previous;
+                else selected[key] = "";
+                select.disabled = index > 0 && !selected[definitions[index - 1].key];
+            });
+        }
 
         const clear = document.createElement("button");
         clear.type = "button";
         clear.className = "article-clear";
         clear.textContent = "検索・カテゴリ条件をクリア ↺";
         clear.addEventListener("click", () => {
-            selected.major_category.clear();
-            selected.sub_category.clear();
-            filters.querySelectorAll("button").forEach(button => {
-                button.classList.remove("is-selected");
-                button.setAttribute("aria-pressed", "false");
-            });
+            Object.keys(selected).forEach(key => selected[key] = "");
             search.value = "";
+            updateFilters();
             render();
         });
 
@@ -70,10 +95,11 @@ fetch("./config/articles.json")
         function render() {
             const keyword = search.value.trim().toLocaleLowerCase("ja");
             const filtered = articles.filter(article => {
-                const searchable = [article.title, article.description, article.major_category, article.sub_category].join(" ").toLocaleLowerCase("ja");
+                const searchable = [article.title, article.description, article.major_category, article.middle_category, article.minor_category].join(" ").toLocaleLowerCase("ja");
                 return searchable.includes(keyword)
-                    && (selected.major_category.size === 0 || selected.major_category.has(article.major_category))
-                    && (selected.sub_category.size === 0 || selected.sub_category.has(article.sub_category));
+                    && (!selected.major_category || article.major_category === selected.major_category)
+                    && (!selected.middle_category || article.middle_category === selected.middle_category)
+                    && (!selected.minor_category || article.minor_category === selected.minor_category);
             });
             count.textContent = `${filtered.length} / ${articles.length} 件`;
             results.replaceChildren();
@@ -92,19 +118,24 @@ fetch("./config/articles.json")
                 link.textContent = article.title;
                 const description = document.createElement("p");
                 description.textContent = article.description || "";
-                const major = document.createElement("span");
-                major.className = "article-category";
-                major.textContent = article.major_category;
-                const minor = document.createElement("span");
-                minor.className = "article-category";
-                minor.textContent = article.sub_category;
-                item.append(link, description, major, minor);
+                const categories = document.createElement("div");
+                [article.major_category, article.middle_category, article.minor_category].filter(Boolean).forEach(value => {
+                    const tag = document.createElement("span");
+                    tag.className = "article-category";
+                    tag.textContent = value;
+                    categories.appendChild(tag);
+                });
+                const updated = document.createElement("span");
+                updated.className = "article-updated";
+                updated.textContent = `最終更新：${article.last_updated || "未確認"}`;
+                item.append(link, description, categories, updated);
                 results.appendChild(item);
             });
         }
 
         container.append(search, filters, clear, count, results);
         search.addEventListener("input", render);
+        updateFilters();
         render();
     })
     .catch(error => {
