@@ -1,0 +1,23 @@
+[
+  {
+    "title": "BOD26-04",
+    "description": "CISA BOD 26-04に基づく、リスクを踏まえたセキュリティ更新の優先順位付け。",
+    "url": "./article/BOD26-04/index.html",
+    "major_category": "Security",
+    "sub_category": "脆弱性管理"
+  },
+  {
+    "title": "個人情報の分類",
+    "description": "個人情報の定義・分類と、漏えい時の報告に関する整理。",
+    "url": "./article/PII_define/index.html",
+    "major_category": "Security",
+    "sub_category": "個人情報保護"
+  },
+  {
+    "title": "Nmapでのネットワーク調査（Mac編）",
+    "description": "Nmapを用いたホスト探索、ポートスキャン、機器特定とネットワーク図への整理。",
+    "url": "./article/nmap/index.html",
+    "major_category": "Security",
+    "sub_category": "ツール"
+  }
+]
