@@ -684,3 +684,40 @@ h1 {
         print-color-adjust: exact;
     }
 }
+/*記事本文のリスト・表*/
+.article-section ul,
+.article-section ol {
+    margin: 0 0 4mm;
+    padding-left: 1.5em;
+    font-size: 10.5pt;
+    line-height: 1.9;
+}
+
+.article-section li {
+    font-size: 10.5pt;
+    line-height: 1.9;
+}
+
+.article-section table {
+    width: 100%;
+    margin: 4mm 0;
+    border-collapse: collapse;
+    border: 0;
+    font-size: 10.5pt;
+    line-height: 1.7;
+}
+
+.article-section th,
+.article-section td {
+    padding: 2.5mm 3mm;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-section thead th {
+    border-top: 1px solid var(--line);
+    font-weight: 700;
+}
+
