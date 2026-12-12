@@ -2,6 +2,24 @@
   {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-12",
+    "time": "12:20",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "06:40",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
     "time": "03:38",
     "organization": "Palo Alto Networks Unit 42",
     "identifier": null,
