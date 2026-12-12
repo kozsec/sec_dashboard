@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>抜取検査 | BUSINESS POST by koz</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<main class="book">
+<article class="page cover-page">
+<header class="cover-header">
+<p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+<h1>抜取検査</h1>
+<p class="cover-title">一部を調べて、ロット全体を判断する</p>
+<p class="cover-description">OC曲線・AQL・LTPD・サンプルサイズとロットの関係</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/13</span></div>
+</header>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">01</span>抜取検査とは</h1><p class="lead">ロットから一部の製品を抽出し、その結果を使ってロットの合否を判定する品質管理手法。</p></header>
+<section class="article-section">
+<h2>全数検査との違い</h2>
+<p>全数検査はロット内の製品すべてを検査する方法です。一方、抜取検査ではロットから所定数のサンプルを選び、検査結果をもとにロットを受け入れるか、拒否するかを決めます。</p>
+<p>検査に破壊試験が必要な場合や、全数確認に多大な時間・費用がかかる場合、抜取検査は現実的な選択肢になります。ただし、サンプルだけを調べるため、不良品を含むロットを受け入れる可能性も、不良品が少ないロットを拒否する可能性もあります。</p>
+<h2>基本用語</h2>
+<ul><li>ロット：合否判定の対象となる製品のまとまり。</li><li>サンプル（標本）：ロットから抽出して検査する製品。</li><li>サンプルサイズ n：検査対象として抜き取る個数。</li><li>合格判定個数 Ac：サンプル中の不良数がこの値以下なら合格。</li><li>不合格判定個数 Re：不良数がこの値以上なら不合格。通常、単回抜取では Re=Ac+1。</li></ul>
+<p>抜取検査は「ロットの品質を完全に測定する」ものではなく、定めた判定ルールに基づいて受入れ判断を行う仕組みです。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">サンプルが合格なら、ロット全部が良品ということだな？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">いいえ。抜取検査は確率に基づく判断です。不良品が混じっていても合格することがあります。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">02</span>判定の仕組みとリスク</h1><p class="lead">サンプルの不良数が判定基準に収まるかどうかで、ロットの受入れを決める。</p></header>
+<section class="article-section">
+<h2>単回抜取検査の例</h2>
+<p>たとえば、ロットから n=80 個を抜き取り、合格判定個数 Ac=2 と定めた場合、サンプル中の不良数が2個以下ならロットを受け入れ、3個以上なら拒否します。</p>
+<p>このルールはサンプルの結果に基づくため、ロットに不良品が存在していても、たまたまサンプルに不良が含まれなければ合格します。反対に、品質の良いロットでもサンプルに不良が集中すると拒否される場合があります。</p>
+<h2>生産者リスクと消費者リスク</h2>
+<ul><li>生産者リスク（α）：良好な品質のロットが、抜取結果によって拒否される確率。</li><li>消費者リスク（β）：望ましくない品質のロットが、抜取結果によって受け入れられる確率。</li></ul>
+<p>検査計画は、どちらか一方のリスクだけをゼロにするのではなく、品質水準・検査コスト・供給者と購入者の利害を踏まえて設計します。サンプル数や合格判定個数を厳しくすると一般に受入れ確率は下がりますが、検査負担も増えます。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">抜取検査は「誤判定をどこまで許容するか」を含む設計なんだ。判定ルールだけでなく、両者のリスクを考える必要があるね。</div></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">03</span>OC曲線</h1><p class="lead">検査計画が、品質水準ごとにロットを受け入れる確率を示した曲線。</p></header>
+<section class="article-section">
+<h2>Operating Characteristic Curve</h2>
+<p>OC曲線（Operating Characteristic curve、検査特性曲線）は、ロットの不良率を横軸、抜取検査でロットが合格する確率を縦軸にとったものです。検査計画（サンプルサイズ n、合格判定個数 Ac）ごとに曲線が決まります。</p>
+<p>品質が良い、つまり不良率が低いロットほど受入れ確率は高くなり、品質が悪くなるほど受入れ確率は低くなるのが一般的です。ただし、曲線は段階的・確率的なものであり、ある不良率を境に合否が確実に切り替わるわけではありません。</p>
+<h2>曲線から読み取れること</h2>
+<ul><li>ある不良率のロットが、どの程度の確率で合格するか。</li><li>検査計画が良品ロットと不良ロットをどれほど区別できるか。</li><li>サンプル数や合格判定個数を変えたとき、受入れ確率がどう変わるか。</li></ul>
+<p>OC曲線が急峻な計画は、品質水準の違いに対して受入れ確率が大きく変化します。曲線が緩やかな計画では、品質が異なるロットでも受入れ確率に差が出にくく、判別力が低いといえます。</p>
+<h2>二項分布による表現</h2>
+<p>ロットが十分大きく、各抽出が独立とみなせる近似では、不良率 p、サンプルサイズ n、合格判定個数 c の単回抜取検査の受入れ確率は次のように表せます。</p>
+<p><strong>P(受入れ)=Σ(k=0からc) C(n,k) p<sup>k</sup>(1−p)<sup>n−k</sup></strong></p>
+<p>これはサンプル中の不良数が c 個以下となる確率です。有限ロットから非復元で抽出する場合は、二項分布ではなく超幾何分布による計算がより正確です。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">OC曲線を見ると、例えば不良率2%のロットをこの計画で何割受け入れるのか、確率として確認できます。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">合格・不合格の線だけでなく、その境目にある受入れ確率を見るのがポイントだな。</div></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">04</span>AQLとLTPD</h1><p class="lead">供給者側・購入者側の品質要求を、抜取計画の設計に結びつける指標。</p></header>
+<section class="article-section">
+<h2>AQL：合格品質水準</h2>
+<p>AQL（Acceptance Quality Limit／合格品質限界）は、抜取検査体系で検査計画を選ぶ際に用いる品質水準です。一般に、継続的なロット群に対して、所定の検査方式・切替ルール等の下で受入れ可能な工程品質を表す基準として扱われます。</p>
+<p>AQLは「この不良率以下なら、どのロットも必ず合格する」という保証値ではありません。また、AQLそのものがロットに許容される不良品数を直接指定するものでもありません。実際の判定はサンプルサイズ、Ac/Re、検査水準、方式などに依存します。</p>
+<h2>LTPD：ロット許容不良率</h2>
+<p>LTPD（Lot Tolerance Percent Defective／ロット許容不良率）は、個々のロットとして購入者が望ましくないと考える品質水準を示す概念です。関連するOC曲線上では、その品質水準のロットを誤って受け入れる確率、すなわち消費者リスク β と結びつけて検討されます。</p>
+<p>例として、LTPDに相当する不良率のロットを受け入れる確率を5%以下にしたい、という購入者側の要求を設計条件にできます。ただし、LTPDの定義・用語や保証の扱いは規格・契約・採用する計画によって確認が必要です。</p>
+<h2>AQLとLTPDの違い</h2>
+<table><thead><tr><th>観点</th><th>AQL</th><th>LTPD</th></tr></thead><tbody>
+<tr><td>主な視点</td><td>供給者・工程品質側</td><td>購入者・個別ロット側</td></tr>
+<tr><td>考え方</td><td>良好とみなす品質水準の基準</td><td>受け入れたくない品質水準</td></tr>
+<tr><td>OC曲線上</td><td>高い受入れ確率を期待する点として検討</td><td>受入れ確率を低く抑える点として検討</td></tr>
+</tbody></table>
+<p>両者は同じ意味ではありません。AQLを設定しただけで、LTPD水準のロットを拒否する確率まで自動的に保証されるわけではありません。消費者リスクを明確にしたい場合は、OC曲線や別途のリスク条件を確認します。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">AQLを決めれば、一定の不良率を超えたロットは必ず落ちるのか？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">必ずではありません。AQLは計画選択の基準で、個々のロットの合否は抜取結果と判定ルールで決まります。LTPD側の受入れリスクも別に見ます。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">05</span>サンプルサイズとロットの関係</h1><p class="lead">ロットが大きくなったからといって、サンプル数を同じ比率で増やすとは限らない。</p></header>
+<section class="article-section">
+<h2>サンプルサイズを決める要素</h2>
+<p>必要なサンプルサイズは、ロットサイズだけで決まるものではありません。主に、求める検査判別力、AQLやLTPDなどの品質水準、許容する生産者・消費者リスク、合格判定個数、適用規格や検査方式によって決まります。</p>
+<p>標準的な属性抜取検査では、ロットサイズと検査水準からサンプル文字（コード）を求め、AQLや検査方式に応じたサンプルサイズ・合格判定個数を表から選ぶ方式があります。したがって「ロットが2倍ならサンプルも2倍」という単純な比例関係ではありません。</p>
+<h2>ロットサイズが大きいとき</h2>
+<p>ロットサイズが大きくなると、同じサンプル数でもロット全体に占める検査割合は小さくなります。しかし、ロットが十分大きい領域では、受入れ確率はロットサイズそのものよりも、不良率・サンプルサイズ・判定個数によって大きく左右されます。</p>
+<p>逆に、ロットが小さくサンプル数がロットサイズに対して大きい場合、有限ロットからの非復元抽出の効果が無視できません。ロット内の不良品総数が限られるため、超幾何分布を用いると二項近似と異なる受入れ確率になることがあります。</p>
+<h2>実務上の整理</h2>
+<ul><li>大ロット：一定の判別力を確保するため、サンプル数・Acを検査計画に従って選ぶ。</li><li>小ロット：検査割合が大きくなりやすく、全数検査が合理的な場合もある。</li><li>ロットサイズ変更：適用規格の表や計画条件に従ってサンプルサイズを再確認する。</li><li>同じ n でも Ac が違えばOC曲線は変わり、同じAQLでもリスク特性は異なる。</li></ul>
+<aside class="note-box"><h3>重要なポイント</h3><p>サンプル数は「ロットの何％を調べるか」だけで決めるのではなく、どの品質水準のロットをどの確率で受け入れたいか、という検査特性から設計します。</p></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">ロットサイズに比例して抜取数を増やす、という発想ではないよ。目標とするリスクと識別性能が設計の軸になるんだ。</div></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">06</span>検査計画の選択と運用</h1><p class="lead">標準表を使う場合も、適用条件・切替ルール・検査の実効性を確認する。</p></header>
+<section class="article-section">
+<h2>規格に基づく計画</h2>
+<p>代表的な属性抜取検査体系として、ISO 2859-1および対応するJIS Z 9015-1があります。AQLを基準に、ロットサイズ、検査水準、通常・きつい・ゆるい検査などの条件から計画を選びます。規格の表を使用する際は、版、適用範囲、切替手順を確認してください。</p>
+<h2>単回・二回・多回抜取</h2>
+<ul><li>単回抜取：1回のサンプルで合否判定する。運用が比較的簡単。</li><li>二回抜取：第1サンプルで決まらない場合、第2サンプルを追加して判定。</li><li>多回抜取：複数段階に分け、段階ごとの累積結果で判定する。</li></ul>
+<p>二回・多回抜取は、平均検査個数を抑えられる可能性がありますが、判定手順や記録管理は複雑になります。</p>
+<h2>抜取検査だけに依存しない</h2>
+<p>抜取検査はロット受入れの判定手段であり、工程内の品質を改善する活動の代替ではありません。工程能力、原因分析、是正処置、供給者管理、トレーサビリティと組み合わせて運用することが重要です。</p>
+<p>また、検査対象の選び方が偏ると、統計的な前提が崩れます。サンプルはロットを代表するよう無作為に抽出し、検査方法・判定基準・測定器の妥当性を整備します。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">規格表は便利ですが、AQLだけを見て表を選ぶのではなく、ロットサイズや検査水準、切替ルールを含めて適用します。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">07</span>まとめ</h1><p class="lead">抜取検査は、品質と検査負担のバランスを確率的に設計する仕組み。</p></header>
+<section class="article-section">
+<ul><li>抜取検査はサンプルの結果からロットの受入れを判断するため、誤判定リスクがある。</li><li>OC曲線は品質水準ごとのロット受入れ確率を示し、検査計画の判別力を可視化する。</li><li>AQLは検査体系で計画を選ぶ品質水準の基準、LTPDは購入者が望ましくないとするロット品質水準の考え方。</li><li>サンプルサイズはロットサイズに単純比例せず、品質水準・リスク・判定個数・規格体系によって決まる。</li><li>小ロットでは有限ロット効果が大きくなり得るため、抽出モデルや全数検査の合理性も検討する。</li></ul>
+<h2>参考資料</h2>
+<ul>
+<li>ISO 2859-1, Sampling procedures for inspection by attributes — Part 1: Sampling schemes indexed by acceptance quality limit (AQL) for lot-by-lot inspection.</li>
+<li>JIS Z 9015-1（計数値検査に対する抜取検査手順—第1部：ロットごとの検査に માટેのAQL指標型抜取検査方式）※正式名称・適用版はJIS検索で確認。</li>
+<li>NIST/SEMATECH e-Handbook of Statistical Methods — Acceptance Sampling.</li>
+<li>ASQ — Acceptance Sampling and OC Curves（品質管理・抜取検査に関する解説資料）。</li>
+</ul>
+<p>※本稿は抜取検査の基本概念を説明するものです。実際の受入れ判定は、契約・製品規格・採用するJIS/ISO規格の最新版および顧客要求に従ってください。AQLやLTPDはロット品質の保証を意味しません。</p>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
+</article>
+</main>
+<div id="bottom-nav"></div><script src="../../js/menu.js"></script>
+</body></html>
