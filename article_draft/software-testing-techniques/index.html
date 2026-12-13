@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ソフトウェアのテスト手法 | BUSINESS POST by koz</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<main class="book">
+<article class="page cover-page"><header class="cover-header">
+<p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+<h1>ソフトウェアの<br>テスト手法</h1>
+<p class="cover-title">品質を確かめ、変更の影響を見つける</p>
+<p class="cover-description">回帰テスト・A/Bテスト・同値分割・分岐テスト・ホワイトボックステスト</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/13</span></div>
+</header></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">01</span>ソフトウェアテストの目的</h1><p class="lead">テストは、欠陥の存在や品質上のリスクを明らかにするための活動である。</p></header>
+<section class="article-section">
+<h2>何を確認するのか</h2>
+<p>ソフトウェアテストは、プログラムやシステムが要求・仕様に沿って動作するか、また想定外の条件で問題を起こさないかを評価する活動です。テストによって欠陥を発見し、リリース判断や改善に必要な情報を得ます。</p>
+<p>テストを実施しても、すべての欠陥が存在しないことを証明できるわけではありません。限られた時間・資源のなかで、リスクの高い機能や利用条件を優先して検証します。</p>
+<h2>観点による分類</h2>
+<ul><li>テストレベル：単体テスト、結合テスト、システムテスト、受入テスト。</li><li>テスト設計：ブラックボックス、ホワイトボックス、経験ベース。</li><li>目的・実施局面：回帰テスト、性能テスト、セキュリティテスト、探索的テストなど。</li></ul>
+<p>これらは同じ分類軸ではありません。たとえば「回帰テスト」は目的・実施局面、「ホワイトボックス」は設計観点、「単体テスト」はテストレベルを表します。組み合わせて使うことができます。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">テストを全部通過すれば、バグはないと言えるのか？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">いいえ。テストは欠陥がないことの証明ではなく、検証した範囲で問題を発見し、残るリスクを判断するためのものです。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">02</span>回帰テスト</h1><p class="lead">変更によって、既存機能が壊れていないかを確かめる。</p></header>
+<section class="article-section">
+<h2>Regression Testing</h2>
+<p>回帰テストは、修正・機能追加・設定変更などを行った後に、変更箇所以外も含め既存機能が従来どおり動作するかを確認するテストです。新しい変更が別の機能に副作用を与える「デグレード（regression）」を検出することが主な目的です。</p>
+<p>たとえば、会員登録画面の入力チェックを変更した場合、登録処理だけでなくログイン、パスワード再設定、会員情報更新など関連機能を再確認します。</p>
+<h2>効率的な実施</h2>
+<ul><li>変更内容と依存関係から影響範囲を分析する。</li><li>重要機能・高リスク領域を優先してテストケースを選ぶ。</li><li>繰り返し実施する確認は自動化し、CI/CDに組み込む。</li><li>テストデータや環境の差異を管理し、再現性を確保する。</li></ul>
+<p>回帰テストは「毎回すべてのテストを実行すること」と同義ではありません。全件実行が難しい場合は、リスクベースで選定し、未実施範囲を明確にします。</p>
+</section>
+<section class="conversation"><div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">直したところだけ確認して安心すると、別の場所で起きた副作用を見逃す。回帰テストはその防波堤だね。</div></div></div></section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">03</span>A/Bテスト</h1><p class="lead">複数の案を利用者群に提示し、指標を比較して効果を評価する。</p></header>
+<section class="article-section">
+<h2>実験による比較</h2>
+<p>A/Bテストは、現行案（A）と変更案（B）など、複数のバージョンを利用者に割り当て、事前に定めた評価指標を比較する実験手法です。Web画面の文言・配置、導線、機能変更などが利用行動や成果に与える影響を測る用途で使われます。</p>
+<p>例として、購入ボタンの配置を変えた画面をランダムに利用者へ表示し、購入完了率や離脱率を比較します。単にBの数値が高かったというだけでなく、差が偶然によるものか、実務上意味のある大きさかを検討します。</p>
+<h2>設計上のポイント</h2>
+<ul><li>仮説と主要評価指標を実験前に決める。</li><li>割付をランダム化し、群間の偏りを抑える。</li><li>必要なサンプルサイズと実施期間を見積もる。</li><li>複数指標・途中経過の確認による誤判定に注意する。</li><li>ユーザー体験や公平性、プライバシーへの影響も確認する。</li></ul>
+<p>A/Bテストは通常、統計的・実験的な比較を伴うため、単に2つの画面を見比べることとは異なります。機能の正しさを確認する通常のテストを代替するものでもありません。</p>
+</section>
+<section class="conversation"><div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">A/Bテストは「どちらが正しく動くか」ではなく、「どちらの案が設定した成果指標を改善するか」を検証する実験です。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div></section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">04</span>同値分割法と境界値分析</h1><p class="lead">入力条件をグループ化し、代表値と境界付近を重点的に検証する。</p></header>
+<section class="article-section">
+<h2>同値分割法（Equivalence Partitioning）</h2>
+<p>同値分割法は、入力や状態を、同じような結果・処理になると想定されるグループ（同値クラス）に分け、各クラスから代表値を選んでテストする技法です。全入力を試すことが現実的でない場合に、テスト数を抑えながら網羅性を確保します。</p>
+<p>たとえば年齢入力が18歳以上65歳以下を受け付ける仕様なら、18歳未満、18〜65歳、66歳以上という有効・無効クラスに分け、各クラスの代表値を試します。</p>
+<h2>境界値分析（Boundary Value Analysis）</h2>
+<p>欠陥は範囲の端や切り替わり条件に発生しやすいため、境界値分析では境界そのものと、その直前・直後を重点的にテストします。上の例なら17、18、19、64、65、66歳などを確認します。</p>
+<h2>使い分け</h2>
+<ul><li>同値分割：入力領域を意味のあるクラスに分け、代表値を選ぶ。</li><li>境界値分析：クラス間の境目や端点付近を細かく確認する。</li><li>組み合わせ：同値クラスの代表値を選び、その境界値を追加すると効率的。</li></ul>
+<p>仕様が「18歳以上65歳未満」なのか「18歳以上65歳以下」なのかで期待結果は変わります。テスト設計前に条件の表現を明確にすることが不可欠です。</p>
+</section>
+<section class="conversation"><div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">年齢を1から100まで全部試さなくてもいいのか？</div></div></div><div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">同じ処理になる入力群を分けて代表値を選び、特に境界の前後を確認します。ただし、リスクや仕様に応じてテストを追加します。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div></section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">05</span>ブランチテストとホワイトボックステスト</h1><p class="lead">プログラム内部の制御構造を把握し、分岐や経路が適切に検証されたかを確認する。</p></header>
+<section class="article-section">
+<h2>ホワイトボックステスト</h2>
+<p>ホワイトボックステストは、ソースコードや内部構造を踏まえてテストケースを設計する技法です。処理の流れ、条件式、分岐、ループなどに着目し、内部ロジックが意図どおり動くかを検証します。ブラックボックステストが仕様・入出力を中心に設計するのに対し、内部構造を手掛かりにする点が特徴です。</p>
+<h2>ステートメント（命令）カバレッジ</h2>
+<p>ステートメントカバレッジは、テストによって実行された命令文の割合を測ります。命令をすべて実行しても、条件の真偽両方やすべての分岐結果が確認されたとは限りません。</p>
+<h2>ブランチテスト（分岐テスト）</h2>
+<p>ブランチテストは、if文やcase文などの制御構造で生じる各分岐結果を実行するようにテストケースを設計します。たとえば「残高が十分なら承認、足りなければ拒否」という条件では、承認側と拒否側の双方を通すテストが必要です。</p>
+<p>ブランチカバレッジは、実行した分岐結果の割合を示します。ステートメントカバレッジより強い確認になる場合がありますが、複合条件のすべての組合せや、すべての実行経路を保証するものではありません。</p>
+<h2>より強い網羅基準</h2>
+<ul><li>条件カバレッジ：個々の条件が真・偽の双方になることを確認。</li><li>条件／判定カバレッジ（MC/DC）：各条件が判定結果に独立して影響することを確認。</li><li>パスカバレッジ：実行経路を網羅。ループ等により経路数が膨大・無限になることがある。</li></ul>
+<p>カバレッジ率が高いことは、テストの品質や欠陥の不存在を直接保証しません。期待結果の検証、例外処理、データ条件、リスク分析と併用します。</p>
+</section>
+<section class="conversation"><div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">コードを通った割合と、正しさを確認できた割合は同じではない。カバレッジは有用な指標だけれど、目的そのものではないよ。</div></div></div></section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">06</span>ブラックボックステストとその他の設計技法</h1><p class="lead">内部構造に依存せず、仕様や利用者から見た振る舞いを確認する。</p></header>
+<section class="article-section">
+<h2>ブラックボックステスト</h2>
+<p>ブラックボックステストは、内部実装を前提とせず、要求仕様・入力・出力・外部から観測できる振る舞いをもとにテストを設計します。同値分割法や境界値分析は代表的なブラックボックステスト技法です。</p>
+<h2>状態遷移テスト</h2>
+<p>システムの状態と、イベントによる状態変化をモデル化してテストします。ログイン状態、注文処理、承認ワークフローなど、状態によって許される操作や結果が変わるシステムに向いています。</p>
+<h2>決定表テスト</h2>
+<p>複数条件とその組合せに対する処理結果を表に整理し、ルールの抜けや矛盾を検出します。割引適用、アクセス権判定、審査ルールなど、条件が複雑な機能で有効です。</p>
+<h2>ペアワイズテスト</h2>
+<p>入力パラメータが多く、全組合せを試すと膨大になる場合に、任意の2要因の値の組合せが少なくとも一度現れるようテストセットを構成します。組合せ起因の欠陥を効率よく探す方法ですが、3要因以上の相互作用を網羅するものではありません。</p>
+<h2>探索的テスト・エラー推測</h2>
+<p>探索的テストは、学習・設計・実行を並行しながら、観察した挙動やリスクを手掛かりにテストを進めるアプローチです。エラー推測は、過去の障害や経験から、空欄、異常な長さ、権限不足、通信切断など欠陥が起こりやすい条件を想定します。</p>
+</section>
+<section class="conversation"><div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">仕様から入力と結果を組み立てる方法と、コード構造から実行箇所を組み立てる方法を併用すると、異なる種類の欠陥を見つけやすくなります。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div></section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer></article>
+<article class="page"><header class="page-header"><h1><span class="chapter-number">07</span>テストレベル・目的別テストと実務</h1><p class="lead">適切なテストを組み合わせ、リスクに応じた品質確認を行う。</p></header>
+<section class="article-section">
+<h2>テストレベル</h2>
+<ul><li>単体テスト：関数・クラス・モジュールなど小さな単位を検証。</li><li>結合テスト：モジュール間、API、データ連携などの相互作用を検証。</li><li>システムテスト：統合されたシステム全体が要件を満たすか検証。</li><li>受入テスト：利用者・顧客側の観点から業務目的や受入条件を満たすか確認。</li></ul>
+<h2>目的別テスト</h2>
+<ul><li>性能テスト：応答時間、処理量、資源使用量。負荷・ストレス・耐久テストなど。</li><li>セキュリティテスト：認証・認可、入力処理、情報漏えい、脆弱性等を確認。</li><li>ユーザビリティテスト：利用者が理解しやすく、適切に操作できるか評価。</li><li>互換性テスト：OS、ブラウザ、端末、外部サービス等の組合せを確認。</li><li>インストール・復旧テスト：導入、更新、バックアップ復元、障害復旧を検証。</li><li>スモークテスト：ビルドや環境の主要機能が最低限動くかを短時間で確認。</li><li>サニティテスト：限定的な変更や修正が意図した範囲で妥当かを素早く確認（用語は組織により異なる）。</li></ul>
+<h2>実務での組み合わせ例</h2>
+<p>入力フォームの改修なら、同値分割法・境界値分析で入力条件を設計し、ホワイトボックス観点で条件分岐を確認します。変更後には回帰テストを実施し、ユーザー行動への影響を調べる必要がある場合は、リスクと倫理面を考慮したA/Bテストを別途設計します。</p>
+<h2>まとめ</h2>
+<ul><li>回帰テストは変更による既存機能への副作用を確認する。</li><li>A/Bテストは複数案の効果を実験的に比較する。</li><li>同値分割法は入力をクラス化し、境界値分析は端点付近を重点確認する。</li><li>ブランチテストは分岐結果を検証し、ホワイトボックステストは内部構造を手掛かりに設計する。</li><li>テストレベル・目的別テスト・設計技法は分類軸が異なり、適宜組み合わせる。</li></ul>
+<h2>参考資料</h2>
+<ul><li>ISTQB Certified Tester Foundation Level (CTFL) syllabus — テスト設計技法・テストレベル・テスト活動。</li><li>ISO/IEC/IEEE 29119 series — Software Testing.</li><li>ISTQB Glossary — regression testing, branch coverage, equivalence partitioning, boundary value analysis.</li></ul>
+<p>※テスト技法の名称や適用範囲には、規格・組織・開発プロセスによる差があります。実務では要求、リスク、制約、テスト目的を明確にしたうえで組み合わせてください。</p>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer></article>
+</main>
+<div id="bottom-nav"></div><script src="../../js/menu.js"></script>
+</body></html>
