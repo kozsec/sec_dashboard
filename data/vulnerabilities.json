@@ -5,7 +5,7 @@
     "product": null,
     "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
     "kev": "あり",
-    "epss_current": 0.04621,
+    "epss_current": 0.04264,
     "cvss": 9.1,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/11",
@@ -1001,11 +1001,11 @@
     "product": null,
     "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.32917,
+    "epss_current": 0.34909,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/22",
-    "last_update": "2026/12/11"
+    "last_update": "2026/12/13"
   },
   {
     "cve": "CVE-2026-93616",
@@ -1061,11 +1061,11 @@
     "product": null,
     "title": "Linux Kernel Race Condition Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01247,
+    "epss_current": 0.01289,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/18",
-    "last_update": "2026/12/11"
+    "last_update": "2026/12/13"
   },
   {
     "cve": "CVE-2026-53266",
@@ -1781,11 +1781,11 @@
     "product": "SmartConsole",
     "title": "Check Point SmartConsole Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.79552,
+    "epss_current": 0.80686,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/07/22",
-    "last_update": "2026/11/29"
+    "last_update": "2026/12/13"
   },
   {
     "cve": "CVE-2026-50522",
@@ -2309,11 +2309,11 @@
     "product": "Framework",
     "title": "Android Framework Integer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01995,
+    "epss_current": 0.02159,
     "cvss": 8.4,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/06/02",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/13"
   },
   {
     "cve": "CVE-2024-21182",

@@ -3,6 +3,195 @@
     "source": "Web",
     "date": "2026-12-13",
     "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "情報漏えい",
+    "title": "全日空、会員サービス一時停止 不正アクセスで予防措置 - 中日新聞",
+    "url": "https://www.chunichi.co.jp/article/1352802?rct=economics"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "OpenAIとアンソロピックが暗号技術の「弱点を発見」 世界規模のセキュリティ刷新へ",
+    "url": "https://news.yahoo.co.jp/articles/b46cbc588aa6bf05cf18081d5e8e3ae72324eb8a/images/000"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ANA、会員向けサービスを一時停止 不正アクセス の疑い - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2164360.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "不正アクセス",
+    "title": "ANA、 不正アクセス の試みを確認 特典航空券の予約やANA Payへのチャージ停止",
+    "url": "https://japan.cnet.com/article/35256277/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "traicy.com",
+    "identifier": "不正アクセス",
+    "title": "ANA、国内貨物サービスも一時停止 不正アクセス 検知で全空港の受託を停止 - TRAICY ...",
+    "url": "https://www.traicy.com/posts/20261213396334/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ANA 不正アクセス 検知で“予防的措置”会員サービス停止 国内貨物便も荷物受付を一時停止に ...",
+    "url": "https://news.yahoo.co.jp/articles/28f6c85a4a08eef3527d53b693da4ac1b3143b4f"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "不正アクセス",
+    "title": "ANA 不正アクセス 検知、宅配便に遅れの恐れ 貨物受け付け停止 日本郵便・ヤマト・佐川",
+    "url": "https://www.sankei.com/article/20261213-CNT6F5JEHZL5HBMOJFSDIZPDT4/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "ANAが国内貨物の受け付け停止 不正アクセス の試み検知、影響広がる - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC131LD0T11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ANA 不正アクセス の疑いで会員向けサービスを一時利用停止に 運航に大きな影響なし …",
+    "url": "https://news.yahoo.co.jp/articles/7985270e6c0d469b60f84607d2d4488377c85780"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "システム障害",
+    "title": "ANA不正アクセス検知で“予防的措置”会員サービス停止 国内貨物便も荷物受付を一時停止に ...",
+    "url": "https://news.infoseek.co.jp/article/tbs_3154024/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "newspicks.com",
+    "identifier": "システム障害",
+    "title": "不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止 (CNET Japan)",
+    "url": "https://newspicks.com/news/18108381/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "システム障害",
+    "title": "ANA、不正アクセス検知でマイレージ会員機能と貨物受付を停止 - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/2d981494-0eb4-4fa6-9893-ecf6790fdc08"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "不正アクセス",
+    "title": "ウォンテッドリー、 不正アクセス で全サービスを一時停止 名刺管理の「Wantedly People」も",
+    "url": "https://japan.cnet.com/article/35256282/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "nna.jp",
+    "identifier": "サイバー攻撃",
+    "title": "豪で サイバー 被害止まず、取引先経由の 攻撃 も - NNA ASIA・オーストラリア・ＩＴ",
+    "url": "https://www.nna.jp/news/2997835"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "nna.jp",
+    "identifier": "サイバー攻撃",
+    "title": "上場企業への サイバー攻撃 続く、ＢＤＭＳも流出 - NNA ASIA・タイ・ＩＴ",
+    "url": "https://www.nna.jp/news/2997882"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "AIが暗号学の壁を突破：多国で重要インフラが 攻撃 され、世界は「鍵の交換」を前倒し",
+    "url": "https://finance.biggo.jp/news/9ccd8c56-1373-42bd-b15c-d7df53a7829c"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "chosun.com",
+    "identifier": "システム障害",
+    "title": "米各州の失業保険 システム にAIハッキング、メリーランド州が非常事態宣言",
+    "url": "https://www.chosun.com/jp/economy-jp/2026/12/14/MVEDTH3JHNAMTKZY3MCPEGGYHY/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+    "identifier": "情報漏えい",
+    "title": "楽天証券、KARTE経由で最大156.8万件の 情報漏えい 、連絡先は対象外 - オトクレ",
+    "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/rakuten-securities-karte-leak-1568k.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "innovatopia.jp",
+    "identifier": "不正アクセス",
+    "title": "全銀協の本人申告・開示システムに 不正アクセス 約12万4000人の情報漏えいの可能性",
+    "url": "https://innovatopia.jp/cyber-security/cyber-security-news/122946/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "豪州首相、G20でAI大手3社と会談へ サイバー攻撃 の「解決側」になるよう要求",
+    "url": "https://finance.biggo.jp/news/d31ad976-762c-42b9-bd84-d44c73a2e5bc"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": "情報漏洩",
+    "title": "トライアルHD傘下のSU-PAYが不正アクセスを受け約1万300名の個人 情報 が流出",
+    "url": "https://cybersecurity-jp.com/news/120760"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-13",
+    "time": null,
     "organization": "digitaltoday.co.kr",
     "identifier": "システム障害",
     "title": "AI時代のサイバー混乱、失業給付と401(k)に波及",
