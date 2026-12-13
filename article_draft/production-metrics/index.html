@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生産指標 | BUSINESS POST by koz</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<main class="book">
+<article class="page cover-page">
+<header class="cover-header">
+<p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+<h1>生産指標</h1>
+<p class="cover-title">工場の「速さ・量・品質・能力」を読み解く</p>
+<p class="cover-description">メイクスパン・リードタイム・歩留まり・スループット・工程能力指数</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/13</span></div>
+</header>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">01</span>生産指標を使う目的</h1><p class="lead">生産現場を評価するときは、単一の数字ではなく複数の指標を組み合わせて見る。</p></header>
+<section class="article-section">
+<h2>何を測るのか</h2>
+<p>生産指標は、製造活動の進み具合や成果を定量的に把握し、改善につなげるための尺度です。納期、設備稼働、品質、在庫、コストなど、どの観点を重視するかによって適切な指標が異なります。</p>
+<p>例えば、製造時間が短くても仕掛品が大量に滞留していれば、注文から出荷までの時間は長いままかもしれません。生産量が増えても不良率や手直しが上がれば、良品として顧客に届けられる量は増えないことがあります。</p>
+<h2>主な分類</h2>
+<ul><li>時間・流れ：リードタイム、サイクルタイム、メイクスパン。</li><li>量・生産性：スループット、稼働率、労働生産性。</li><li>品質：歩留まり、直行率、不良率。</li><li>能力・安定性：工程能力指数 Cp・Cpk、設備総合効率 OEE。</li></ul>
+<p>指標の定義、対象範囲、計測単位、集計期間を揃えなければ、工場間・ライン間の比較や改善効果の評価を誤る可能性があります。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">生産性が上がったかどうかは、生産数だけ見ればいいのか？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">生産数だけでは不十分です。品質、納期、在庫、投入資源も合わせて見ないと、改善なのか単なる負荷増なのか判断できません。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">02</span>メイクスパン</h1><p class="lead">一定の生産計画・ジョブ群を処理し終えるまでに必要な時間。</p></header>
+<section class="article-section">
+<h2>Makespan</h2>
+<p>メイクスパン（Makespan）は、スケジューリング対象となる仕事や製造オーダーを開始してから、最後の仕事が完了するまでの経過時間を指します。複数の機械や作業者に仕事を割り当てる生産計画では、計画全体の完了時刻を評価する代表的な指標です。</p>
+<p>一般に、同じ仕事群・同じ制約のもとでメイクスパンを短縮できれば、計画対象の生産をより早く完了できます。ただし、対象とする仕事群や開始・終了条件を明確にしないと比較できません。</p>
+<h2>例</h2>
+<p>月曜日8時に計画対象の製造を開始し、最後の製品が火曜日18時に完成した場合、メイクスパンは34時間です。途中に機械待ちや段取り待ちが含まれるかどうかは、計画・測定上の定義に従います。</p>
+<h2>注意点</h2>
+<ul><li>メイクスパンは「計画した仕事群全体」の完了時間であり、個々の製品の所要時間とは異なる。</li><li>同じ数量・同じ製品構成・同じ制約条件で比較する。</li><li>短縮のために残業や過剰な仕掛品を増やしていないか、他指標も確認する。</li></ul>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">メイクスパンは「この仕事の山を全部片づけるのに何時間かかる？」という全体スケジュールの尺度だね。</div></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">03</span>リードタイムとサイクルタイム</h1><p class="lead">注文から顧客までの時間と、工程が製品を作る時間を区別する。</p></header>
+<section class="article-section">
+<h2>リードタイム（Lead Time）</h2>
+<p>リードタイムは、ある起点から終点までに経過する時間です。製造では、受注から納品までの受注リードタイム、材料投入から完成までの製造リードタイムなど、定義を区切って用います。</p>
+<p>リードタイムには実作業だけでなく、待ち時間、搬送、検査、段取り、滞留などが含まれる場合があります。したがって、加工時間の合計が短くても、工程間の待ちが長ければ製造リードタイムは長くなります。</p>
+<h2>サイクルタイム（Cycle Time）</h2>
+<p>サイクルタイムは、通常、工程やラインが製品1個または1単位を生産するのに要する時間、あるいは連続する完成品の出力間隔として使われます。現場や規格によって定義の揺れがあるため、測定対象と計算方法を明記することが大切です。</p>
+<h2>タクトタイム（Takt Time）</h2>
+<p>タクトタイムは、顧客需要に合わせて必要な生産ペースを示す時間です。一般的には「利用可能な生産時間 ÷ 顧客要求数量」で算出します。サイクルタイムがタクトタイム以下なら需要ペースに対応しやすい一方、工程間のバランスや停止時間も考慮する必要があります。</p>
+<table><thead><tr><th>指標</th><th>主に見るもの</th></tr></thead><tbody>
+<tr><td>リードタイム</td><td>起点から終点までの経過時間</td></tr><tr><td>サイクルタイム</td><td>工程・ラインの生産間隔や単位当たり時間</td></tr><tr><td>タクトタイム</td><td>需要に応じた必要生産ペース</td></tr>
+</tbody></table>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">加工時間を短縮したのに、納期が改善しないことがあるのはなぜだ？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">待ちや搬送、仕掛品の滞留が残っている可能性があります。工程時間だけでなく、全体のリードタイムを測る必要があります。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">04</span>スループットと生産性</h1><p class="lead">一定期間にシステムが生み出す成果を、投入資源との関係で評価する。</p></header>
+<section class="article-section">
+<h2>スループット（Throughput）</h2>
+<p>スループットは、一定時間内にシステムが処理・生産・出荷できる量や率を表します。製造現場では「良品の完成数／時間」「出荷可能数量／日」など、目的に応じた定義が用いられます。</p>
+<p>重要なのは、何を出力として数えるかを明確にすることです。加工済み数量なのか、検査合格した良品なのか、顧客へ出荷した数量なのかで指標の意味が変わります。</p>
+<h2>生産性（Productivity）</h2>
+<p>生産性は、産出量を投入資源で割った指標です。労働生産性なら生産量または付加価値を労働時間・人数で割り、設備生産性なら設備時間などを分母にする例があります。</p>
+<p>生産量の増加だけを見て生産性向上と判断するのは危険です。人員や設備時間、材料投入も増えている場合、投入資源あたりの成果は変わっていない可能性があります。</p>
+<h2>ボトルネック</h2>
+<p>ボトルネックは、全体の処理能力を制約する工程・資源です。非ボトルネック工程を速くしても、ボトルネックが変わらなければシステム全体のスループットは大きく伸びないことがあります。制約工程の稼働、段取り、品質ロス、供給不足を重点的に改善します。</p>
+<h2>仕掛品とリトルの法則</h2>
+<p>リトルの法則は、安定したシステムにおいて、平均仕掛品（WIP）＝平均スループット（単位時間当たり）×平均リードタイムという関係を示します。流量が一定なら、仕掛品が増えるほど平均滞留時間も長くなります。仕掛品を増やすだけでは生産能力が増えるとは限りません。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">ライン全体の出力を増やすには、まず制約工程を見つけ、そこに材料や人員、保全を確実に供給することが有効です。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">仕掛品の山は「忙しさ」の証拠ではなく、流れが詰まっているサインかもしれないね。</div></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">05</span>歩留まり・直行率・不良率</h1><p class="lead">投入したもののうち、どれだけが良品として得られたかを把握する。</p></header>
+<section class="article-section">
+<h2>歩留まり（Yield）</h2>
+<p>歩留まりは、投入量に対して得られた良品量・良品数の割合です。一般的な数量歩留まりは「良品数 ÷ 投入数 × 100」で表します。材料歩留まりでは投入材料に対する製品化量など、別の定義を用いることもあります。</p>
+<p>例として100個を投入し、最終的に良品が95個なら、最終歩留まりは95%です。再加工で救済した製品を含むか、初回で合格した製品のみを数えるかによって値が異なります。</p>
+<h2>直行率（First Pass Yield）</h2>
+<p>直行率は、手直しや再加工をせず、最初の工程通過で合格した割合を表します。工程品質の実力や手直し負荷を把握するのに有効です。最終歩留まりが高くても、再加工が多ければ直行率は低い場合があります。</p>
+<h2>不良率とスクラップ率</h2>
+<p>不良率は不良品の割合を示しますが、分母や不良の数え方（個数、欠点数、機会数）に注意が必要です。スクラップ率は廃棄となった製品・材料の割合を表す指標です。手直し品、不良品、廃棄品を区別して記録すると品質ロスの実態が見えやすくなります。</p>
+<h2>複数工程の歩留まり</h2>
+<p>各工程の直行率が独立で、工程間で品質判定条件が揃うという単純化のもとでは、全工程の直行率は各工程直行率の積になります。たとえば3工程がそれぞれ98%、97%、99%なら、全体直行率は約94.1%です。実際には相関や再加工、検査条件を確認する必要があります。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">最終的に良品なら、直行率は気にしなくてもよいのでは？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">再加工には工数や設備時間がかかります。直行率を見ると、最終検査では見えにくい品質ロスを捉えられます。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">06</span>工程能力指数 Cp・Cpk</h1><p class="lead">工程のばらつきが、規格幅に対してどの程度収まっているかを評価する。</p></header>
+<section class="article-section">
+<h2>工程能力とは</h2>
+<p>工程能力は、安定した工程が規格要求を満たす製品をどの程度生み出せるかを、ばらつきと規格幅の関係から評価する考え方です。能力指数を算出する前に、工程が統計的に安定しているかを確認することが重要です。</p>
+<h2>Cp：潜在的な工程能力</h2>
+<p>規格上限を USL、規格下限を LSL、工程の標準偏差を σ とすると、Cp は「(USL−LSL) ÷ 6σ」です。工程平均が規格中央にあると仮定した場合の、規格幅と工程ばらつきの比を示します。</p>
+<p>Cpは平均の偏りを考慮しません。ばらつきが小さくても、平均が規格限界に寄っている工程では不適合が発生しやすい点に注意します。</p>
+<h2>Cpk：中心ずれを考慮した能力</h2>
+<p>Cpkは「min[(USL−平均)÷3σ, (平均−LSL)÷3σ]」で表され、工程平均から近い側の規格限界までの距離を評価します。平均が規格中心からずれるとCpkはCpより小さくなります（同じσ、両側規格の場合）。</p>
+<p>Cp・Cpkの値に一律の合否基準があるわけではありません。顧客要求、業界基準、製品リスク、測定方法、データの分布や安定性を踏まえて判断します。非正規分布や片側規格の場合は、適切な分析方法を選ぶ必要があります。</p>
+<h2>能力と性能の区別</h2>
+<p>工程能力指数は通常、安定した工程の短期的なばらつきを評価する文脈で使われます。一方、Pp・Ppkは、一定期間の全体ばらつきを用いて工程性能を評価する指標として使われます。用語や算出方法は組織・規格の定義に合わせて統一します。</p>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">Cpが高くてもCpkが低いなら、ばらつきは小さいのに平均が規格の片側へ寄っている可能性があるよ。</div></div></div>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+</article>
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">07</span>OEEと稼働率・まとめ</h1><p class="lead">設備が動いている時間だけでなく、速度ロスと品質ロスも合わせて捉える。</p></header>
+<section class="article-section">
+<h2>設備総合効率 OEE</h2>
+<p>OEE（Overall Equipment Effectiveness）は、設備の生産効率を可視化する代表的な指標で、一般に稼働率（Availability）、性能（Performance）、品質（Quality）の3要素を掛け合わせます。</p>
+<ul><li>稼働率：計画された生産時間のうち、設備が稼働した割合。</li><li>性能：稼働中に、理想サイクルに対してどれだけの速度で生産できたか。</li><li>品質：生産数量のうち良品となった割合。</li></ul>
+<p>OEEの定義や計画時間の扱いは組織によって差が出るため、停止時間・速度低下・品質ロスの分類ルールを統一する必要があります。単なる設備稼働率とは異なり、速度と品質も含めて評価します。</p>
+<h2>指標を組み合わせる</h2>
+<table><thead><tr><th>課題</th><th>見る指標の例</th></tr></thead><tbody>
+<tr><td>納期が遅い</td><td>リードタイム、メイクスパン、仕掛品、ボトルネック</td></tr>
+<tr><td>出力が不足</td><td>スループット、サイクルタイム、タクトタイム、OEE</td></tr>
+<tr><td>品質ロスが多い</td><td>歩留まり、直行率、不良率、Cpk</td></tr>
+<tr><td>設備・人員の負荷が高い</td><td>生産性、稼働率、停止時間、残業</td></tr>
+</tbody></table>
+<h2>まとめ</h2>
+<ul><li>メイクスパンは仕事群全体の完了時間、リードタイムは定義した起点から終点までの経過時間。</li><li>スループットは単位時間当たりの処理・良品出力、歩留まりは投入に対する良品割合。</li><li>Cpは規格幅とばらつきの比、Cpkは平均の偏りも考慮する。</li><li>タクトタイムは需要ペース、サイクルタイムは工程の生産ペースを表す。</li><li>OEEは稼働・性能・品質ロスをまとめ、改善の方向を探るために用いる。</li></ul>
+<h2>参考資料</h2>
+<ul>
+<li>ISO 22514 series — Statistical methods in process management — Capability and performance.</li>
+<li>ISO 22400 series — Manufacturing operations management — Key performance indicators.</li>
+<li>ASQ — Process Capability, Cp and Cpk.</li>
+<li>Lean Enterprise Institute — Takt Time, Cycle Time, Lead Time.</li>
+<li>Japan Institute of Plant Maintenance（日本プラントメンテナンス協会）— TPM・設備総合効率（OEE）関連資料。</li>
+</ul>
+<p>※指標には組織や業界ごとに定義差があります。計算式を採用する際は、測定対象・分母・対象時間・良品の定義を明確にし、比較対象間で統一してください。</p>
+</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
+</article>
+</main>
+<div id="bottom-nav"></div><script src="../../js/menu.js"></script>
+</body></html>
