@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ロケーション管理 | Security Watch by koz</title>
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/post.css">
+</head>
+<body>
+<header><div class="container header-inner"><div class="brand"><div class="brand-text"><div class="brand-title">Security Watch by koz</div><div class="brand-subtitle">セキュリティを、もっと身近に</div></div></div></header>
+<main class="post-container">
+<article class="post">
+<section class="page cover">
+<p>物流・在庫管理</p><h1>ロケーション管理</h1><p>倉庫内の保管場所をどう割り当て、どう追跡するか</p>
+</section>
+<section class="page">
+<h2><span class="chapter-number">01</span>ロケーション管理とは</h2>
+<p>ロケーション管理とは、倉庫や工場内の保管場所を体系的に識別し、商品・部品・資材がどこにあるかを管理する仕組みである。</p>
+<p>棚・列・段・区画などにコードを付け、入庫、格納、移動、ピッキング、棚卸しの各作業で位置情報を更新する。WMS（倉庫管理システム）では、品目コードとロケーションコードを紐づけて在庫を管理する。</p>
+<div class="conversation"><p><strong>担当者：</strong>在庫数が合っていても、どの棚にあるか分からなければ出荷できません。</p><p><strong>管理者：</strong>数量だけでなく、所在を正確に記録することが重要ですね。</p></div>
+<h3>管理の目的</h3><ul><li>在庫探索・移動時間の短縮</li><li>誤格納・誤ピッキングの防止</li><li>保管容量の有効活用</li><li>棚卸し精度とトレーサビリティの向上</li></ul>
+</section>
+<section class="page">
+<h2><span class="chapter-number">02</span>フィックスドロケーション</h2>
+<p>フィックスドロケーション（固定ロケーション）は、品目ごとに保管場所をあらかじめ固定して割り当てる方式である。原則として、特定品目は決められた棚・区画に保管する。</p>
+<h3>メリット</h3><ul><li>作業者が場所を覚えやすく、熟練度に依存しにくい</li><li>システムや運用が比較的単純</li><li>補充・ピッキングの定位置化に向く</li></ul>
+<h3>デメリット</h3><ul><li>品目ごとの最大保管枠を確保するため、空きスペースが生じやすい</li><li>需要変動や品目増減に柔軟に対応しにくい</li></ul>
+<p>定番品、少品種で保管位置の安定性を重視する現場などで適用しやすい。</p>
+</section>
+<section class="page">
+<h2><span class="chapter-number">03</span>フリーロケーション</h2>
+<p>フリーロケーション（フリーロケーション方式／ランダムロケーション）は、入庫時点で空いている適切な場所を割り当て、品目の保管位置を固定しない方式である。「ランダム」と呼ばれることもあるが、実務では容量、温度帯、危険物区分、荷姿、回転率などの条件に基づいてシステムが選定する。</p>
+<h3>メリット</h3><ul><li>空きスペースを有効利用し、保管効率を高めやすい</li><li>入出庫量の変化や品目増減に対応しやすい</li><li>倉庫全体の容量を柔軟に使える</li></ul>
+<h3>デメリット</h3><ul><li>位置情報の記録・更新が必須</li><li>システム障害や登録誤りが探索・誤出荷に直結しやすい</li><li>作業者の記憶だけでは運用できない</li></ul>
+<p>バーコード、RFID、ハンディ端末、WMSなどによる正確なロケーション管理が前提となる。</p>
+</section>
+<section class="page">
+<h2><span class="chapter-number">04</span>固定とフリーの比較</h2>
+<table><thead><tr><th>観点</th><th>フィックスド</th><th>フリー</th></tr></thead><tbody>
+<tr><td>保管位置</td><td>品目ごとに固定</td><td>空き場所を都度割当</td></tr><tr><td>保管効率</td><td>空き区画が生じやすい</td><td>高めやすい</td></tr><tr><td>場所の把握</td><td>覚えやすい</td><td>システム照会が必要</td></tr><tr><td>運用要件</td><td>比較的簡素</td><td>位置更新の精度が重要</td></tr><tr><td>変動への対応</td><td>制約が大きい</td><td>柔軟</td></tr></tbody></table>
+<p>固定方式は「場所を品目に紐づける」、フリー方式は「在庫ごとに現在位置を記録する」と整理すると理解しやすい。</p>
+</section>
+<section class="page">
+<h2><span class="chapter-number">05</span>ゾーン管理・混合運用</h2>
+<p>実際の倉庫では、固定かフリーかを全域で一律に選ぶとは限らない。ゾーンごとに方式を使い分ける。</p>
+<ul><li><strong>固定ゾーン：</strong>定番品、頻繁に出荷する品目、専用保管が必要な品目</li><li><strong>フリーゾーン：</strong>変動品、予備在庫、季節品など</li><li><strong>温度・安全ゾーン：</strong>冷蔵、危険物、重量物、破損しやすい物などの制約に応じた区分</li></ul>
+<p>ゾーン管理は、倉庫を区域に分けて保管・作業ルールを設定する考え方であり、ロケーション固定／フリーとは別の管理軸である。</p>
+<div class="conversation"><p><strong>担当者：</strong>高回転品は出荷口近くに置き、残りは空き場所へ格納する運用もできます。</p><p><strong>管理者：</strong>方式を組み合わせて、効率と管理しやすさの両方を狙うわけです。</p></div>
+</section>
+<section class="page">
+<h2><span class="chapter-number">06</span>ロケーション設計と運用</h2>
+<h3>コード設計</h3><p>例：A-03-02-04（エリアA・通路03・棚02・段04）。コードは一意で、現場表示とシステム登録が一致するようにする。</p>
+<h3>格納・ピッキング</h3><ul><li>入庫時に品目・数量・ロット・格納先を照合する</li><li>格納後、実際に置いた場所を即時登録する</li><li>ピッキング指示はロケーションと数量を明示する</li><li>移動・補充・返品時にも位置情報を更新する</li></ul>
+<h3>スロッティング</h3><p>スロッティングは、出荷頻度、重量、サイズ、相関する注文などを踏まえて保管位置を最適化する活動である。高回転品を作業しやすい位置に配置することで、移動距離や作業負荷を削減する。</p>
+</section>
+<section class="page">
+<h2><span class="chapter-number">07</span>精度を支える管理指標</h2>
+<ul><li><strong>ロケーション精度：</strong>システム上の位置と実際の保管位置が一致している割合</li><li><strong>在庫精度：</strong>帳簿上の数量と実数量の一致度</li><li><strong>ピッキングミス率：</strong>誤品・誤数量・誤ロケーションの発生割合</li><li><strong>格納・ピッキング時間：</strong>作業効率を把握する時間指標</li><li><strong>保管充填率：</strong>利用可能な保管容量に対する使用量</li></ul>
+<p>充填率を高めすぎると、通路や作業余地が不足し、取り出しにくさや安全性低下を招く場合がある。効率指標だけでなく、誤出荷、作業負荷、安全性も併せて評価する。</p>
+<h3>まとめ</h3><p>フィックスドロケーションは品目ごとに場所を固定する方式、フリーロケーションは空き場所を柔軟に割り当てる方式である。倉庫の品目特性、需要変動、システム成熟度、作業者の運用を踏まえ、ゾーン管理やスロッティングと組み合わせて設計する。</p>
+<h3>参考</h3><ul><li>物流・倉庫管理におけるWMSの一般的な運用概念</li><li>ロケーション管理、スロッティング、在庫精度に関する物流管理資料</li></ul>
+</section>
+</article>
+</main>
+<div id="bottom-nav"></div>
+<script src="../../js/menu.js"></script>
+</body></html>
