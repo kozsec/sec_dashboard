@@ -1,12 +1,12 @@
 [
   {
-    "source": "IPA",
+    "source": "海外公的機関",
     "date": "2026-12-14",
-    "time": null,
-    "organization": "IPA",
-    "identifier": "試験情報",
-    "title": "2026年12月14日 令和8年度後期試験 高度試験及び情報処理安全確保支援士試験における申込受付開始日の変更について",
-    "url": "https://www.ipa.go.jp/shiken/2026/r08kouki_henkou.html"
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+    "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
   },
   {
     "source": "適時開示",
@@ -70,5 +70,14 @@
     "identifier": "5616",
     "title": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第３報）及び第２報の一部訂正について",
     "url": "https://www.release.tdnet.info/inbs/140120261214595693.pdf"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-14",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月14日 令和8年度後期試験 高度試験及び情報処理安全確保支援士試験における申込受付開始日の変更について",
+    "url": "https://www.ipa.go.jp/shiken/2026/r08kouki_henkou.html"
   }
 ]

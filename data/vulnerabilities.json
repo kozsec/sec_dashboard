@@ -1217,11 +1217,11 @@
     "product": null,
     "title": "Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03742,
+    "epss_current": 0.04021,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/09",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/15"
   },
   {
     "cve": "CVE-2026-87491",

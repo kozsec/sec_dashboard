@@ -1,0 +1,56 @@
+[
+  {
+    "source": "適時開示",
+    "date": "2026-12-15",
+    "time": "15:30",
+    "organization": "クロスプラス",
+    "identifier": "3320",
+    "title": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-15",
+    "time": "15:30",
+    "organization": "ＳＥ　Ｈ＆Ｉ",
+    "identifier": "9478",
+    "title": "当社連結子会社運営サイトへの不正アクセス発生及びサービス一時停止に関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261215597009.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-15",
+    "time": "13:43",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-15",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+    "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-15",
+    "time": "03:45",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-15",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月15日 2027年度上期 未踏アドバンスト事業の公募を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/advanced/2027first/koubo.html"
+  }
+]
