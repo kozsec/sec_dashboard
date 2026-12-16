@@ -18,7 +18,7 @@ fetch("./config/articles.json")
         function createGroup(label, className) {
             const details = document.createElement("details");
             details.className = className;
-            details.open = true;
+            details.setAttribute("open", "");
             const summary = document.createElement("summary");
             summary.textContent = label;
             details.appendChild(summary);
@@ -99,6 +99,8 @@ fetch("./config/articles.json")
                     results.appendChild(middleGroup);
                 });
             });
+
+            results.querySelectorAll("details").forEach(group => group.setAttribute("open", ""));
         }
 
         container.append(search, count, results);
