@@ -1,1 +1,196 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MRP | Business Post</title><link rel="stylesheet" href="../../css/post.css"><link rel="stylesheet" href="../../css/style.css"></head><body><main class="book"><article class="page cover-page"><header class="cover-header"><p class="cover-label">BUSINESS POST</p><div class="cover-line"></div><h1>MRP</h1><p class="cover-title">資材所要量計画による生産・調達の最適化</p><p class="cover-description">MPS・BOM・タイムバケット・タイムフェイズの関係を理解する</p><div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/16</span></div></header></article><article class="page"><header class="page-header"><h1><span class="chapter-number">01</span>MRPとは</h1><p class="lead">MRPとは</p></header><section class="article-section"><p>　MRP（Material Requirements Planning：資材所要量計画）は、完成品の生産計画から必要な部品・原材料の数量と時期を計算する生産管理手法です。MPS、BOM、在庫・発注情報、リードタイムを組み合わせ、品目ごとの正味所要量と手配時期を求めます。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">02</span>MPS：基準生産日程計画</h1><p class="lead">MPS：基準生産日程計画</p></header><section class="article-section"><p>　MPS（Master Production Schedule）は、最終製品や主要品目を、いつ・何個生産するかを定めた計画です。需要予測、受注、在庫方針、生産能力などを踏まえて作成され、MRPの出発点となります。たとえば製品Xを第3週に100台、第4週に150台生産する計画がMPSです。MRPはこの数量を部品所要量へ展開します。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">03</span>BOM：部品表</h1><p class="lead">BOM：部品表</p></header><section class="article-section"><p>　BOM（Bill of Materials）は、製品を構成する部品・材料、その数量、親子関係などを定義した情報です。たとえば製品Xに部品Aが2個、部品Bが1個必要で、部品Aに材料Cが3個必要なら、製品Xを10台作るとAは20個、Bは10個、Cは60個必要です。設計BOM（E-BOM）と製造BOM（M-BOM）などがあり、MRPの精度はBOMの正確性に左右されます。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">04</span>タイムバケット</h1><p class="lead">タイムバケット</p></header><section class="article-section"><p>　タイムバケット（Time Bucket）は、MRPで所要量・在庫・発注予定などを集計する時間の区切りです。日・週・月単位などがあり、週単位なら同じ週に発生する需要や入荷予定を週ごとに管理します。短い単位は細かな日程調整に向きますが管理負荷が増え、長い単位は扱いやすい一方で日々の差が見えにくくなります。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">05</span>タイムフェイズ</h1><p class="lead">タイムフェイズ</p></header><section class="article-section"><p>　タイムフェイズ（Time Phasing）は、所要量や手配予定を時間軸上の各期間に配置し、いつ必要になるかを明らかにする考え方です。必要時期からリードタイム分だけさかのぼり、発注・製造の開始時期を決めます。たとえば第5週に必要な部品の調達リードタイムが2週間なら、原則として第3週までに発注します。タイムバケットは時間の区切り、タイムフェイズはその時間軸に所要量を配置する考え方です。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">06</span>MRPの計算</h1><p class="lead">MRPの計算</p></header><section class="article-section"><p>　総所要量（Gross Requirements）は、上位品目の生産計画とBOMから計算される必要数量です。正味所要量（Net Requirements）は、総所要量から利用可能在庫や予定入庫を考慮した後、新たに手配すべき数量です。基本的には「正味所要量＝総所要量－利用可能在庫－予定入庫」と考えます。実際には安全在庫、ロットサイズ、歩留まり、引当済み在庫、発注残なども反映します。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">07</span>所要量展開と手配計画</h1><p class="lead">所要量展開と手配計画</p></header><section class="article-section"><p>　MPSの完成品数量をBOMに沿って下位品目へ展開し、各品目の総所要量を計算します。在庫や予定入庫を差し引いて正味所要量を求め、リードタイムを考慮して製造指図や購買発注の時期を決めます。固定ロット、最小発注数量、発注単位などの条件により、手配数量が正味所要量を上回る場合もあります。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">08</span>MRP II・CRP・ERP</h1><p class="lead">MRP II・CRP・ERP</p></header><section class="article-section"><p>　MRP II（Manufacturing Resource Planning）は、資材だけでなく設備能力、人員、製造原価など製造資源全体へ計画対象を広げた考え方です。CRP（Capacity Requirements Planning：能力所要量計画）は、計画された生産負荷が設備や作業場の能力に収まるかを検討します。ERP（Enterprise Resource Planning）は、生産に限らず販売・購買・会計・人事など企業全体の経営資源を統合管理します。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>08</span></footer></article><article class="page"><header class="page-header"><h1><span class="chapter-number">09</span>まとめ</h1><p class="lead">まとめ</p></header><section class="article-section"><p>　MRPは、MPSの生産計画をBOMに基づいて部品・材料へ展開し、在庫とリードタイムを考慮して必要数量と手配時期を算出します。タイムバケットは計画を管理する時間の区切り、タイムフェイズは所要量や手配予定を時間軸に配置する考え方です。正確なMPS・BOM・在庫情報と、能力計画などとの連携が重要です。</p></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>09</span></footer></article><article class="page"><header class="page-header"><h1>参考資料</h1></header><section class="article-section"><ul><li>ASCM：Supply Chain Operations Reference (SCOR) Model<br><a href="https://www.ascm.org/" target="_blank" rel="noopener noreferrer">https://www.ascm.org/</a></li><li>経済産業省：ものづくり・生産管理関連資料<br><a href="https://www.meti.go.jp/" target="_blank" rel="noopener noreferrer">https://www.meti.go.jp/</a></li><li>日本規格協会：生産管理関連規格<br><a href="https://www.jsa.or.jp/" target="_blank" rel="noopener noreferrer">https://www.jsa.or.jp/</a></li></ul></section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>参考</span></footer></article></main><div id="bottom-nav"></div><script src="../../js/menu.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MRP | Business Post</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<main class="book">
+<article class="page cover-page">
+<header class="cover-header">
+<p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+<h1>MRP</h1>
+<p class="cover-title">資材所要量計画で、工場の「足りない」をなくす</p>
+<p class="cover-description">MPS・BOM・在庫・リードタイムから、必要なモノと時期を導く</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/16</span></div>
+</header>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">01</span>MRPとは何か</h1><p class="lead">必要な資材を、必要な量だけ、必要な時期にそろえる</p></header>
+<section class="article-section">
+<h2>生産計画を部品の手配計画に変換する</h2>
+<p>　MRP（Material Requirements Planning：資材所要量計画）は、完成品の生産計画を出発点に、必要な部品・原材料の数量と時期を計算する生産管理手法です。完成品を何個作るかだけでは、工場で必要になる部品の種類や数量、発注時期までは分かりません。MRPは製品の構成情報、在庫、入荷予定、調達・製造リードタイムを組み合わせ、品目ごとの正味所要量と手配時期を求めます。</p>
+<p>　MRPが扱うのは、完成品の需要から派生する「従属需要」です。たとえば机を10台作る計画があれば、机1台に脚が4本必要な場合、脚の需要は40本と計算できます。脚そのものの需要を個別に予測するのではなく、机の生産計画から導き出す点が特徴です。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>完成品の生産計画を、部品・材料の必要量へ展開する仕組み</li><li>数量だけでなく「いつ必要か」も計算する</li><li>主な入力情報はMPS、BOM、在庫情報、リードタイム</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">机を10台作るなら、脚は40本必要。こうやって完成品の計画から部品の必要量を計算するんだ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">なるほど。では社員も10人採用したら、机の脚は40本だね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">人員計画と部品表を混ぜないでください。社長の頭の中だけMRPが必要です。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">02</span>MPS：基準生産日程計画</h1><p class="lead">MRPの出発点となる「何を、いつ、いくつ作るか」</p></header>
+<section class="article-section">
+<h2>完成品の生産数量と時期を決める</h2>
+<p>　MPS（Master Production Schedule：基準生産日程計画）は、最終製品や主要品目について、いつ、何個生産するかを期間ごとに定めた計画です。受注、需要予測、製品在庫、生産能力、納期などを踏まえて作成します。たとえば、製品Aを第3週に100台、第4週に150台生産するという計画がMPSです。</p>
+<p>　MRPはMPSを読み込み、製品Aを作るために必要な部品や材料へ数量を展開します。そのため、MPSの変更は下位部品の所要量や手配時期にも影響します。計画の変更が頻繁に起きる場合は、発注済み資材や製造着手済みの品目への影響も確認する必要があります。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>MPSは完成品・主要品目の生産数量と生産時期を示す</li><li>MRPはMPSを起点に、下位部品・材料の需要を計算する</li><li>MPSの変更は、部品の追加手配や発注変更につながる</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">MPSで「第3週に製品Aを100台」と決めて、その100台分の部品をMRPで計算するのですね。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">そのとおり。完成品の計画が変われば、必要な部品の計画も連動して変わるよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">じゃあ、社長の気分で生産計画を変えるのはやめた方がよさそうだね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">そこはぜひ、システム導入前から改善してください。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">03</span>BOM：部品表</h1><p class="lead">製品を構成する部品と、その使用数量を定義する</p></header>
+<section class="article-section">
+<h2>製品の構成を階層で表す</h2>
+<p>　BOM（Bill of Materials：部品表）は、製品を構成する部品・材料と、それぞれの使用数量、親子関係などを定義した情報です。MRPはBOMをたどり、完成品の数量を下位の部品や原材料へ展開します。</p>
+<p>　たとえば製品Aを1台作るのに部品Bを2個、部品Cを1個使い、部品Bを1個作るのに材料Dを3個使うとします。製品Aを10台生産する場合、部品Bは20個、部品Cは10個、材料Dは60個必要です。こうした階層構造を下位レベルへ順番に展開する処理を、所要量展開（BOM展開）と呼びます。</p>
+<p>　BOMには設計部門が扱う設計BOM（E-BOM）や、製造工程に合わせた製造BOM（M-BOM）などがあります。設計上の構成と実際の製造で使う構成が異なる場合もあるため、MRPでどのBOMを使うか、変更情報が適切に反映されているかが重要です。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>BOMは製品の構成・部品数量・親子関係を示す</li><li>上位品目の需要を下位品目へ展開するための基礎情報</li><li>BOMの誤りは、部品の過不足や誤発注につながる</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">BOMは製品のレシピみたいなもの。何を何個使うかが分からないと、必要な材料を計算できないんだ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">うちのレシピは秘伝だよ。部品Bを気分で2個から3個に増やそう。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">それは秘伝ではなく、マスターデータの無断変更です。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">04</span>在庫情報と正味所要量</h1><p class="lead">必要な数量から、すでに持っている数量を差し引く</p></header>
+<section class="article-section">
+<h2>総所要量をそのまま発注するわけではない</h2>
+<p>　BOM展開によって計算した部品の必要数量を総所要量（Gross Requirements）といいます。しかし、必要な部品をすべて新たに購入するとは限りません。倉庫に在庫がある場合や、すでに発注して入荷予定がある場合は、その数量を考慮します。</p>
+<p>　総所要量から利用可能在庫や予定入庫などを差し引き、新たに必要となる数量を正味所要量（Net Requirements）として求めます。たとえば、ある週に部品が100個必要で、利用可能在庫が20個、同じ週までに入荷する予定が30個なら、追加手配の基礎となる正味所要量は50個です。</p>
+<aside class="note-box"><h3>計算例</h3><p>総所要量：100個</p><p>利用可能在庫：20個</p><p>予定入庫：30個</p><p><strong>正味所要量：100 − 20 − 30 ＝ 50個</strong></p></aside>
+<p>　実際の計算では、安全在庫、引当済み在庫、ロットサイズ、歩留まりなども考慮します。予定入庫も、必要な時期までに入荷する数量でなければ差し引けません。入荷が必要時期より後なら、在庫として使えるとは限らないためです。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>総所要量は生産計画から算出した必要数量</li><li>正味所要量は在庫や予定入庫を考慮した追加手配の必要数量</li><li>在庫の数量だけでなく、いつ使えるかが重要</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">100個必要でも、在庫と入荷予定が50個あれば、新たに必要なのは50個ですね。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">倉庫の奥に昔買った部品が眠っているよ。あれも在庫に入れておこう。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">使える状態で、必要な時期までに取り出せるならね。錆びた部品や所在不明の部品は計算に入れられないよ。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">在庫は「帳簿にある」だけでは足りないんですね。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">05</span>タイムバケットとタイムフェイズ</h1><p class="lead">数量だけでなく、必要になる時期を計画に落とし込む</p></header>
+<section class="article-section">
+<h2>タイムバケット：時間を区切る</h2>
+<p>　タイムバケット（Time Bucket）は、MRPで需要・在庫・入荷予定などを集計する時間の単位です。日、週、月などが使われます。週単位で計画する場合、同じ週に発生する所要量や入荷予定を週ごとにまとめて管理します。細かい単位にすれば日々の変化を把握しやすくなりますが、計画データや管理作業は増えます。</p>
+<h2>タイムフェイズ：時間軸に数量を配置する</h2>
+<p>　タイムフェイズ（Time Phasing）は、所要量や手配予定を時間軸上の各期間に配置し、いつ必要になるかを明確にする考え方です。必要時期からリードタイム分だけさかのぼり、発注や製造を開始する時期を決めます。たとえば第5週に部品が必要で、調達リードタイムが2週間なら、原則として第3週までに発注する計画を立てます。</p>
+<aside class="note-box"><h3>違いを整理</h3><ul><li><strong>タイムバケット：</strong>日・週・月など、計画を管理する時間の区切り</li><li><strong>タイムフェイズ：</strong>所要量や手配予定を、その時間軸上の各期間に配置する考え方</li></ul></aside>
+<aside class="note-box"><h3>ポイント</h3><ul><li>タイムバケットは「どの単位で区切るか」</li><li>タイムフェイズは「いつ必要で、いつ手配するか」</li><li>リードタイムを考慮して、必要時期より前に手配する</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">タイムバケットはカレンダーの目盛り、タイムフェイズはその目盛りに必要数量や手配予定を書き込むイメージだよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">私はいつも締切の前日に動くから、タイムフェイズは得意だよ。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">それは計画ではなく、単なる先送りです。しかも調達リードタイムを無視しています。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">06</span>MRPの計算プロセス</h1><p class="lead">展開・差引き・リードタイム調整の流れ</p></header>
+<section class="article-section">
+<h2>3つの処理で手配計画を作る</h2>
+<p>　MRPの基本的な計算は、所要量展開（Explosion）、正味計算（Netting）、リードタイム調整（Offsetting）の流れで整理できます。</p>
+<ol>
+<li><strong>所要量展開：</strong>MPSとBOMから、各部品・材料の総所要量を算出する。</li>
+<li><strong>正味計算：</strong>利用可能在庫や予定入庫を考慮し、追加で必要な数量を求める。</li>
+<li><strong>リードタイム調整：</strong>必要時期から調達・製造リードタイムをさかのぼり、手配時期を決める。</li>
+</ol>
+<p>　さらに、ロットサイズや最小発注数量などの条件を適用します。たとえば正味所要量が50個でも、発注単位が100個なら100個を手配する場合があります。必要量と実際の手配数量が一致するとは限りません。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>Explosion：何が、いくつ必要かを展開する</li><li>Netting：在庫・予定入庫を差し引く</li><li>Offsetting：リードタイムをさかのぼって手配時期を決める</li><li>ロットサイズ等の条件によって、手配数量は調整される</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">必要数を計算して、在庫を差し引いて、リードタイム分だけ前倒しする。流れが整理できました。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">そう。MRPは単なる部品の掛け算ではなく、数量と時間を一緒に計算するんだ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">よし、50個必要なら念のため500個発注しよう。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">念のための桁が大きすぎます。倉庫を社長の安心材料で埋めないでください。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">07</span>MRPのアウトプット</h1><p class="lead">いつ、何を、どれだけ手配するかを示す</p></header>
+<section class="article-section">
+<h2>計画オーダーとアクションメッセージ</h2>
+<p>　MRPの計算結果は、品目ごとの期間別所要量や在庫見込み、計画オーダーなどとして出力されます。計画オーダーは、将来の生産指図や購買発注の候補となる計画上の数量・時期です。担当者は内容を確認し、必要に応じて発注や製造の手続きを進めます。</p>
+<p>　また、既存の発注を早める、遅らせる、数量を変更する、不要な手配を取り消すといったアクションメッセージが出る場合もあります。MRPは計画を自動的に提案しますが、現実の供給状況や取引先との調整まで自動で解決するわけではありません。</p>
+<p>　品目の需要と供給の対応関係を追跡するペギング（Pegging）機能を使えば、ある部品の需要がどの製品・注文から発生したのかを確認できます。納期変更や欠品の影響範囲を調べる際に役立ちます。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>計画オーダー：将来の製造・購買の候補</li><li>アクションメッセージ：既存手配の前倒し・後ろ倒し・変更などを促す情報</li><li>ペギング：部品需要の発生元をたどる仕組み</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">MRPは計画を出すだけじゃなく、既存の発注をいつ変更した方がよいかも知らせてくれるよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">システムが発注してくれるなら、私はもう何もしなくていいね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">提案と実行は別です。取引先に電話するのは、まだ人間の仕事です。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">08</span>MRP II・CRP・ERPとの関係</h1><p class="lead">資材計画から、能力・企業全体の資源計画へ</p></header>
+<section class="article-section">
+<h2>資材がそろっても、生産できるとは限らない</h2>
+<p>　MRPは資材の必要量と手配時期を計算しますが、設備や人員の能力が足りるかどうかを、それだけで保証するものではありません。材料がすべてそろっていても、機械の稼働時間や作業者が不足していれば計画どおりに生産できません。</p>
+<p>　CRP（Capacity Requirements Planning：能力所要量計画）は、MRPなどから得られた生産計画をもとに、設備・作業場などの能力に対して必要な負荷を算出し、能力不足や過負荷を検討します。MRPによる資材計画とCRPによる能力計画は、相互に調整しながら実行可能な計画に近づけます。</p>
+<p>　MRP II（Manufacturing Resource Planning：製造資源計画）は、資材だけでなく、設備能力、人員、製造原価、財務など製造に関わる資源を広く計画・管理する考え方です。ERP（Enterprise Resource Planning：企業資源計画）は、生産に加えて販売、購買、会計、人事など企業全体の情報を統合管理します。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>MRP：資材の必要量・必要時期を計画する</li><li>CRP：設備・作業場などの能力と生産負荷を検討する</li><li>MRP II：製造に関わる資源全体へ計画対象を広げる</li><li>ERP：企業全体の経営資源・業務情報を統合する</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">材料がそろっていても、設備や人員が足りなければ生産できませんね。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">そのとおり。資材計画と能力計画をすり合わせる必要があるんだ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">人手が足りなければ、気合いで乗り切ろう。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">気合いはMRPにもCRPにも登録できません。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>08</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">09</span>MRPを理解する</h1><p class="lead">計画の精度は、基礎データと現場情報に左右される</p></header>
+<section class="article-section">
+<p>　MRPは、完成品の生産計画を部品・材料の数量と手配時期へ変換する仕組みです。MPSを起点にBOMで所要量を展開し、在庫・予定入庫を考慮して正味所要量を求め、リードタイムをさかのぼって手配時期を決定します。</p>
+<p>　その計算結果が現実に合うためには、MPS、BOM、在庫数量、入荷予定、リードタイムなどの情報が正確でなければなりません。BOMが古ければ誤った部品数を計算し、在庫データが不正確なら不要な発注や欠品を招きます。さらに、需要や供給の変化を反映し、計画結果を現場の実情と照らし合わせることも重要です。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>MRPは「何を・いくつ・いつ手配するか」を計算する</li><li>MPS・BOM・在庫・リードタイムが計画の基礎データ</li><li>資材計画だけで完結せず、能力計画や現場の実行状況と連携する</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">MRPを使いこなすには、計算ロジックだけでなく、元になるデータを正しく保つことが大切だね。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">つまり、システムに正しい情報を入れれば、あとは全部うまくいくんだね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">正しい情報を入れ続けることが、いちばん大変なのです。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>09</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1>参考資料</h1></header>
+<section class="article-section">
+<ul>
+<li>ASCM：Supply Chain Dictionary / Material Requirements Planning<br><a href="https://www.ascm.org/" target="_blank" rel="noopener noreferrer">https://www.ascm.org/</a></li>
+<li>University of Cambridge, Institute for Manufacturing：Materials Requirements Planning<br><a href="https://www.ifm.eng.cam.ac.uk/research/dstools/mrp/" target="_blank" rel="noopener noreferrer">https://www.ifm.eng.cam.ac.uk/research/dstools/mrp/</a></li>
+<li>Oracle：Understanding Material Requirements Planning<br><a href="https://docs.oracle.com/en/applications/jd-edwards/supply-chain-manufacturing/9.2/eoarp/understanding-material-requirements-planning.html" target="_blank" rel="noopener noreferrer">Oracle Documentation</a></li>
+</ul>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>参考</span></footer>
+</article>
+</main>
+<div id="bottom-nav"></div>
+<script src="../../js/menu.js"></script>
+</body>
+</html>
