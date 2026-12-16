@@ -7,16 +7,17 @@
     <link rel="stylesheet" href="./css/style.css">
     <style>
         .article-catalog { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-        .article-catalog h1 { margin: 0 0 6px; font-size: 26px; }
+        .article-catalog > h1 { margin: 0 0 6px; font-size: 26px; }
         .article-catalog-description { color: #687386; font-size: 13px; margin: 0 0 20px; }
-        .article-search { width: 100%; margin: 0 0 16px; padding: 12px 14px; border: 1px solid #dfe5ed; border-radius: 10px; background: #fff; }
-        .article-search { box-sizing: border-box; }
+        .article-search { width: 100%; margin: 0 0 16px; padding: 12px 14px; border: 1px solid #dfe5ed; border-radius: 10px; background: #fff; box-sizing: border-box; }
         .article-tree { display: grid; gap: 10px; margin-top: 14px; }
-        .article-major, .article-middle { border: 1px solid #e2e7ee; border-radius: 10px; background: #fff; }
-        .article-major > summary { padding: 15px 17px; font-weight: 700; color: #243247; cursor: pointer; background: #f5f7fa; border-radius: 10px; }
-        .article-major[open] > summary { border-bottom: 1px solid #e2e7ee; border-radius: 10px 10px 0 0; }
-        .article-middle { margin: 10px 12px; }
-        .article-middle > summary { padding: 11px 14px; font-weight: 600; color: #344054; cursor: pointer; }
+        .article-domain-heading { margin: 28px 0 8px; padding-bottom: 8px; border-bottom: 2px solid #344054; color: #243247; font-size: 24px; }
+        .article-domain-heading:first-child { margin-top: 8px; }
+        .article-middle, .article-minor { border: 1px solid #e2e7ee; border-radius: 10px; background: #fff; }
+        .article-middle > summary { padding: 14px 17px; font-weight: 700; color: #243247; cursor: pointer; background: #f5f7fa; border-radius: 10px; }
+        .article-middle[open] > summary { border-bottom: 1px solid #e2e7ee; border-radius: 10px 10px 0 0; }
+        .article-minor { margin: 10px 12px; }
+        .article-minor > summary { padding: 11px 14px; font-weight: 600; color: #344054; cursor: pointer; }
         .article-tree-item { padding: 10px 14px 12px 30px; border-top: 1px solid #edf0f4; }
         .article-tree-item a { color: #1769aa; font-weight: 700; text-decoration: none; }
         .article-tree-item a:hover { text-decoration: underline; }
@@ -26,8 +27,8 @@
         .article-empty { padding: 24px 0; color: #687386; text-align: center; }
         @media (max-width: 600px) {
             .article-catalog { padding: 0 14px; }
-            .article-major > summary { padding: 13px 14px; }
-            .article-middle { margin: 8px; }
+            .article-middle > summary { padding: 13px 14px; }
+            .article-minor { margin: 8px; }
             .article-tree-item { padding-left: 22px; }
         }
     </style>

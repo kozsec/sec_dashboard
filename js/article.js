@@ -18,10 +18,31 @@ fetch("./config/articles.json")
         function createGroup(label, className) {
             const details = document.createElement("details");
             details.className = className;
+            details.open = true;
             const summary = document.createElement("summary");
             summary.textContent = label;
             details.appendChild(summary);
             return details;
+        }
+
+        function appendArticle(parent, article) {
+            const item = document.createElement("div");
+            item.className = "article-tree-item";
+            const link = document.createElement("a");
+            link.href = article.url;
+            link.textContent = article.title;
+            item.appendChild(link);
+            if (article.description) {
+                const description = document.createElement("p");
+                description.className = "article-tree-description";
+                description.textContent = article.description;
+                item.appendChild(description);
+            }
+            const updated = document.createElement("span");
+            updated.className = "article-updated";
+            updated.textContent = `最終更新：${article.last_updated || "未確認"}`;
+            item.appendChild(updated);
+            parent.appendChild(item);
         }
 
         function render() {
@@ -42,44 +63,44 @@ fetch("./config/articles.json")
                 results.appendChild(empty);
                 return;
             }
-            const groups = new Map();
+
+            const domains = new Map();
             filtered.forEach(article => {
-                const major = article.major_category || "未分類";
+                const domain = article.major_category || "未分類";
                 const middle = article.middle_category || "その他";
-                if (!groups.has(major)) groups.set(major, new Map());
-                if (!groups.get(major).has(middle)) groups.get(major).set(middle, []);
-                groups.get(major).get(middle).push(article);
+                const minor = article.minor_category || "";
+                if (!domains.has(domain)) domains.set(domain, new Map());
+                if (!domains.get(domain).has(middle)) domains.get(domain).set(middle, new Map());
+                if (!domains.get(domain).get(middle).has(minor)) {
+                    domains.get(domain).get(middle).set(minor, []);
+                }
+                domains.get(domain).get(middle).get(minor).push(article);
             });
-            [...groups.keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach(major => {
-                const majorGroup = createGroup(major, "article-major");
-                if (keyword) majorGroup.open = true;
-                [...groups.get(major).keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach(middle => {
+
+            [...domains.keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach(domain => {
+                const heading = document.createElement("h1");
+                heading.className = "article-domain-heading";
+                heading.textContent = domain;
+                results.appendChild(heading);
+
+                [...domains.get(domain).keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach(middle => {
                     const middleGroup = createGroup(middle, "article-middle");
-                    if (keyword) middleGroup.open = true;
-                    groups.get(major).get(middle).sort((a, b) => a.title.localeCompare(b.title, "ja")).forEach(article => {
-                        const item = document.createElement("div");
-                        item.className = "article-tree-item";
-                        const link = document.createElement("a");
-                        link.href = article.url;
-                        link.textContent = article.title;
-                        item.appendChild(link);
-                        if (article.description) {
-                            const description = document.createElement("p");
-                            description.className = "article-tree-description";
-                            description.textContent = article.description;
-                            item.appendChild(description);
+                    const minorGroups = domains.get(domain).get(middle);
+                    [...minorGroups.keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach(minor => {
+                        const items = minorGroups.get(minor).sort((a, b) => a.title.localeCompare(b.title, "ja"));
+                        if (minor) {
+                            const minorGroup = createGroup(minor, "article-minor");
+                            items.forEach(article => appendArticle(minorGroup, article));
+                            middleGroup.appendChild(minorGroup);
+                        } else {
+                            items.forEach(article => appendArticle(middleGroup, article));
                         }
-                        const updated = document.createElement("span");
-                        updated.className = "article-updated";
-                        updated.textContent = `最終更新：${article.last_updated || "未確認"}`;
-                        item.appendChild(updated);
-                        middleGroup.appendChild(item);
                     });
-                    majorGroup.appendChild(middleGroup);
+                    results.appendChild(middleGroup);
                 });
-                results.appendChild(majorGroup);
             });
         }
+
         container.append(search, count, results);
         search.addEventListener("input", render);
         render();
