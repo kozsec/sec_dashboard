@@ -3,6 +3,168 @@
     "source": "Web",
     "date": "2026-12-16",
     "time": null,
+    "organization": "obayashi.co.jp",
+    "identifier": "情報漏えい",
+    "title": "当社が利用する2つの業務システムへの不正アクセスによる 情報漏えい の可能性について - 大林組",
+    "url": "https://www.obayashi.co.jp/news/detail/news20261216_1.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "txbiz.tv-tokyo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "闇サイトの個人 情報 実体は セキュリティー企業が公開 - テレ東BIZ",
+    "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_354365"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "情報漏えい",
+    "title": "漏えい した個人 情報 はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "ランサムウェア",
+    "title": "[日本ラッド 4736.T] 当社クラウドサービス「アタボー５」における不正アクセスおよび ランサム ...",
+    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261216597855"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "ハッカー集団「AKIRA」協力者 拘束の瞬間映像公開 警察庁サイバー特捜隊が貢献 | KSBニュース",
+    "url": "https://news.ksb.co.jp/ann/article/17135772"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "MBSD「サイバーレジリエンス・リハーサル」提供、データ削除や設定変更等バックアップ耐性 ...",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/16/57059.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "sponichi.co.jp",
+    "identifier": "情報漏えい",
+    "title": "NHK会長 NHK文化センターの約121万人 情報漏えい 陳謝「重く受け止めている」 再発防止へ",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/16/kiji/20261216s00041000284000c.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "kobe-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "藤田医大で個人 情報漏えい 恐れ 在学生や受験生 - 神戸新聞NEXT",
+    "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021143264.shtml"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "情報漏えい",
+    "title": "トレンドマイクロにサイバー攻撃、利用者 情報 が 漏えい …マイクロソフトの脆弱性悪用され防ぎ ...",
+    "url": "https://news.infoseek.co.jp/article/yomiuri_20261215_gyt1t00434/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "「アカウント情報の更新を」…実は詐欺のワナ？ 「個人 情報 」 漏えい の通知が来たら取るべき行動 ...",
+    "url": "https://topics.smt.docomo.ne.jp/article/otonanswer/life/otonanswer-418614?page=3"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「タイムズカー」会員 情報漏えい 、パーク２４と子会社に行政指導…脆弱性把握していたシステム ...",
+    "url": "https://news.yahoo.co.jp/articles/d283162ee5e6b2d08f3473be744dd66ecb096bba"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "情報漏えい",
+    "title": "名鉄で顧客 情報漏えい か 暗号化された氏名や住所、最大60万件 システムに不正アクセス",
+    "url": "https://www.sankei.com/article/20261216-EI4IDKZZSBMMJGYLQE3GQMM34E/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "netshop.impress.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ECサイトからのクレカ 情報漏えい が相次ぐなかで「うちは大丈夫」は誰が決めたのか。いま",
+    "url": "https://netshop.impress.co.jp/e/2026/12/16/17116"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "ランサムウェアグループ「AKIRA」インフラ運営者の身柄を国際共同捜査により拘束、警察庁が発表",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2164978.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "newsweekjapan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "豪、 サイバー攻撃 巡り犯罪組織の関与調査 首相がＡＩ安全策訴え - ニューズウィーク日本版",
+    "url": "https://www.newsweekjapan.jp/articles/-/343462"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "サイバー攻撃",
+    "title": "豪スーパー大手に サイバー攻撃 、ネット通販は年内再開できず 個人情報も流出 - CNET Japan",
+    "url": "https://japan.cnet.com/article/35256477/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "metro.tokyo.lg.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー セキュリティ対策向上のための機器・サービス等の導入費用を助成|12月|都庁総合 ...",
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121604"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "cscloud.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【イベントレポート】 総務省事業を通じて ASEAN地域の サイバー セキュリティ体制の強化に協力 ...",
+    "url": "https://www.cscloud.co.jp/news/info/20261216/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
     "organization": "topics.smt.docomo.ne.jp",
     "identifier": "ランサムウェア",
     "title": "だが京王電鉄に18億円の打撃！ ランサムウェア が直撃した「ホテル事業」の意外な実態（Merkmal）",
