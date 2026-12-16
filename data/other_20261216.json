@@ -3,6 +3,123 @@
     "source": "Web",
     "date": "2026-12-16",
     "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "漏えい公表55件の最多侵入口はWeb脆弱性だが企業の懸念では6位 ～ MM総研調査",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/16/57068.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "日本棋院、ネット対局「幽玄の間」で 情報 流出 謝罪 全会員のパスワードなども 漏洩 のおそれ …",
+    "url": "https://news.yahoo.co.jp/articles/17799618904b6e32cc2adfb8a5dedbddead8bbe4"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏洩",
+    "title": "米メットライフ、サイバー攻撃で個人 情報 流出 不正利用確認されず - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261216044"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "SaaS管理「ジョーシス」 不正アクセス 、コロプラで二次被害 認証情報悪用され社内ファイル名流出",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "伊藤忠テクノ、ログイン情報が漏洩 クラウドサービスに 不正アクセス - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC169AM0W6A211C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "システム障害",
+    "title": "英国のバーナム首相、AIサイバー脅威が銀行の現金引き出しを妨げる恐れを指摘 迅速な対応を要請",
+    "url": "https://finance.biggo.jp/news/53bcf7d4-dcec-4765-a5ce-922f9fe5847e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "selectra.jp",
+    "identifier": "情報漏えい",
+    "title": "東急でんき＆ガスで最大65万件の 情報漏えい のおそれ パスワードや口座情報も対象 - セレクトラ",
+    "url": "https://selectra.jp/energy/news/tokyu-denki-gas-unauthorized-access-2026"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "情報漏えい",
+    "title": "個人 情報 保護委員会がパーク24に行政指導 4年前に把握の脆弱性を放置 — BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/50027225-f02f-4c02-83bb-dc46c9ddcad6"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏洩",
+    "title": "香川：今年の世相は 情報漏洩 妖怪：地域ニュース - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/local/kagawa/news/20261216-GYTNT00303/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "active.nikkeibp.co.jp",
+    "identifier": "情報漏洩",
+    "title": "情報漏洩 ラッシュ、必須の対策5カ条 システムの棚卸しから夜間対応まで | 日経クロステック Active",
+    "url": "https://active.nikkeibp.co.jp/atcl/act/19/00825/110600005/?i_cid=nbpnxta_sied_newarticles"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "x.com",
+    "identifier": "サイバー攻撃",
+    "title": "読売新聞オンライン on X: \" サイバー攻撃 で個人情報などの流出が判明した企業・団体の一覧 ...",
+    "url": "https://x.com/Yomiuri_Online/status/2133239182764163196"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "NEC、防衛・ サイバー 防御人員を年3〜4%増へ 成長領域に重点 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC162FK0W6A211C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "AIで サイバー攻撃 の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2165299.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-16",
+    "time": null,
     "organization": "obayashi.co.jp",
     "identifier": "情報漏えい",
     "title": "当社が利用する2つの業務システムへの不正アクセスによる 情報漏えい の可能性について - 大林組",
