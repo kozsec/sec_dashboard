@@ -27,6 +27,87 @@
     "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
   },
   {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Inductive Automation Ignition",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Lantronix Inc. EDS5000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "DPS Telecom NetGuardian832-G5",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Tenda Technology Co. HG15",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Tycon Systems TPDIN-SC48-20",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Netis Systems MW5360",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "LPD-MAX LPD-503",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+  },
+  {
     "source": "公的機関",
     "date": "2026-12-17",
     "time": "15:50",
@@ -52,6 +133,36 @@
     "identifier": null,
     "title": "The Future of OAuth Threats",
     "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "identifier": "CVE-2026-151754",
+    "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "Drupal",
+    "product": "Core",
+    "identifier": "CVE-2026-154269",
+    "title": "Drupal Core Missing Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-154269&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "Ping Identity",
+    "product": "PingAM",
+    "identifier": "CVE-2026-133146",
+    "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-133146&field_cve=&sort_by=field_date_added"
   },
   {
     "source": "NCO",
