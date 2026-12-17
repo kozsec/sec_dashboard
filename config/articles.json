@@ -10,8 +10,8 @@
   {
     "title": "個人情報の分類",
     "url": "./article/PII_define/index.html",
-    "major_category": "Security",
-    "middle_category": "法令",
+    "major_category": "Business",
+    "middle_category": "法務",
     "minor_category": "個人情報保護法",
     "last_updated": "2026/10/26"
   },
@@ -28,23 +28,23 @@
     "url": "./article/5s/index.html",
     "major_category": "Business",
     "middle_category": "運営管理",
-    "minor_category": "5S",
+    "minor_category": "",
     "last_updated": "2026/12/12"
   },
   {
     "title": "監査等委員会設置会社",
     "url": "./article/audit-committee/index.html",
     "major_category": "Business",
-    "middle_category": "会社法",
-    "minor_category": "",
+    "middle_category": "法務",
+    "minor_category": "会社法",
     "last_updated": "2026/12/12"
   },
   {
     "title": "著作権法",
     "url": "./article/copyright-law/index.html",
     "major_category": "Business",
-    "middle_category": "知的財産",
-    "minor_category": "",
+    "middle_category": "法務",
+    "minor_category": "知的財産",
     "last_updated": "2026/12/13"
   },
   {
@@ -59,15 +59,15 @@
     "title": "消滅時効",
     "url": "./article/extinctive-prescription/index.html",
     "major_category": "Business",
-    "middle_category": "民法",
-    "minor_category": "",
+    "middle_category": "法務",
+    "minor_category": "民法",
     "last_updated": "2026/12/13"
   },
   {
     "title": "消防用設備の維持管理",
     "url": "./article/fire-safety/index.html",
     "major_category": "Security",
-    "middle_category": "施設管理",
+    "middle_category": "運営管理",
     "minor_category": "",
     "last_updated": "2026/12/11"
   },
@@ -75,7 +75,7 @@
     "title": "GDPデフレーター",
     "url": "./article/gdp-deflator/index.html",
     "major_category": "Business",
-    "middle_category": "経済指標",
+    "middle_category": "経済",
     "minor_category": "",
     "last_updated": "2026/12/11"
   },
@@ -99,7 +99,7 @@
     "title": "ポーターの基本戦略",
     "url": "./article/porters-generic-strategies/index.html",
     "major_category": "Business",
-    "middle_category": "経営戦略",
+    "middle_category": "経営理論",
     "minor_category": "",
     "last_updated": "2026/12/13"
   },
@@ -107,15 +107,15 @@
     "title": "景品表示法",
     "url": "./article/premium-labeling-act/index.html",
     "major_category": "Business",
-    "middle_category": "法令",
-    "minor_category": "",
+    "middle_category": "法務",
+    "minor_category": "その他",
     "last_updated": "2026/12/13"
   },
   {
     "title": "生産指標",
     "url": "./article/production-metrics/index.html",
     "major_category": "Business",
-    "middle_category": "生産管理",
+    "middle_category": "運営管理",
     "minor_category": "",
     "last_updated": "2026/12/13"
   },
@@ -123,7 +123,7 @@
     "title": "プットオプションとコールオプション",
     "url": "./article/put-call-options/index.html",
     "major_category": "Business",
-    "middle_category": "金融",
+    "middle_category": "財務",
     "minor_category": "",
     "last_updated": "2026/12/13"
   },
@@ -131,7 +131,7 @@
     "title": "抜取検査",
     "url": "./article/sampling-inspection/index.html",
     "major_category": "Business",
-    "middle_category": "品質管理",
+    "middle_category": "運営管理",
     "minor_category": "",
     "last_updated": "2026/12/13"
   },
@@ -139,7 +139,7 @@
     "title": "ソフトウェアのテスト手法",
     "url": "./article/software-testing-techniques/index.html",
     "major_category": "Business",
-    "middle_category": "ソフトウェア開発",
+    "middle_category": "情報システム",
     "minor_category": "",
     "last_updated": "2026/12/13"
   },
@@ -147,16 +147,16 @@
     "title": "地域団体商標と特殊な商標",
     "url": "./article/special-trademarks/index.html",
     "major_category": "Business",
-    "middle_category": "知的財産",
-    "minor_category": "",
+    "middle_category": "法務",
+    "minor_category": "知的財産",
     "last_updated": "2026/12/13"
   },
   {
     "title": "商標法",
     "url": "./article/trademark-law/index.html",
     "major_category": "Business",
-    "middle_category": "知的財産",
-    "minor_category": "",
+    "middle_category": "法務",
+    "minor_category": "知的財産",
     "last_updated": "2026/12/13"
   }
 ]
