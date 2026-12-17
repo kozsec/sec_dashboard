@@ -3,6 +3,186 @@
     "source": "Web",
     "date": "2026-12-17",
     "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "システム障害",
+    "title": "AIによる システム障害 対応を支援するAokumo、情報セキュリティの国際規格「ISO/IEC 27001 ...",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000020_000089775/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "NTT西日本、大学の証明書12万人分が漏洩 9大学で 不正アクセス 被害 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUF1793U0X11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "試験申込・受験システムに 不正アクセス 、ログインID・パスワードを改ざんし不正ログイン",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/17/57075.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "不正アクセス",
+    "title": "【速報】SBI子会社、 不正アクセス で情報漏えい - 47NEWS",
+    "url": "https://www.47news.jp/15394756.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "NTT西、 不正アクセス で大学生ら12万人分の証明書漏洩 191校がサービス導入 - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/60e77981bff7de2d8eabc4344a7e0c514cefb25f"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "不正アクセス",
+    "title": "水島ガスの顧客情報1968件が流出 WEBサービスへの 不正アクセス が原因 岡山・倉敷市",
+    "url": "https://news.ksb.co.jp/article/17139483"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "chugoku-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "山口FG、情報流出か 銀行アプリに 不正アクセス 「4桁の暗証番号、絶対に教えないで」 - 中国新聞",
+    "url": "https://www.chugoku-np.co.jp/articles/-/941604"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "nishinippon.co.jp",
+    "identifier": "不正アクセス",
+    "title": "SBI子会社が情報漏えい 不正アクセス 、地銀に被害 - 西日本新聞",
+    "url": "https://www.nishinippon.co.jp/item/1573081/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ソニー銀行に 不正アクセス 、121人分の口座番号が漏えい 氏名や住所も - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/e901a108a9eede2046c8cd17ade08b2084065f44"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ＳＢＩ傘下に 不正アクセス 、システム利用の地銀で顧客氏名や口座番号など漏えい",
+    "url": "https://news.yahoo.co.jp/articles/f231d3e03a327eef6f2fca8b840f3715abc73436"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "forbesjapan.com",
+    "identifier": "システム障害",
+    "title": "米国12州超で失業保険などの システム に 障害 、サイバー攻撃で非常事態宣言も - Forbes JAPAN",
+    "url": "https://forbesjapan.com/articles/detail/109787"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "diamond.jp",
+    "identifier": "ランサムウェア",
+    "title": "注目のセキュリティ対策｢エアギャップ｣関連銘柄を解説！ データをネットワークから切り離して ...",
+    "url": "https://diamond.jp/zai/articles/-/1077119"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "niigata-nippo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "アスクル、長引く「後遺症」 サイバー攻撃 で顧客離れ - 新潟日報",
+    "url": "https://www.niigata-nippo.co.jp/articles/-/963569"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "サイバー攻撃",
+    "title": "スイスの サイバー攻撃 事案、12月も最多更新 2カ月連続（ロイター） - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261217089"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "サイバー攻撃",
+    "title": "アスクル、 サイバー攻撃 で顧客離れ 9月中間期は黒字転換も「売り上げ回復に時間」",
+    "url": "https://www.sankei.com/article/20261217-WPGNYPMNEVKE7GL74DWRXR6UVQ/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "相次ぐAI悪用の サイバー攻撃 全国知事会が政府に対策強化を要請 - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/society/kr12763650fe6e456c9a045908179cfa04"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "ＳＢＩ傘下に不正アクセス、システム利用の地銀で顧客氏名や口座番号など漏えい - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/economy/20261217-GYT1T00442/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "AIで暗号が破られる時代が来たのか…米政府やIT大手まで動かした騒動から考える",
+    "url": "https://toyokeizai.net/articles/-/967450?page=6"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "タイムズカー会員 情報漏えい のパーク２４、個人情報保護法に基づく行政指導「そのままの ...",
+    "url": "https://news.yahoo.co.jp/articles/70c58eb3630e6cdbbef2a6ad754b9df5a5caf93f"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "パーク24、行政指導「そのまま受け入れることは困難」 情報漏洩 巡り - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC17C520X11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
     "organization": "47news.jp",
     "identifier": "情報漏えい",
     "title": "情報漏えい 急増 二次被害への警戒怠れぬ - 47NEWS",

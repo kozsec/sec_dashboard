@@ -5,11 +5,11 @@
     "product": null,
     "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0119,
+    "epss_current": 0.01897,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2022-26771",
@@ -17,11 +17,11 @@
     "product": null,
     "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01104,
+    "epss_current": 0.02339,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2024-3157",
@@ -29,11 +29,11 @@
     "product": null,
     "title": "Google Chromium Out-of-Bounds Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00857,
+    "epss_current": 0.01638,
     "cvss": 9.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-120017",
@@ -41,11 +41,11 @@
     "product": null,
     "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0044,
+    "epss_current": 0.00968,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2025-29927",
@@ -53,11 +53,11 @@
     "product": null,
     "title": "Vercel Next.js Improper Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99225,
+    "epss_current": 0.99208,
     "cvss": 9.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-86934",
@@ -65,11 +65,11 @@
     "product": null,
     "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00315,
+    "epss_current": 0.0081,
     "cvss": 9.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-58072",
@@ -77,11 +77,11 @@
     "product": null,
     "title": "Veeam Service Provider Console Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00474,
+    "epss_current": 0.01285,
     "cvss": 9.0,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-58073",
@@ -89,11 +89,11 @@
     "product": null,
     "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00317,
+    "epss_current": 0.01531,
     "cvss": 9.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-41225",
@@ -101,11 +101,11 @@
     "product": null,
     "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00367,
+    "epss_current": 0.00788,
     "cvss": 8.6,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2025-54249",
@@ -113,11 +113,11 @@
     "product": null,
     "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02248,
+    "epss_current": 0.24631,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2025-4576",
@@ -125,11 +125,11 @@
     "product": null,
     "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00648,
+    "epss_current": 0.03507,
     "cvss": 6.9,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2025-4123",
@@ -137,11 +137,11 @@
     "product": null,
     "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
     "kev": "あり",
-    "epss_current": 0.97396,
+    "epss_current": 0.98807,
     "cvss": 7.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2025-4388",
@@ -149,11 +149,11 @@
     "product": null,
     "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03895,
+    "epss_current": 0.16557,
     "cvss": 6.9,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2025-46337",
@@ -161,11 +161,11 @@
     "product": null,
     "title": "ADOdb SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00771,
+    "epss_current": 0.01365,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2024-38474",
@@ -173,11 +173,11 @@
     "product": null,
     "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02456,
+    "epss_current": 0.04115,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2024-25608",
@@ -185,11 +185,11 @@
     "product": null,
     "title": "Liferay Portal and DXP Open Redirect Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00968,
+    "epss_current": 0.01961,
     "cvss": 6.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2024-37152",
@@ -197,11 +197,11 @@
     "product": null,
     "title": "Argo Project Argo CD Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02348,
+    "epss_current": 0.18624,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2023-45648",
@@ -209,11 +209,11 @@
     "product": null,
     "title": "Apache Tomcat Improper Input Validation Vulnerability",
     "kev": "あり",
-    "epss_current": 0.05883,
+    "epss_current": 0.25193,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2022-0342",
@@ -221,11 +221,11 @@
     "product": null,
     "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.94874,
+    "epss_current": 0.99931,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-142383",
@@ -233,11 +233,11 @@
     "product": null,
     "title": "Fortinet FortiWeb Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02469,
+    "epss_current": 0.04795,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-131524",
@@ -245,11 +245,11 @@
     "product": null,
     "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.09441,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-145705",
@@ -257,11 +257,11 @@
     "product": null,
     "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
     "kev": "あり",
-    "epss_current": 0.76908,
+    "epss_current": 0.74583,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-140097",
@@ -269,11 +269,11 @@
     "product": null,
     "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
     "kev": "あり",
-    "epss_current": 0.56382,
+    "epss_current": 0.59478,
     "cvss": 9.1,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/11",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-23871",
@@ -305,11 +305,11 @@
     "product": null,
     "title": "Microsoft .NET Framework Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99986,
+    "epss_current": 0.99797,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/09",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-145717",
@@ -341,11 +341,11 @@
     "product": null,
     "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
     "kev": "あり",
-    "epss_current": 0.09974,
+    "epss_current": 0.10178,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/12/09",
-    "last_update": "2026/12/11"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-145693",
@@ -401,11 +401,11 @@
     "product": null,
     "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.04833,
+    "epss_current": 0.04853,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/12/03",
-    "last_update": "2026/12/09"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-120705",
@@ -989,11 +989,11 @@
     "product": null,
     "title": "Ahsay AhsayCBS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.87443,
+    "epss_current": 0.88124,
     "cvss": 10.0,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/14",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-76519",
@@ -1265,11 +1265,11 @@
     "product": null,
     "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
     "kev": "あり",
-    "epss_current": 0.34909,
+    "epss_current": 0.66638,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/09/22",
-    "last_update": "2026/12/13"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-93616",
@@ -1925,11 +1925,11 @@
     "product": "Metabase",
     "title": "Metabase SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99269,
+    "epss_current": 0.99399,
     "cvss": 10.0,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/08/11",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-8037",
@@ -2753,11 +2753,11 @@
     "product": "Defender",
     "title": "Microsoft Defender Link Following Vulnerability",
     "kev": "あり",
-    "epss_current": 0.08202,
+    "epss_current": 0.08343,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/05/20",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/17"
   },
   {
     "cve": "CVE-2026-45498",
@@ -2765,10 +2765,10 @@
     "product": "Defender",
     "title": "Microsoft Defender Denial of Service Vulnerability",
     "kev": "あり",
-    "epss_current": 0.1283,
+    "epss_current": 0.13047,
     "cvss": 4.0,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
     "published": "2026/05/20",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/17"
   }
 ]

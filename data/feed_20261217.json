@@ -1,5 +1,41 @@
 [
   {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Crebri Technologies ERP",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "OFFIS DCMTK",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Oxford Instruments Imaris Viewer",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-17",
+    "time": "15:50",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-17",
     "time": "09:00",
@@ -16,6 +52,33 @@
     "identifier": null,
     "title": "The Future of OAuth Threats",
     "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "注意喚起",
+    "title": "2026年度 年末年始におけるセキュリティ対策について （IPAと同時公表）",
+    "url": "https://www.cyber.go.jp/pdf/press/261217_nenmatsunenshi.pdf"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月17日 2026年度 年末年始におけるセキュリティ対策についてを公開しました",
+    "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月17日 「集団的防御プラットフォーム（サプライチェーン観測網）実証事業」を公開しました",
+    "url": "https://www.ipa.go.jp/security/sme/collective-defense-platform/index.html"
   },
   {
     "source": "IPA",
