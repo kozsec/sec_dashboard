@@ -1,7 +1,6 @@
 [
   {
     "title": "BOD26-04",
-    "description": "CISA BOD 26-04に基づく、リスクを踏まえたセキュリティ更新の優先順位付け。",
     "url": "./article/BOD26-04/index.html",
     "major_category": "Security",
     "middle_category": "脆弱性管理",
@@ -10,7 +9,6 @@
   },
   {
     "title": "個人情報の分類",
-    "description": "個人情報の定義・分類と、漏えい時の報告に関する整理。",
     "url": "./article/PII_define/index.html",
     "major_category": "Security",
     "middle_category": "法令",
@@ -19,7 +17,6 @@
   },
   {
     "title": "Nmapでのネットワーク調査（Mac編）",
-    "description": "Nmapを用いたホスト探索、ポートスキャン、機器特定とネットワーク図への整理。",
     "url": "./article/nmap/index.html",
     "major_category": "Security",
     "middle_category": "ツール",
@@ -28,7 +25,6 @@
   },
   {
     "title": "5S",
-    "description": "整理・整頓・清掃・清潔・躾から考える、職場管理の基本活動。",
     "url": "./article/5s/index.html",
     "major_category": "Business",
     "middle_category": "運営管理",
@@ -37,7 +33,6 @@
   },
   {
     "title": "監査等委員会設置会社",
-    "description": "監査等委員会を置き、取締役会の監督機能を強化する株式会社の機関設計。",
     "url": "./article/audit-committee/index.html",
     "major_category": "Business",
     "middle_category": "会社法",
@@ -46,7 +41,6 @@
   },
   {
     "title": "著作権法",
-    "description": "著作権法は、創作活動を保護しながら、著作物の公正な利用にも配慮する制度である。",
     "url": "./article/copyright-law/index.html",
     "major_category": "Business",
     "middle_category": "知的財産",
@@ -55,7 +49,6 @@
   },
   {
     "title": "企業間信用と企業金融",
-    "description": "企業は設備投資や日々の事業運営に必要な資金を、さまざまな方法で確保する。",
     "url": "./article/corporate-credit-financing/index.html",
     "major_category": "Business",
     "middle_category": "財務",
@@ -64,7 +57,6 @@
   },
   {
     "title": "消滅時効",
-    "description": "権利を一定期間行使しない状態が続くと、その権利が時効によって消滅する制度。",
     "url": "./article/extinctive-prescription/index.html",
     "major_category": "Business",
     "middle_category": "民法",
@@ -73,7 +65,6 @@
   },
   {
     "title": "消防用設備の維持管理",
-    "description": "火災時に設備が確実に機能するよう、日常の管理と法定点検を組み合わせる。",
     "url": "./article/fire-safety/index.html",
     "major_category": "Security",
     "middle_category": "施設管理",
@@ -82,7 +73,6 @@
   },
   {
     "title": "GDPデフレーター",
-    "description": "基準時点と比べて、財・サービス全体における価格水準の変化量を示す物価指数。",
     "url": "./article/gdp-deflator/index.html",
     "major_category": "Business",
     "middle_category": "経済指標",
@@ -91,7 +81,6 @@
   },
   {
     "title": "MM理論",
-    "description": "企業価値は、資金の集め方で変わるのだろうか。",
     "url": "./article/mm-theory/index.html",
     "major_category": "Business",
     "middle_category": "財務",
@@ -100,7 +89,6 @@
   },
   {
     "title": "新事業進出・ものづくり商業サービス補助金",
-    "description": "成長投資を通じて企業の生産性・付加価値を高め、持続的な賃上げにつなげる。",
     "url": "./article/new-business-subsidy/index.html",
     "major_category": "Business",
     "middle_category": "補助金・政策",
@@ -109,7 +97,6 @@
   },
   {
     "title": "ポーターの基本戦略",
-    "description": "企業が競争優位を得るには、誰にどのような価値を提供し、何を強みにするかを選ぶ必要がある。",
     "url": "./article/porters-generic-strategies/index.html",
     "major_category": "Business",
     "middle_category": "経営戦略",
@@ -118,7 +105,6 @@
   },
   {
     "title": "景品表示法",
-    "description": "商品・サービスの表示や景品提供を規制し、消費者が自主的かつ合理的に選択できる環境を守る。",
     "url": "./article/premium-labeling-act/index.html",
     "major_category": "Business",
     "middle_category": "法令",
@@ -127,7 +113,6 @@
   },
   {
     "title": "生産指標",
-    "description": "生産現場を評価するときは、単一の数字ではなく複数の指標を組み合わせて見る。",
     "url": "./article/production-metrics/index.html",
     "major_category": "Business",
     "middle_category": "生産管理",
@@ -136,7 +121,6 @@
   },
   {
     "title": "プットオプションとコールオプション",
-    "description": "将来、あらかじめ決めた条件で売買できる「権利」を取引する仕組み。",
     "url": "./article/put-call-options/index.html",
     "major_category": "Business",
     "middle_category": "金融",
@@ -145,7 +129,6 @@
   },
   {
     "title": "抜取検査",
-    "description": "ロットから一部の製品を抽出し、その結果を使ってロットの合否を判定する品質管理手法。",
     "url": "./article/sampling-inspection/index.html",
     "major_category": "Business",
     "middle_category": "品質管理",
@@ -154,7 +137,6 @@
   },
   {
     "title": "ソフトウェアのテスト手法",
-    "description": "テストは、欠陥の存在や品質上のリスクを明らかにするための活動である。",
     "url": "./article/software-testing-techniques/index.html",
     "major_category": "Business",
     "middle_category": "ソフトウェア開発",
@@ -163,7 +145,6 @@
   },
   {
     "title": "地域団体商標と特殊な商標",
-    "description": "商標は企業だけのものではなく、地域や団体のブランドも保護する。",
     "url": "./article/special-trademarks/index.html",
     "major_category": "Business",
     "middle_category": "知的財産",
@@ -172,7 +153,6 @@
   },
   {
     "title": "商標法",
-    "description": "商品やサービスを見分ける目印を保護し、事業者の信用を守る。",
     "url": "./article/trademark-law/index.html",
     "major_category": "Business",
     "middle_category": "知的財産",

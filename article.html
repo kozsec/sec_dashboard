@@ -13,21 +13,21 @@
         .article-tree { display: grid; gap: 10px; margin-top: 14px; }
         .article-domain-heading { margin: 28px 0 8px; padding-bottom: 8px; border-bottom: 2px solid #344054; color: #243247; font-size: 24px; }
         .article-domain-heading:first-child { margin-top: 8px; }
-        .article-middle, .article-minor { border: 1px solid #e2e7ee; border-radius: 10px; background: #fff; }
-        .article-middle > summary { padding: 14px 17px; font-weight: 700; color: #243247; cursor: pointer; background: #f5f7fa; border-radius: 10px; }
-        .article-middle[open] > summary { border-bottom: 1px solid #e2e7ee; border-radius: 10px 10px 0 0; }
+        .article-middle { border: 0; border-radius: 0; background: transparent; }
+        .article-minor { border: 1px solid #e2e7ee; border-radius: 10px; background: #fff; }
+        .article-middle > summary { padding: 12px 4px; font-weight: 700; color: #243247; cursor: pointer; background: transparent; }
+        .article-middle[open] > summary { border-bottom: 0; }
         .article-minor { margin: 10px 12px; }
         .article-minor > summary { padding: 11px 14px; font-weight: 600; color: #344054; cursor: pointer; }
         .article-tree-item { padding: 10px 14px 12px 30px; border-top: 1px solid #edf0f4; }
         .article-tree-item a { color: #1769aa; font-weight: 700; text-decoration: none; }
         .article-tree-item a:hover { text-decoration: underline; }
-        .article-tree-description { margin: 4px 0 0; color: #687386; font-size: 12px; line-height: 1.6; }
-        .article-updated { display: block; margin-top: 5px; color: #8a94a4; font-size: 11px; }
+        .article-updated { display: inline; margin-left: 8px; color: #8a94a4; font-size: 11px; font-weight: 400; }
         .article-count { color: #687386; font-size: 12px; margin: 12px 0; }
         .article-empty { padding: 24px 0; color: #687386; text-align: center; }
         @media (max-width: 600px) {
             .article-catalog { padding: 0 14px; }
-            .article-middle > summary { padding: 13px 14px; }
+            .article-middle > summary { padding: 11px 4px; }
             .article-minor { margin: 8px; }
             .article-tree-item { padding-left: 22px; }
         }

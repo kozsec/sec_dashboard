@@ -32,15 +32,9 @@ fetch("./config/articles.json")
             link.href = article.url;
             link.textContent = article.title;
             item.appendChild(link);
-            if (article.description) {
-                const description = document.createElement("p");
-                description.className = "article-tree-description";
-                description.textContent = article.description;
-                item.appendChild(description);
-            }
             const updated = document.createElement("span");
             updated.className = "article-updated";
-            updated.textContent = `最終更新：${article.last_updated || "未確認"}`;
+            updated.textContent = `（最終更新：${article.last_updated || "未確認"}）`;
             item.appendChild(updated);
             parent.appendChild(item);
         }
@@ -49,7 +43,7 @@ fetch("./config/articles.json")
             const keyword = search.value.trim().toLocaleLowerCase("ja");
             const filtered = articles.filter(article => {
                 const searchable = [
-                    article.title, article.description, article.major_category,
+                    article.title, article.major_category,
                     article.middle_category, article.minor_category
                 ].filter(Boolean).join(" ").toLocaleLowerCase("ja");
                 return searchable.includes(keyword);
