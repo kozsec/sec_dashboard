@@ -1,0 +1,29 @@
+[
+  {
+    "source": "適時開示",
+    "date": "2026-12-17",
+    "time": "09:00",
+    "organization": "Ｇ－ビザスク",
+    "identifier": "4490",
+    "title": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-17",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Future of OAuth Threats",
+    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月17日 ITパスポート試験専用サイトのシステムメンテナンス等のお知らせ",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261217.html"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "情報漏えい 急増 二次被害への警戒怠れぬ - 47NEWS",
+    "url": "https://www.47news.jp/15390328.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "教えて杉浦さん ～ 日本ハッカー協会 杉浦隆幸に聞く 1,000万件級漏えいが止まらない理由",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/17/57087.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "diarypoint.com",
+    "identifier": "ランサムウェア",
+    "title": "本アイエフに ランサムウェア 攻撃 顧客情報6項目と暗号化された従業員の住民登録番号を調査",
+    "url": "https://www.diarypoint.com/ja/news/8150/bonif-ransomware-incident-customer-data-and-encrypted-employee-national-id-numbe"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "metro.tokyo.lg.jp",
+    "identifier": "サイバー攻撃",
+    "title": "セミナーや専門家による支援で、 サイバー セキュリティ対策を強化 - 都庁総合ホームページ",
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121605"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "サイバー攻撃",
+    "title": "決算や開示のBCP ～ MBSDが「 サイバー 決算継続支援サービス」提供開始 - ScanNetSecurity",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/17/57072.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "selectra.jp",
+    "identifier": "サイバー攻撃",
+    "title": "台湾のエネルギー分野への サイバー攻撃 が10倍に！電力・ガスの安定供給は大丈夫？",
+    "url": "https://selectra.jp/energy/news/taiwan-energy-cyberattacks-2026"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "novaist.jp",
+    "identifier": "情報漏えい",
+    "title": "トレンドマイクロ、取引先向けポータルの顧客 情報 が 漏えい 対象パスワードをすべてリセット",
+    "url": "https://novaist.jp/articles/trend-micro-customer-data-leak/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "りそな銀行、顧客 情報 ３万４０００件 漏えい の可能性…マンション管理会社や組合向けサービスに ...",
+    "url": "https://www.yomiuri.co.jp/economy/20261216-GYT1T00324/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "情報漏えい",
+    "title": "パーク24西川社長が謝罪 タイムズカー 情報漏えい 後初めて - au Webポータル",
+    "url": "https://article.auone.jp/ca09a232-1ad3-4aa8-88f6-095bf98c8310"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "「アララメッセージ」への不正アクセス、サーバに存在したSQLインジェクションの脆弱性を悪用 ...",
+    "url": "https://s.netsecurity.ne.jp/article/img/2026/12/17/57079/57167.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏えい",
+    "title": "パーク 24「脆弱性把握も対応とらず」ーーー個人 情報 保護委員会が指摘 社長「23年間の経験で新 ...",
+    "url": "https://news.ntv.co.jp/category/economy/e0e7df0285334941be284bece2c8e43a"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測",
+    "url": "https://news.yahoo.co.jp/articles/1c0c8b2218ea9c87d8bc8892858827fd5a665907"
+  }
+]
