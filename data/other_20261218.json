@@ -3,6 +3,204 @@
     "source": "Web",
     "date": "2026-12-18",
     "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "情報漏えい",
+    "title": "名鉄観光サービスの個人 情報漏えい 、岐阜県主催イベントでも情報漏れの可能性 - 中日新聞",
+    "url": "https://www.chunichi.co.jp/article/1354685"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の 情報 が 漏えい した可能性",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/18/57093.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号や ...",
+    "url": "https://news.yahoo.co.jp/articles/f80589e8b6d54b51abde8eea045989fd6e3e5204"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "diamond.jp",
+    "identifier": "サイバー攻撃",
+    "title": "米国約40州の失業保険事務所、 サイバー攻撃 の標的に | The Wall Street Journal発",
+    "url": "https://diamond.jp/articles/-/406274"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "高度化するAI技術悪用で自治体への サイバー攻撃 に危機感 全国知事会が国に支援要請 「穴が ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3164451?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "総務省 サイバー攻撃 への対策取りまとめ案公表 来年の通常国会への法案提出を含めて検討する方針",
+    "url": "https://news.yahoo.co.jp/articles/23f2802a9f846cf88ff37f0238de731c15423982"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "watch.impress.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "年末年始の サイバー攻撃 に警戒を 国家サイバー統括室らが注意喚起 - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2165960.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "総務省 サイバー攻撃 への対策取りまとめ案公表 攻撃力の弱体化の取り組み強化 …",
+    "url": "https://news.yahoo.co.jp/articles/63234a9e3a87d8bec62ae018465f041ce8bb7137"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "techno-edge.net",
+    "identifier": "不正アクセス",
+    "title": "SBI子会社のバンキングアプリに 不正アクセス 、氏名や口座番号が漏えい 13社に提供",
+    "url": "https://www.techno-edge.net/article/2026/12/18/6056.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "supership.jp",
+    "identifier": "不正アクセス",
+    "title": "当社が利用していたアプリケーションへの 不正アクセス に関する調査結果と再発防止策のお知らせ ...",
+    "url": "https://supership.jp/news/2026/12/18/14866"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "不正アクセス",
+    "title": "ドコモ、見舞金1人千円 不正アクセス で情報流出 - ライブドアニュース",
+    "url": "https://news.livedoor.com/article/detail/33090888/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.jp",
+    "identifier": "不正アクセス",
+    "title": "ドコモ、見舞金1人千円 不正アクセス で情報流出 - NEWSjp",
+    "url": "https://news.jp/i/1506480716798509525"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "不正アクセス",
+    "title": "アプリ委託先のシステムに 不正アクセス …山口銀行など3銀行の顧客情報が流出の可能性",
+    "url": "https://news.ntv.co.jp/category/society/kr9401d38f85d44467a67cc9a6dabdf4d7"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "mhlw.go.jp",
+    "identifier": "不正アクセス",
+    "title": "委託事業に係る 不正アクセス による個人情報の漏えいについて - 厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/newpage_78151.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "不正アクセス",
+    "title": "ドコモ、見舞金として1人千円分のクオカード 不正アクセス で情報流出 - 産経ニュース",
+    "url": "https://www.sankei.com/article/20261218-3HDMFWH6JVJHTADP4NYPQRALLY/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "情報漏洩",
+    "title": "情報漏洩 が続く今、QUOカードが株主優待で再注目？ 使えるお店・Payとの違いとは",
+    "url": "https://article.auone.jp/82778842-70dc-4f76-bd62-0f6b345687ff"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "act1.co.jp",
+    "identifier": "情報漏洩",
+    "title": "伊藤忠テクノの「StageCrew」に不正アクセス 認証 情報 が 漏えい - 株式会社アクト",
+    "url": "https://act1.co.jp/2026-12-17-08/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "diamond.jp",
+    "identifier": "情報漏洩",
+    "title": "《ピーチ航空》解約した外部サービスから顧客 情報 「最大約944万件」 漏洩 ！委託先のミスでも ...",
+    "url": "https://diamond.jp/articles/-/406152"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.dellows.jp",
+    "identifier": "ランサムウェア",
+    "title": "パナソニック デジタル、 ランサムウェア 対策セミナーを1月19日に開催 - Dellows News",
+    "url": "https://news.dellows.jp/1743193/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "ランサムウェア",
+    "title": "大企業の情報流出の報道後も、中小企業の59.4％が情報セキュリティへの取り組みに「変化なし」",
+    "url": "https://www.jiji.com/jc/article?k=000000102.000117855&g=prt"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "atpress.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "サイバー攻撃からの情報保護を強化する Forcepoint社次世代セキュリティソリューション群を提供 ...",
+    "url": "https://www.atpress.ne.jp/news/659847"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "ランサムウェア",
+    "title": "【ウェビナー】1/19（火）【 ランサムウェア 対策】復旧失敗率74%の現実から学ぶ最新 ...",
+    "url": "https://www.jiji.com/jc/article?k=000000139.000177871&g=prt"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
     "organization": "kyoto-np.co.jp",
     "identifier": "不正アクセス",
     "title": "ＳＢＩ子会社、 不正アクセス で情報漏えい｜全国の記事 - 京都新聞",

@@ -2,6 +2,42 @@
   {
     "source": "適時開示",
     "date": "2026-12-18",
+    "time": "16:00",
+    "organization": "ソディック",
+    "identifier": "6143",
+    "title": "「ソディックサプライWeb注文システム」への不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599492.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-18",
+    "time": "15:31",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260041.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "14:00",
+    "organization": "明光ネット",
+    "identifier": "4668",
+    "title": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599331.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "13:00",
+    "organization": "Ｐ－フローバル",
+    "identifier": "7132",
+    "title": "当社が利用する外部サービスへの不正アクセスによるお客様情報の漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599246.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
     "time": "08:30",
     "organization": "Ｇ－ビザスク",
     "identifier": "4490",
@@ -16,5 +52,14 @@
     "identifier": null,
     "title": "How Project Hyenas found a missing reference in ksmbd",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月18日 【2027年1月23日開催】ITスキルから始める量子コンピューティングセミナーのご案内",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/event/quantum-seminar-20270123.html"
   }
 ]
