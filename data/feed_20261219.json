@@ -1,0 +1,29 @@
+[
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-19",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Accelerating the transition to stronger cryptography",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-19",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-19",
+    "time": "00:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+  }
+]
