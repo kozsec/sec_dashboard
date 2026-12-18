@@ -1,0 +1,20 @@
+[
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "08:30",
+    "organization": "Ｇ－ビザスク",
+    "identifier": "4490",
+    "title": "当社グループサービスへの不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261217598881.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-18",
+    "time": "06:07",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "How Project Hyenas found a missing reference in ksmbd",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+  }
+]
