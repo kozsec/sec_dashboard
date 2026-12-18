@@ -3,6 +3,123 @@
     "source": "Web",
     "date": "2026-12-18",
     "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "情報漏洩",
+    "title": "NTTドコモ 不正アクセスうけ対象顧客に1000円分… - KSBニュース",
+    "url": "https://news.ksb.co.jp/ann/article/17144629"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "ecnomikata.com",
+    "identifier": "情報漏洩",
+    "title": "ダークパターン対策協会、年末商戦期に向けて「個人 情報漏洩 の二次被害」注意喚起 - ECのミカタ",
+    "url": "https://ecnomikata.com/ecnews/marketing/52992/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "hongkong-bs.com",
+    "identifier": "情報漏洩",
+    "title": "香港で 情報漏洩 止まらず、12月中旬の被害まとめ",
+    "url": "https://hongkong-bs.com/topics/20261218/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "情報漏えい",
+    "title": "巡査部長、捜査 情報漏えい か 押収拳銃巡り―埼玉県警：時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=2026121701271&g=soc"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "j-cast.com",
+    "identifier": "情報漏えい",
+    "title": "タイムズカー 情報漏えい 、行政指導に運営会社が異議 具体的な相違点は説明せず",
+    "url": "https://www.j-cast.com/2026/12/18519959.html?p=all"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "SBI子会社で不正アクセス（時事通信） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/2d414a09229b41121cdc4257f4cbf83f464307f9"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "shimotsuke.co.jp",
+    "identifier": "情報漏えい",
+    "title": "マイナ普及事業事務局で個人 情報漏えい - 下野新聞",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1480601"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "JR東の「JRE ID」1.3万人分 漏洩 えきねっとに不正アクセス - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC186XS0Y6A211C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "メルカリ、氏名住所など7216人分 漏洩 の可能性 社内APIの設定が原因（ケータイ Watch）",
+    "url": "https://news.yahoo.co.jp/articles/09aaf1462445e4479e1de54c935fcd1f36109c46"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "JR東日本、「えきねっと」への 不正アクセス で1万3336人分のJRE IDが漏えい - INTERNET Watch",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "エムスリー、 不正アクセス で最大1億円分被害 子会社で情報漏洩 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC188VM0Y6A211C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "mhlw.go.jp",
+    "identifier": "不正アクセス",
+    "title": "介護サービス情報公表システム及び電子請求受付システムへの 不正アクセス 事案について",
+    "url": "https://www.mhlw.go.jp/stf/newpage_78152.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "SBI系に 不正アクセス 、地銀5行がアプリ停止 口座番号や生年月日など流出（CNET Japan）",
+    "url": "https://news.yahoo.co.jp/articles/8630a75497642870b11df08e923c2231d3a58f2f"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-18",
+    "time": null,
     "organization": "chunichi.co.jp",
     "identifier": "情報漏えい",
     "title": "名鉄観光サービスの個人 情報漏えい 、岐阜県主催イベントでも情報漏れの可能性 - 中日新聞",

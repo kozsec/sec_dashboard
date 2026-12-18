@@ -1,5 +1,77 @@
 [
   {
+    "source": "IPA",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月18日 「情報セキュリティサービス基準適合サービスリスト」にサービスを追加しました",
+    "url": "https://www.ipa.go.jp/security/service_list.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "organization": "Ｇ－勤次郎",
+    "identifier": "4013",
+    "title": "当社運営サービスへの不正アクセスおよび一部サービスの停止に関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599571.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "organization": "コレックＨＤ",
+    "identifier": "6578",
+    "title": "当社グループサーバーへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599673.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "18:30",
+    "organization": "Ｇ－ペイクラウドＨＤ",
+    "identifier": "4015",
+    "title": "当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ（最終報：調査結果及び再発防止策について）",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599649.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "18:20",
+    "organization": "大崎電",
+    "identifier": "6644",
+    "title": "不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599553.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "17:30",
+    "organization": "Ｇ－ビザスク",
+    "identifier": "4490",
+    "title": "当社グループサービスへの不正アクセスに関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599602.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "16:30",
+    "organization": "エムスリー",
+    "identifier": "2413",
+    "title": "当社連結子会社における不正アクセスの発生および個人情報の漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599466.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "16:20",
+    "organization": "ＦＣＥ",
+    "identifier": "9564",
+    "title": "FCEプロンプトゲートのOEM提供元への不正アクセスによる個人情報（氏名・メールアドレス）漏えいのおそれに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599517.pdf"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-18",
     "time": "16:00",
