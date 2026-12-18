@@ -1,12 +1,12 @@
 [
   {
-    "source": "IPA",
+    "source": "海外公的機関",
     "date": "2026-12-18",
-    "time": null,
-    "organization": "IPA",
-    "identifier": "セキュリティ",
-    "title": "2026年12月18日 「情報セキュリティサービス基準適合サービスリスト」にサービスを追加しました",
-    "url": "https://www.ipa.go.jp/security/service_list.html"
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
   },
   {
     "source": "適時開示",
@@ -124,6 +124,115 @@
     "identifier": null,
     "title": "How Project Hyenas found a missing reference in ksmbd",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Acronis",
+    "product": "Acronis Backup",
+    "identifier": "CVE-2026-152070",
+    "title": "Acronis Backup Improper Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152070&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Acronis",
+    "product": "Acronis Backup",
+    "identifier": "CVE-2026-152079",
+    "title": "Acronis Backup OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152079&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146888",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146888&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146879",
+    "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146879&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "identifier": "CVE-2026-146868",
+    "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146868&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146859",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146859&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146857",
+    "title": "Mitel MiCollab SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146857&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-155117",
+    "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-155117&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-155111",
+    "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-155111&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-155112",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-155112&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月18日 「情報セキュリティサービス基準適合サービスリスト」にサービスを追加しました",
+    "url": "https://www.ipa.go.jp/security/service_list.html"
   },
   {
     "source": "IPA",
