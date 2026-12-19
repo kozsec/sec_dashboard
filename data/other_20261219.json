@@ -3,6 +3,213 @@
     "source": "Web",
     "date": "2026-12-19",
     "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "マイナポイント事務局に不正アクセス 個人 情報 約5.8万件が 漏えい 問い合わせた人の名前や電話 ...",
+    "url": "https://news.yahoo.co.jp/articles/f3a394e727e3deb599de76e52898dcba23aa8465"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "newscast.jp",
+    "identifier": "サイバー攻撃",
+    "title": "CAGR 10.59％、 サイバー攻撃 対策・データ漏洩調査・証拠保全技術の高度化が市場成長を加速",
+    "url": "https://newscast.jp/smart/news/5360902"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "ランサムウェア",
+    "title": "マイクロソフトのWindows 11のデフォルト設定に残る6つのセキュリティ上の隙間：チェックリスト",
+    "url": "https://finance.biggo.jp/news/6b85cff8-a0f5-4500-8796-23eb92730717"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "不正アクセス",
+    "title": "ファミマ印刷情報漏えいか 最大36万件、 不正アクセス | チバテレ＋プラス",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122336306"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "nikkan-gendai.com",
+    "identifier": "情報漏洩",
+    "title": "楽天・三木谷社長が円安に強烈な危機感…株価下落で買収リスクを懸念か？",
+    "url": "https://www.nikkan-gendai.com/articles/view/money/397106/2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "ファミマ、 情報漏洩 か - 朝日新聞",
+    "url": "https://www.asahi.com/articles/DA3S16611305.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "びっくり予想は「AIが預金残高改ざん」 デジタル取り付け騒ぎも 27年プロ88人調査③ - 日経 ...",
+    "url": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB1142G0R11C26A2000000"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 「敵の手口」ゲームで学ぶ 金沢工業大が開発、犯罪組織側と企業側に分かれ守る ...",
+    "url": "https://www.47news.jp/15404855.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 「敵の手口」ゲームで学ぶ 金沢工業大が開発、犯罪組織側と企業側に分かれ守る ...",
+    "url": "https://www.chunichi.co.jp/article/1355770"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "多発する サイバー攻撃 の一方で人類が手にした｢AIとの共同成果｣が経済構造を一変させる",
+    "url": "https://toyokeizai.net/articles/-/967914"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "innovatopia.jp",
+    "identifier": "不正アクセス",
+    "title": "えきねっとに 不正アクセス 、JRE ID 1万3336人分が漏えい ログインは18日夜に再開",
+    "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123269/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "nnn.co.jp",
+    "identifier": "システム障害",
+    "title": "子どもも保護者も孤立させるな 鳥取県の不登校と暴力行為 | 日本海新聞 NetNihonkai",
+    "url": "https://www.nnn.co.jp/articles/-/848464"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ファミマ印刷、 情報漏えい か 最大３６万件、不正アクセス | 全国のニュース | 福井新聞Ｄ刊",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2776858"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "Chrome脆弱性CVE-2026-155254——未修正版に危険、悪用確認なし、更新を",
+    "url": "https://crystal-method.com/ja/news/chrome-cve-2026-155254/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "情報漏洩",
+    "title": "楽天・三木谷社長が円安に強烈な危機感…株価下落で買収リスクを懸念か？（森岡英樹",
+    "url": "https://article.auone.jp/a9604fbd-0693-4a44-9a2c-03fc00af48ff"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "SNS詐欺、不審な個人連絡を注意喚起 政府が民間アプリ向けにAI開発 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA048QN0U6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "gamebusiness.jp",
+    "identifier": "情報漏洩",
+    "title": "1Passwordの自動入力メニューから氏名やメールアドレスが 漏えい する問題、発見者が公表",
+    "url": "https://www.gamebusiness.jp/article/2026/12/19/29236.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "jbpress.ismedia.jp",
+    "identifier": "情報漏洩",
+    "title": "金融機関から相次ぐ個人 情報漏洩 、もしあなたの資産情報がトクリュウの手に渡ったら ... - JBpress",
+    "url": "https://jbpress.ismedia.jp/articles/-/98592"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "システム障害",
+    "title": "米FAA内部告発者、8.75億ドルのAI システム 「SMART」が航空交通リスクを高めていると警告",
+    "url": "https://finance.biggo.jp/news/1ff976dd-97ff-4e24-9c63-069b9397bc97"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "razonysaber.com",
+    "identifier": "不正アクセス",
+    "title": "カバヤ食品、 不正アクセス で出荷などに影響 基幹システム遮断、復旧時期は未定",
+    "url": "https://www.razonysaber.com/ja/articulos/kabaya-fusei-access-shukka-teishi-2026/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "マイナポイント事業に 不正アクセス 、問い合わせ記録など6万件超流出 個人番号は含まず",
+    "url": "https://article.auone.jp/20e90dfa-35a7-4c4a-a48b-3fa3cdb2e2a4"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "マイナポイント事務局に不正アクセス 個人 情報 約5.8万件が 漏えい 問い合わせた人の名前や電話 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3169397?page=2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
+    "organization": "jbpress.ismedia.jp",
+    "identifier": "情報漏洩",
+    "title": "金融機関から相次ぐ個人 情報漏洩 、もしあなたの資産情報がトクリュウの手に渡ったら ... - JBpress",
+    "url": "https://jbpress.ismedia.jp/articles/-/98592?page=3"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-19",
+    "time": null,
     "organization": "newspicks.com",
     "identifier": "不正アクセス",
     "title": "マイナポイント事業に 不正アクセス 、問い合わせ記録など6万件超流出 個人番号は含まず",
