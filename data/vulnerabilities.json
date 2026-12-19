@@ -5,11 +5,11 @@
     "product": null,
     "title": "Acronis Backup Improper Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0014,
+    "epss_current": 0.00801,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-152079",
@@ -17,11 +17,11 @@
     "product": null,
     "title": "Acronis Backup OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00818,
+    "epss_current": 0.03502,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-146888",
@@ -29,11 +29,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.03068,
     "cvss": 9.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-146879",
@@ -41,11 +41,11 @@
     "product": null,
     "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.01572,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-146868",
@@ -53,11 +53,11 @@
     "product": null,
     "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.02095,
     "cvss": 9.9,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-146859",
@@ -65,11 +65,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.03403,
     "cvss": 7.2,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-146857",
@@ -77,11 +77,11 @@
     "product": null,
     "title": "Mitel MiCollab SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.01649,
     "cvss": 7.2,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-155117",
@@ -89,11 +89,11 @@
     "product": null,
     "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.00601,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-155111",
@@ -101,11 +101,11 @@
     "product": null,
     "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.01642,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-155112",
@@ -113,11 +113,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": null,
+    "epss_current": 0.03215,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-151754",
@@ -125,11 +125,11 @@
     "product": null,
     "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02296,
+    "epss_current": 0.02784,
     "cvss": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/17",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-154269",
@@ -137,11 +137,11 @@
     "product": null,
     "title": "Drupal Core Missing Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00604,
+    "epss_current": 0.01575,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
     "published": "2026/12/17",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-133146",
@@ -149,11 +149,11 @@
     "product": null,
     "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0085,
+    "epss_current": 0.02388,
     "cvss": 9.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/17",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2022-32793",
@@ -185,11 +185,11 @@
     "product": null,
     "title": "Google Chromium Out-of-Bounds Write Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01849,
+    "epss_current": 0.01891,
     "cvss": 9.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-120017",
@@ -197,11 +197,11 @@
     "product": null,
     "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0108,
+    "epss_current": 0.01303,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2025-29927",
@@ -353,11 +353,11 @@
     "product": null,
     "title": "Argo Project Argo CD Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.1999,
+    "epss_current": 0.20011,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2023-45648",
@@ -377,11 +377,11 @@
     "product": null,
     "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99832,
+    "epss_current": 0.99784,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-142383",
@@ -389,11 +389,11 @@
     "product": null,
     "title": "Fortinet FortiWeb Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.58129,
+    "epss_current": 0.75921,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-131524",
@@ -413,11 +413,11 @@
     "product": null,
     "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
     "kev": "あり",
-    "epss_current": 0.79043,
+    "epss_current": 0.80786,
     "cvss": 7.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-140097",
@@ -461,11 +461,11 @@
     "product": null,
     "title": "Microsoft .NET Framework Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99808,
+    "epss_current": 0.9984,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/09",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-145717",
@@ -473,11 +473,11 @@
     "product": null,
     "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
     "kev": "あり",
-    "epss_current": 0.1246,
+    "epss_current": 0.13865,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/09",
-    "last_update": "2026/12/11"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-144435",
@@ -533,11 +533,11 @@
     "product": null,
     "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
     "kev": "あり",
-    "epss_current": 0.32871,
+    "epss_current": 0.07677,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/04",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-80326",
@@ -545,11 +545,11 @@
     "product": null,
     "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02003,
+    "epss_current": 0.01195,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/04",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-87887",
@@ -833,11 +833,11 @@
     "product": null,
     "title": "Google Chromium Use-After-Free Vulnerability",
     "kev": "あり",
-    "epss_current": 0.06834,
+    "epss_current": 0.06511,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "published": "2026/11/10",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-102895",
@@ -1001,11 +1001,11 @@
     "product": null,
     "title": "Google Brotli Unchecked Return Value Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99998,
+    "epss_current": 0.99999,
     "cvss": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/27",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-114625",
@@ -1049,11 +1049,11 @@
     "product": null,
     "title": "Plex Media Server External Control of File Name or Path Vulnerability",
     "kev": "あり",
-    "epss_current": 0.3047,
+    "epss_current": 0.35508,
     "cvss": 8.6,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/20",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-96655",
@@ -1061,11 +1061,11 @@
     "product": null,
     "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
     "kev": "あり",
-    "epss_current": 0.15798,
+    "epss_current": 0.17936,
     "cvss": 5.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/20",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-96654",
@@ -1073,11 +1073,11 @@
     "product": null,
     "title": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
     "kev": "あり",
-    "epss_current": 0.18622,
+    "epss_current": 0.21748,
     "cvss": 6.9,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/20",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-96652",
@@ -1253,11 +1253,11 @@
     "product": null,
     "title": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
     "kev": "あり",
-    "epss_current": 0.88708,
+    "epss_current": 0.88539,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/10/08",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2015-3306",
@@ -2105,11 +2105,11 @@
     "product": "TeamCity",
     "title": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
     "kev": "あり",
-    "epss_current": 0.93936,
+    "epss_current": 0.97018,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/05",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-18556",
@@ -2345,11 +2345,11 @@
     "product": "SharePoint Server",
     "title": "Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability",
     "kev": "あり",
-    "epss_current": 0.80823,
+    "epss_current": 0.82005,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
     "published": "2026/07/14",
-    "last_update": "2026/12/13"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-15409",
@@ -2369,11 +2369,11 @@
     "product": "SMA1000 Appliances",
     "title": "SonicWall SMA1000 Appliances Code Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.83314,
+    "epss_current": 0.87024,
     "cvss": 7.2,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/07/14",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2008-4128",
@@ -2465,11 +2465,11 @@
     "product": "SharePoint Server",
     "title": "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability",
     "kev": "あり",
-    "epss_current": 0.78649,
+    "epss_current": 0.78913,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/07/01",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-48558",
