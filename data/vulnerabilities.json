@@ -137,11 +137,11 @@
     "product": null,
     "title": "Drupal Core Missing Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01575,
+    "epss_current": 0.01687,
     "cvss": 5.3,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
     "published": "2026/12/17",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2026-133146",
@@ -149,11 +149,11 @@
     "product": null,
     "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02388,
+    "epss_current": 0.02714,
     "cvss": 9.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/17",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2022-32793",
@@ -209,11 +209,11 @@
     "product": null,
     "title": "Vercel Next.js Improper Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99484,
+    "epss_current": 0.99705,
     "cvss": 9.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2026-86934",
@@ -221,11 +221,11 @@
     "product": null,
     "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
     "kev": "あり",
-    "epss_current": 0.10476,
+    "epss_current": 0.10487,
     "cvss": 9.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2026-58072",
@@ -293,11 +293,11 @@
     "product": null,
     "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
     "kev": "あり",
-    "epss_current": 0.98702,
+    "epss_current": 0.9881,
     "cvss": 7.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
     "published": "2026/12/16",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2025-4388",
@@ -377,11 +377,11 @@
     "product": null,
     "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
     "kev": "あり",
-    "epss_current": 0.99784,
+    "epss_current": 0.99844,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/16",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2026-142383",
@@ -665,11 +665,11 @@
     "product": null,
     "title": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01185,
+    "epss_current": 0.01243,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/11/20",
-    "last_update": "2026/12/18"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2026-76466",
@@ -977,11 +977,11 @@
     "product": null,
     "title": "Linux Kernel Missing Initialization of a Variable Vulnerability",
     "kev": "あり",
-    "epss_current": 0.23562,
+    "epss_current": 0.23941,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/10/28",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/20"
   },
   {
     "cve": "CVE-2026-48356",

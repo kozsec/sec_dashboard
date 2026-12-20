@@ -3,6 +3,87 @@
     "source": "Web",
     "date": "2026-12-20",
     "time": null,
+    "organization": "news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "豪内務省に サイバー攻撃 オンラインサービス停止 - NEWSjp",
+    "url": "https://news.jp/i/1507324528631088066"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "Galaxy Store脆弱性CVE-2026-144631——隣接攻撃で機微 情報 流出の恐れ",
+    "url": "https://crystal-method.com/ja/news/galaxy-store-cve-2026-144631/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "chosun.com",
+    "identifier": "システム障害",
+    "title": "AIハッキングの恐怖…世界で進む「ネットなしの日常」訓練",
+    "url": "https://www.chosun.com/jp/economy-jp/2026/12/21/N5INMCN7SJGKXG63Q4LV3XLP24/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "news.lavx.hu",
+    "identifier": "情報漏えい",
+    "title": "Quest Diagnosticsの 情報漏えい で245万人の患者の健康データが流出 - LavX News",
+    "url": "https://news.lavx.hu/ja/article/quest-diagnostics-no-joho-roei-de-245-man-nin-no-kanja-no-kenko-deta-ga-ryushutsu"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "venture-solution.jp",
+    "identifier": "情報漏洩",
+    "title": "ファミリーマートの印刷アプリに不正アクセス、サムネイル画像36万5,303件が 漏えい のおそれ",
+    "url": "https://venture-solution.jp/security/cs-121140/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "不正アクセス",
+    "title": "ZIPAIR、チャット利用者の情報約9万7000件が流出 氏名、メールアドレス、予約番号",
+    "url": "https://japan.cnet.com/article/35256671/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "不正アクセス",
+    "title": "OpenGrok 脆弱性 CVE-2026-127503——未認証での機密データ侵害リスクと対応",
+    "url": "https://crystal-method.com/ja/news/opengrok-cve-2026-127503/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "sakigake.jp",
+    "identifier": "不正アクセス",
+    "title": "豪内務省にサイバー攻撃 オンラインサービス停止 - 秋田魁新報",
+    "url": "https://www.sakigake.jp/news/article/20261220CO0081/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "shimotsuke.co.jp",
+    "identifier": "不正アクセス",
+    "title": "クレカ、パスポート番号も - ドンキ系７４万件顧客情報漏えい - 下野新聞",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1481310"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
     "organization": "newspicks.com",
     "identifier": "ランサムウェア",
     "title": "AI関連債の発行急増でヘッジファンドの存在感高まる、市場変動拡大も - NewsPicks",
