@@ -3,6 +3,159 @@
     "source": "Web",
     "date": "2026-12-20",
     "time": null,
+    "organization": "venture-solution.jp",
+    "identifier": "不正アクセス",
+    "title": "エムスリーの海外子会社群が 不正アクセス 被害を受け個人情報漏えいとギフト券被害が発生",
+    "url": "https://venture-solution.jp/security/cs-121156/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "shimotsuke.co.jp",
+    "identifier": "不正アクセス",
+    "title": "豪内務省にサイバー攻撃 オンラインサービス停止 - 下野新聞",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1481450"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "イオレ、AIで サイバー攻撃 再現 脆弱性診断テスト提供へ - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUB15BI20V11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "diamond.jp",
+    "identifier": "サイバー攻撃",
+    "title": "米銀に対しAI駆使した サイバー攻撃 中国などの関与浮上 | WSJ PickUp - ダイヤモンド・オンライン",
+    "url": "https://diamond.jp/articles/-/406290"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "不正アクセス",
+    "title": "情報流出会見ためらうトップ 不正アクセス 「全容不明で逆効果」 識者「信頼つなぐため説明を」",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2777326"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "techtarget.itmedia.co.jp",
+    "identifier": "システム障害",
+    "title": "Azure11時間停止で露呈した共通リスク 「マルチリージョンなら安心」の崩壊 - TechTargetジャパン",
+    "url": "https://techtarget.itmedia.co.jp/tt/article/2612/21/2000004196/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "情報漏洩 「パスキー」で自衛 エレコムの指紋リーダー、販売倍増 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUF033O90T01C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "楽天G株が3年ぶり安値圏、「 情報漏洩 」に揺れる モバイルの赤字脱却急務に - 日経ヴェリタス",
+    "url": "https://www.nikkei.com/prime/veritas/article/DGXZQOUC151DC0V11C26A2000000?n_cid=DSPRM1OTR01_NKD_Prime"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "未曽有の 情報漏洩 が相次ぐ、脆弱性の嵐も AIが変えたセキュリティーの常識",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nishinippon.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "豪内務省に サイバー攻撃 オンラインサービス停止 - 西日本新聞",
+    "url": "https://www.nishinippon.co.jp/item/1574025/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "情報漏洩",
+    "title": "《ピーチ航空》解約した外部サービスから顧客 情報 「最大約944万件」 漏洩 ！委託先のミスでも ...",
+    "url": "https://news.livedoor.com/article/detail/33105230/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "エンに 不正アクセス 、15年前の求職者情報も流出か 検証や開発に使ったデータが残存",
+    "url": "https://article.auone.jp/4951e670-b477-459a-a9de-2c271b0b564a"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "businessinsider.jp",
+    "identifier": "システム障害",
+    "title": "AIが脆弱性を次々暴き、銀行・企業にとっては「毎日が2000年問題」…あと2年は混乱が続くと ...",
+    "url": "https://www.businessinsider.jp/article/2612-ai-security-vulnerabilities-banking-chaos/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "kn.itmedia.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "年末年始の サイバー攻撃 どう防ぐ？ 「電源オフ」も選択肢に IPAが休暇前対策を公表",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004179/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ファミマのネットプリントから印刷情報36万件漏えいか アプリ関連サーバに 不正アクセス - ITmedia",
+    "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "funeco.jp",
+    "identifier": "不正アクセス",
+    "title": "津エアポートライン、乗船予約システムへの 不正アクセス で最大31万7,512件の個人情報漏えいの ...",
+    "url": "https://funeco.jp/news/news-40082/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "businessinsider.jp",
+    "identifier": "システム障害",
+    "title": "サウスウエスト航空CEO、 障害 を引き起こすAIエージェントとの「モグラたたき」は18カ月続くと ...",
+    "url": "https://www.businessinsider.jp/article/2612-southwest-ceo-bob-jordan-18-months-ai-agents-software-outages/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
     "organization": "news.jp",
     "identifier": "サイバー攻撃",
     "title": "豪内務省に サイバー攻撃 オンラインサービス停止 - NEWSjp",
