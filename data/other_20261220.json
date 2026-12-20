@@ -3,6 +3,231 @@
     "source": "Web",
     "date": "2026-12-20",
     "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": "不正アクセス",
+    "title": "NHK文化センターが 不正アクセス で受講者約121万人分の個人情報漏えいを発表",
+    "url": "https://cybersecurity-jp.com/news/121139"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "sanspo.com",
+    "identifier": "不正アクセス",
+    "title": "ドンキ系「majica」に 不正アクセス 、74万件情報漏えい クレカ、パスポート番号も - サンスポ",
+    "url": "https://www.sanspo.com/article/20261220-YS4UTJPG3RIIZFBRYKAAHLOL7A/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "不正アクセス",
+    "title": "秋田県の道路管理システムに 不正アクセス 個人情報漏えいの恐れ - 47NEWS",
+    "url": "https://www.47news.jp/15403016.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【最前線】企業が直面する「経済安全保障」緊迫する日中関係に相次ぐ サイバー攻撃 …高まる ...",
+    "url": "https://article.auone.jp/7956ce37-d3bb-4552-a4e3-47922c813b1d"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "『GTA6』歴史的大ヒットとSwitch 2値上げ、相次ぐ サイバー攻撃 …明暗くっきり分かれた「2026 ...",
+    "url": "https://news.yahoo.co.jp/articles/ef41a1796241e46f6d66a3dc3aeaf4ccb7f12273"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "newsweekjapan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "オーストラリア内務省に サイバー攻撃 、前日にはＫマートなども - ニューズウィーク日本版",
+    "url": "https://www.newsweekjapan.jp/articles/-/343881"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "2026年に起きた\"静かな革命\"､多発する サイバー攻撃 の一方で人類が手にした｢AIとの共同成果｣が ...",
+    "url": "https://toyokeizai.net/articles/-/967914?page=2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nikkan-spa.jp",
+    "identifier": "サイバー攻撃",
+    "title": "『GTA6』歴史的大ヒットとSwitch 2値上げ、相次ぐ サイバー攻撃 …明暗くっきり分かれた「2026 ...",
+    "url": "https://nikkan-spa.jp/2201102/2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【最前線】企業が直面する「経済安全保障」緊迫する日中関係に相次ぐ サイバー攻撃 …高まる ...",
+    "url": "https://news.ntv.co.jp/category/society/ytf2c46b692fc94aea8cd3cd488c09c904"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "forest.watch.impress.co.jp",
+    "identifier": "情報漏洩",
+    "title": "「1Password」の 情報 流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "sanin-chuo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系７４万件顧客 情報漏えい - 山陰中央新報デジタル",
+    "url": "https://www.sanin-chuo.co.jp/articles/-/1138268"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "niigata-nippo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系７４万件顧客 情報漏えい クレカ、パスポート番号も - 新潟日報",
+    "url": "https://www.niigata-nippo.co.jp/articles/-/965036"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nnn.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系７４万件顧客 情報漏えい クレカ、パスポート番号も | 日本海新聞 NetNihonkai",
+    "url": "https://www.nnn.co.jp/articles/-/848624"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "smart.shimotsuke.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系７４万件顧客 情報漏えい クレカ、パスポート番号も - 下野新聞社",
+    "url": "https://smart.shimotsuke.co.jp/articles/-/1481312"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "nishinippon.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系74万件顧客 情報漏えい クレカ、パスポート番号も - 西日本新聞",
+    "url": "https://www.nishinippon.co.jp/item/1573945/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "hokkaido-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系74万件顧客 情報漏えい クレカ、パスポート番号も - 北海道新聞デジタル",
+    "url": "https://www.hokkaido-np.co.jp/article/1430277/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "okinawatimes.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系７４万件顧客 情報漏えい クレカ、パスポート番号も - 沖縄タイムス＋プラス",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1992759"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "shinmai.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系74万件顧客 情報漏えい クレカ、パスポート番号も - 信濃毎日新聞",
+    "url": "https://www.shinmai.co.jp/news/article/gfkn2026122001000331"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系７４万件顧客 情報漏えい クレカ、パスポート番号も - 東京新聞",
+    "url": "https://www.tokyo-np.co.jp/article/536109?rct=economics"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドンキ系74万件顧客 情報漏えい クレカ、パスポート番号も（共同通信） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/afc736e03b78b5f8ea2a66c348468fa373b880e4"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "moomoo.com",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 の脅威は現在、注意レベルにあります。 - moomooコミュニティ",
+    "url": "https://www.moomoo.com/ja/community/feed/cyberattacks-threat-is-at-caution-level-now-117812622524422"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "t.co",
+    "identifier": "サイバー攻撃",
+    "title": "アメリカの金融機関に相次ぐ サイバー攻撃 AIが老後資金まで脅かす時代 - t.co / X",
+    "url": "https://t.co/fPrjDHYpuV"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "vietnam.vn",
+    "identifier": "サイバー攻撃",
+    "title": "韓国の大手企業を標的とした サイバー攻撃 の件数が急増している。",
+    "url": "https://www.vietnam.vn/ja/so-vu-tan-cong-mang-nham-vao-cac-cong-ty-lon-cua-han-quoc-tang-manh"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "afpbb.com",
+    "identifier": "サイバー攻撃",
+    "title": "オーストラリア内務省に サイバー攻撃 、国内ではハッキング被害相次ぐ - AFPBB News",
+    "url": "https://www.afpbb.com/articles/-/3668248"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "多発する サイバー攻撃 の一方で人類が手にした｢AIとの共同成果｣が経済構造を一変させる",
+    "url": "https://toyokeizai.net/articles/-/967914?page=4"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-20",
+    "time": null,
     "organization": "news.infoseek.co.jp",
     "identifier": "サイバー攻撃",
     "title": "2026年に起きた\"静かな革命\"､多発する サイバー攻撃 の一方で人類が手にした｢AIとの共同成果｣が ...",
