@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "source": "NCO",
+    "date": "2026-12-21",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "報道発表資料",
+    "title": "中小企業のサイバーセキュリティ能力強化に関するG7サイバーセキュリティ・ワーキンググループ共同声明が公表されました",
+    "url": "https://www.cyber.go.jp/news/press_g7statement_smescybersecurity.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "16:30",
+    "organization": "Ｇ－ベーシック",
+    "identifier": "519A",
+    "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および  個人情報の漏えいに関するお知らせ（第一報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221500200.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "13:00",
+    "organization": "Ｇ－インフォネットＧ",
+    "identifier": "4444",
+    "title": "当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第4報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221599803.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "12:00",
+    "organization": "スターツ出版",
+    "identifier": "7849",
+    "title": "当社サービス「オズモール」への不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221599941.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "12:00",
+    "organization": "ＡＯＫＩ　ＨＤ",
+    "identifier": "8214",
+    "title": "不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261217598739.pdf"
+  }
+]

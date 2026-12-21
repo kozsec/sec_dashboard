@@ -3,6 +3,33 @@
     "source": "Web",
     "date": "2026-12-21",
     "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "システム障害",
+    "title": "マイナカード関連業務停止、いわき市 システム障害 - au Webポータル",
+    "url": "https://article.auone.jp/af85216c-88f2-4256-9214-2757a10015b6"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-21",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "情報漏洩",
+    "title": "オリエンタルランド、個人 情報漏洩 の可能性で続報 氏名、生年月日、住所など - ライブドアニュース",
+    "url": "https://news.livedoor.com/topics/detail/33114509/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-21",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "カインズ、不正アクセスで顧客 情報 流出か 計約176万件 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC213BI0R21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-21",
+    "time": null,
     "organization": "tokyo-np.co.jp",
     "identifier": "不正アクセス",
     "title": "豪内務省にサイバー攻撃 オンラインサービス停止：東京新聞デジタル",
