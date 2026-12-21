@@ -5,11 +5,11 @@
     "product": null,
     "title": "Acronis Backup Improper Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00801,
+    "epss_current": 0.01124,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-152079",
@@ -29,11 +29,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03068,
+    "epss_current": 0.0408,
     "cvss": 9.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-146879",
@@ -89,11 +89,11 @@
     "product": null,
     "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00601,
+    "epss_current": 0.00642,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-155111",
@@ -101,11 +101,11 @@
     "product": null,
     "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01642,
+    "epss_current": 0.01771,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-155112",
@@ -113,11 +113,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03215,
+    "epss_current": 0.03292,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-151754",
@@ -1757,11 +1757,11 @@
     "product": null,
     "title": "Kestra OSS OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.49687,
+    "epss_current": 0.50346,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/09/02",
-    "last_update": "2026/12/02"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-82329",
@@ -1925,11 +1925,11 @@
     "product": null,
     "title": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
     "kev": "あり",
-    "epss_current": 0.74282,
+    "epss_current": 0.7504,
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
     "published": "2026/08/24",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/21"
   },
   {
     "cve": "CVE-2026-69836",
