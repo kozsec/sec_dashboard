@@ -2,10 +2,37 @@
   {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-22",
+    "time": "07:15",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-22",
     "time": "01:48",
     "organization": "Microsoft Security",
     "identifier": null,
     "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "報道発表資料",
+    "title": "サイバー対処能力強化に関する有識者会議（第1回）について",
+    "url": "https://www.cyber.go.jp/council/cskyouka/index.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月22日 情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について公表しました",
+    "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html"
   }
 ]
