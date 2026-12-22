@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>データベースの正規化（第一・第二・第三正規形） | Business Post</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<main class="book">
+<article class="page cover-page">
+<header class="cover-header">
+<p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+<h1>データベースの正規化</h1>
+<p class="cover-title">第一・第二・第三正規形を理解する</p>
+<p class="cover-description">データの重複や更新時の不整合を防ぎ、扱いやすいテーブル構造を設計する</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/22</span></div>
+</header>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">01</span>データベースの正規化とは</h1><p class="lead">データを整理し、矛盾や無駄が生じにくい構造にする</p></header>
+<section class="article-section">
+<h2>正規化の目的</h2>
+<p>　データベースの正規化（Normalization）とは、データの重複や更新時の不整合を抑えるため、テーブルの構造を整理することです。データを適切な単位に分け、テーブル間の関係を明確にします。</p>
+<p>　たとえば、注文データの各行に顧客の住所や氏名を何度も記録すると、同じ顧客の情報が複数箇所に存在します。住所が変わったとき、一部の行だけ更新し忘れると、同じ顧客なのに異なる住所が登録される可能性があります。正規化は、このような問題を防ぎます。</p>
+<h2>正規化しない場合の問題</h2>
+<ul>
+<li><strong>更新時異常：</strong>同じ情報を複数箇所で更新する必要があり、更新漏れや不一致が生じる。</li>
+<li><strong>挿入時異常：</strong>別の情報と一緒でなければ、新しい情報を登録できない。</li>
+<li><strong>削除時異常：</strong>あるデータを削除した結果、残したい別の情報まで失われる。</li>
+</ul>
+<h2>正規形とは</h2>
+<p>　正規化の段階を表す基準が正規形です。代表的なものに第一正規形（1NF）、第二正規形（2NF）、第三正規形（3NF）があります。一般に、第一正規形から順に条件を満たしながら、データ構造を整えていきます。</p>
+<p>　正規化は、単にテーブルを細かく分割する作業ではありません。どの項目が何によって決まるのか、つまり関数従属性を考え、データの意味に沿って分割することが重要です。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>正規化はデータの重複と更新時の不整合を抑える設計手法</li><li>更新時・挿入時・削除時の異常を防ぐことが主な目的</li><li>第一正規形、第二正規形、第三正規形と段階的に整理する</li><li>テーブルを分ける基準は、項目間の関数従属性</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">正規化は、同じ情報を何度も持たないようにデータ構造を整理する考え方だよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">重複が嫌なら、同じデータを全部消してしまえばいい。ずいぶん身軽になるね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">必要な情報まで消したらデータベースになりません。意味を保ちながら、重複を整理するんです。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">02</span>関数従属性と主キー</h1><p class="lead">正規化を理解するための基本概念</p></header>
+<section class="article-section">
+<h2>主キー</h2>
+<p>　主キー（Primary Key）は、テーブルの各行を一意に識別するための項目です。たとえば顧客テーブルで顧客IDを主キーにすれば、同じ氏名の顧客がいても、それぞれを区別できます。</p>
+<p>　複数の項目を組み合わせて一意に識別する主キーを複合主キーといいます。注文テーブルで「注文ID」と「商品ID」の組み合わせを主キーにするような設計が例です。</p>
+<h2>関数従属性</h2>
+<p>　関数従属性（Functional Dependency）とは、ある項目の値が決まると、別の項目の値も一意に決まる関係です。「A → B」と表し、「Aが決まればBが決まる」と読みます。</p>
+<p>　たとえば、顧客IDが決まれば顧客名と住所が決まる場合、「顧客ID → 顧客名、住所」という関数従属性があります。ただし、顧客名だけでは同姓同名の可能性があるため、顧客IDを一意に決められるとは限りません。</p>
+<h2>候補キーと非キー属性</h2>
+<p>　候補キーは、行を一意に識別できる最小限の項目の組み合わせです。そのうち主キーとして選ばれたものが主キーです。候補キーを構成する項目を主属性、それ以外を非キー属性と呼びます。</p>
+<p>　第二正規形や第三正規形を正確に理解するには、主キーだけでなく候補キーも意識する必要があります。複合キーがあるか、どの項目がキーの一部なのかによって、部分関数従属や推移的関数従属の判断が変わります。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>主キーは各行を一意に識別する項目または項目の組み合わせ</li><li>複数項目で識別するキーを複合キーという</li><li>A → Bは、Aが決まるとBが一意に決まる関係</li><li>候補キーと非キー属性を把握すると、2NF・3NFを理解しやすい</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">顧客IDから顧客名が一意に決まるなら、顧客ID → 顧客名という関数従属性があるよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">私の名前から役職も決まるはずだ。社長 → 社長、これも関数従属性だね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">社長という役職から個人が一意に決まるとは限りません。項目の値が本当に一意に決める関係か確認しましょう。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">03</span>第一正規形（1NF）</h1><p class="lead">一つの項目に、複数の値を詰め込まない</p></header>
+<section class="article-section">
+<h2>第一正規形の考え方</h2>
+<p>　第一正規形（First Normal Form：1NF）は、各行・各列の交点にある値が、データベースで扱う一つの値として表現され、繰り返し項目や繰り返しグループを持たない状態です。一般に「各項目が原子的な値を持つ」と説明されます。</p>
+<p>　たとえば、顧客テーブルの「電話番号」欄に「03-xxxx-xxxx、090-xxxx-xxxx」と複数の電話番号をまとめて格納すると、検索や更新が難しくなります。電話番号を別行に分ける、または電話番号テーブルを設けるなど、値を適切な単位で管理します。</p>
+<h2>第一正規形ではない例</h2>
+<table>
+<thead><tr><th>顧客ID</th><th>顧客名</th><th>電話番号</th></tr></thead>
+<tbody>
+<tr><td>C001</td><td>佐藤</td><td>03-1111-1111、090-1111-1111</td></tr>
+<tr><td>C002</td><td>鈴木</td><td>06-2222-2222</td></tr>
+</tbody>
+</table>
+<p>　C001の電話番号欄には2つの値が入っています。これを1つの値ずつ別の行に分けると、次のようになります。</p>
+<table>
+<thead><tr><th>顧客ID</th><th>顧客名</th><th>電話番号</th></tr></thead>
+<tbody>
+<tr><td>C001</td><td>佐藤</td><td>03-1111-1111</td></tr>
+<tr><td>C001</td><td>佐藤</td><td>090-1111-1111</td></tr>
+<tr><td>C002</td><td>鈴木</td><td>06-2222-2222</td></tr>
+</tbody>
+</table>
+<p>　この形では電話番号は一つずつ扱えます。ただし、顧客名が繰り返されるため、顧客名の更新漏れなどの問題は残ります。第一正規形は、正規化の出発点であり、重複やすべての更新異常を解消するものではありません。</p>
+<h2>「原子的」の意味に注意</h2>
+<p>　原子的とは、あらゆる場面で分割不能な絶対的単位という意味ではありません。データベースで行う検索・更新・集計などの用途に照らし、一つの値として扱う単位を決める考え方です。たとえば住所を一つの文字列で扱う設計もあれば、都道府県・市区町村・番地に分ける設計もあります。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>1NFは、各項目に一つの値を格納し、繰り返しグループをなくす</li><li>一つのセルに複数の電話番号や商品を詰め込まない</li><li>値を分けても、他の項目の重複や更新異常は残り得る</li><li>原子的な値の単位は、データの利用目的に照らして決める</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">第一正規形では、一つの項目に複数の値をまとめず、一つずつ扱えるようにするよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">電話番号が2つあるなら、セルを横に2倍に広げればいいのでは？</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">列を増やすと3つ目の番号が来たとき困ります。値を一件ずつ管理できる構造にしましょう。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">04</span>第二正規形（2NF）</h1><p class="lead">複合キーの一部分だけで決まる項目を切り分ける</p></header>
+<section class="article-section">
+<h2>第二正規形の条件</h2>
+<p>　第二正規形（Second Normal Form：2NF）は、第一正規形を満たし、すべての非キー属性が、候補キー全体に完全関数従属している状態です。言い換えると、非キー属性が候補キーの一部分だけに依存する「部分関数従属」を取り除きます。</p>
+<p>　部分関数従属が問題になるのは、候補キーが複数項目から成る場合です。候補キーが単一項目であれば、その一部分だけに依存するという状態は生じないため、1NFを満たすテーブルは2NFも満たします。</p>
+<h2>受注明細の例</h2>
+<p>　「注文ID」と「商品ID」の組み合わせを主キーとする受注明細テーブルを考えます。数量は注文と商品を組み合わせて決まりますが、商品名は商品IDだけで決まります。</p>
+<table>
+<thead><tr><th>注文ID</th><th>商品ID</th><th>商品名</th><th>数量</th></tr></thead>
+<tbody>
+<tr><td>O101</td><td>P01</td><td>キーボード</td><td>2</td></tr>
+<tr><td>O101</td><td>P02</td><td>マウス</td><td>1</td></tr>
+<tr><td>O102</td><td>P01</td><td>キーボード</td><td>1</td></tr>
+</tbody>
+</table>
+<p>　このテーブルでは、商品名は商品IDだけで決まります。「商品ID → 商品名」という関数従属性があり、複合主キーの一部にだけ依存しています。これが部分関数従属です。</p>
+<h2>商品テーブルと受注明細テーブルに分割</h2>
+<table>
+<thead><tr><th>商品テーブル：商品ID</th><th>商品名</th></tr></thead>
+<tbody><tr><td>P01</td><td>キーボード</td></tr><tr><td>P02</td><td>マウス</td></tr></tbody>
+</table>
+<table>
+<thead><tr><th>受注明細：注文ID</th><th>商品ID</th><th>数量</th></tr></thead>
+<tbody><tr><td>O101</td><td>P01</td><td>2</td></tr><tr><td>O101</td><td>P02</td><td>1</td></tr><tr><td>O102</td><td>P01</td><td>1</td></tr></tbody>
+</table>
+<p>　商品名を商品テーブルに分けることで、商品名を注文のたびに繰り返し保存する必要がなくなります。受注明細には商品IDを残し、商品テーブルと結合して商品名を参照します。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>2NFは1NFを満たし、非キー属性が候補キー全体に完全関数従属する状態</li><li>複合キーの一部分だけで決まる非キー属性が部分関数従属</li><li>商品IDだけで決まる商品名は、注文ID＋商品IDの全体には依存しない</li><li>単一項目の候補キーしかない場合、1NFなら2NFも満たす</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">第二正規形では、複合キーの一部だけで決まる項目を別のテーブルに分けるよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">商品名は商品IDで分かるなら、注文IDは商品名に関係ない。注文IDを削除しよう。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">注文と商品を結び付けるために注文IDは必要です。商品名だけを商品テーブルへ移すんです。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">05</span>第三正規形（3NF）</h1><p class="lead">キー以外の項目を経由して決まる情報を切り分ける</p></header>
+<section class="article-section">
+<h2>第三正規形の条件</h2>
+<p>　第三正規形（Third Normal Form：3NF）は、第二正規形を満たし、非キー属性が候補キーに推移的に関数従属しない状態です。簡単にいうと、キー以外の項目によって別の非キー属性が決まる関係を取り除きます。</p>
+<p>　たとえば、社員IDが部署IDを決め、部署IDが部署名を決める場合、「社員ID → 部署ID → 部署名」という関係があります。社員テーブルに部署名まで持たせると、同じ部署名が社員ごとに繰り返されます。</p>
+<h2>社員テーブルの例</h2>
+<table>
+<thead><tr><th>社員ID</th><th>社員名</th><th>部署ID</th><th>部署名</th></tr></thead>
+<tbody>
+<tr><td>E001</td><td>田中</td><td>D01</td><td>営業部</td></tr>
+<tr><td>E002</td><td>佐々木</td><td>D01</td><td>営業部</td></tr>
+<tr><td>E003</td><td>山本</td><td>D02</td><td>開発部</td></tr>
+</tbody>
+</table>
+<p>　社員IDから部署IDが決まり、部署IDから部署名が決まります。部署名は社員IDから直接決まるというより、部署IDを経由して決まるため、推移的関数従属が存在します。</p>
+<h2>社員テーブルと部署テーブルに分割</h2>
+<table>
+<thead><tr><th>社員テーブル：社員ID</th><th>社員名</th><th>部署ID</th></tr></thead>
+<tbody><tr><td>E001</td><td>田中</td><td>D01</td></tr><tr><td>E002</td><td>佐々木</td><td>D01</td></tr><tr><td>E003</td><td>山本</td><td>D02</td></tr></tbody>
+</table>
+<table>
+<thead><tr><th>部署テーブル：部署ID</th><th>部署名</th></tr></thead>
+<tbody><tr><td>D01</td><td>営業部</td></tr><tr><td>D02</td><td>開発部</td></tr></tbody>
+</table>
+<p>　部署名を部署テーブルで一元管理し、社員テーブルには部署IDを保持します。部署名が変更された場合も、部署テーブルの一か所を更新すればよくなります。</p>
+<h2>3NFの厳密な表現</h2>
+<p>　より厳密には、すべての非自明な関数従属性X → Aについて、Xがスーパーキーであるか、Aが主属性であることが第三正規形の条件です。一般的な入門説明では「非キー属性が他の非キー属性に推移的に依存しない」と表現されますが、候補キーが複数ある場合などは、この厳密な定義で考える必要があります。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>3NFは2NFを満たし、非キー属性の推移的関数従属を取り除く</li><li>社員ID → 部署ID、部署ID → 部署名なら、部署名は部署IDを経由して決まる</li><li>部署名は部署テーブルに分け、社員テーブルには部署IDを残す</li><li>厳密な定義では、スーパーキーと主属性の関係で判断する</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">第三正規形では、社員ID以外の項目である部署IDを経由して決まる部署名を分離するよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">部署名が変わったら、社員全員の部署名を更新すればいい。全員分の仕事を作れるね。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">それが更新時異常の原因です。部署テーブルで一度だけ更新できるようにしましょう。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">06</span>第一・第二・第三正規形の比較</h1><p class="lead">どのような重複を取り除くのかを整理する</p></header>
+<section class="article-section">
+<h2>3つの正規形の違い</h2>
+<table>
+<thead><tr><th>正規形</th><th>主な条件</th><th>取り除く問題</th></tr></thead>
+<tbody>
+<tr><td>第一正規形（1NF）</td><td>各項目が一つの値を持つ</td><td>繰り返し項目・複数値の格納</td></tr>
+<tr><td>第二正規形（2NF）</td><td>非キー属性が候補キー全体に完全関数従属</td><td>部分関数従属</td></tr>
+<tr><td>第三正規形（3NF）</td><td>非キー属性の推移的関数従属を排除</td><td>キー以外の属性を経由する依存</td></tr>
+</tbody>
+</table>
+<h2>段階的に考える</h2>
+<p>　第一正規形では、複数の値を一つの項目に詰め込まないようにします。第二正規形では、複合キーの一部分だけで決まる非キー属性を分けます。第三正規形では、キー以外の項目を経由して決まる非キー属性を分けます。</p>
+<p>　たとえば「注文ID・商品ID・商品名・数量・顧客ID・顧客名」のような受注データを考えると、商品名は商品ID、顧客名は顧客IDで決まる可能性があります。どの項目が何によって決まるかを確認し、商品・顧客・注文・受注明細などに分けていきます。</p>
+<h2>正規化はキーと依存関係から判断する</h2>
+<p>　項目が重複して見えるからといって、機械的に分割すればよいわけではありません。業務上の意味を確認し、候補キーと関数従属性を整理することが重要です。たとえば、部署名が部署IDで決まるという前提が成立するか、社員が複数部署に所属できるかなど、実際の業務ルールによってテーブル設計は変わります。</p>
+<h2>正規化によってテーブル間の関係が生まれる</h2>
+<p>　分割したテーブルは、主キーと外部キーによって関連付けます。外部キーは、別のテーブルの主キーなどを参照し、テーブル間の整合性を保つための制約です。正規化後は、必要に応じてJOINを使って複数のテーブルを結合し、情報を取得します。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>1NFは複数値、2NFは部分関数従属、3NFは推移的関数従属に着目</li><li>正規化の判断には候補キーと関数従属性の把握が欠かせない</li><li>テーブル分割後は主キー・外部キーで関係を表現する</li><li>業務上のルールが異なれば、適切なテーブル構造も変わる</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">1NFは値の持ち方、2NFはキーの一部への依存、3NFはキー以外を経由する依存に注目するよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">全部のテーブルを一つに戻せば、JOINしなくて済む。これぞ効率化だ。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">重複や不整合が増えてしまいます。必要なときに結合する設計の方が管理しやすい場合があります。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">07</span>正規化のメリットと注意点</h1><p class="lead">整合性を高めつつ、利用目的に応じて設計する</p></header>
+<section class="article-section">
+<h2>正規化のメリット</h2>
+<ul>
+<li><strong>重複の削減：</strong>同じ顧客名や商品名などを何度も保存せずに済む。</li>
+<li><strong>更新の容易さ：</strong>情報を一か所で管理し、更新漏れを減らせる。</li>
+<li><strong>整合性の向上：</strong>同じ対象について異なる値が登録されるリスクを抑えられる。</li>
+<li><strong>拡張性：</strong>顧客や商品などの情報を、取引データとは独立して管理しやすい。</li>
+</ul>
+<h2>正規化の注意点</h2>
+<p>　正規化するとテーブル数が増え、情報を取得する際に複数テーブルを結合する必要が生じる場合があります。結合処理が複雑になったり、参照頻度が高い処理で性能上の課題が生じたりすることもあります。</p>
+<p>　そのため、実際のシステムでは、性能や検索のしやすさを考慮して、意図的に重複を持たせる非正規化を行う場合があります。ただし、非正規化は正規化の考え方を理解したうえで、更新方法や整合性の維持方法を決めて行うべきです。</p>
+<h2>正規化と非正規化</h2>
+<table>
+<thead><tr><th>観点</th><th>正規化</th><th>非正規化</th></tr></thead>
+<tbody>
+<tr><td>データ重複</td><td>抑制する</td><td>意図的に許容する場合がある</td></tr>
+<tr><td>更新・整合性</td><td>一元管理しやすい</td><td>重複箇所の同期が必要</td></tr>
+<tr><td>参照処理</td><td>結合が増える場合がある</td><td>単純な検索にしやすい場合がある</td></tr>
+<tr><td>主な目的</td><td>整合性・更新容易性</td><td>性能・参照効率</td></tr>
+</tbody>
+</table>
+<h2>まとめ</h2>
+<p>　第一正規形は一つの項目に一つの値を持たせ、第二正規形は部分関数従属を取り除き、第三正規形は推移的関数従属を取り除きます。正規化の基本を理解することで、データの重複や更新時異常を抑え、保守しやすいデータベースを設計できます。</p>
+<p>　ただし、正規化は目的ではなく、信頼できるデータを管理するための手段です。業務ルールや利用頻度、性能要件を踏まえ、必要に応じて非正規化も含めて設計を判断します。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>正規化は重複や更新時異常を抑え、データの整合性を高める</li><li>テーブル分割によりJOINが必要になる場合がある</li><li>性能上の理由で、管理方法を決めたうえで非正規化することもある</li><li>正規化と非正規化は、業務要件と性能要件の両面から判断する</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">正規化は整合性を高める基本ですが、性能要件によっては非正規化を検討することもあるよ。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">では最初から全部非正規化にして、速さを追求しよう。速ければ正義だ。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">更新のたびに矛盾が起きては困ります。まず正規化し、測定した課題に応じて判断しましょう。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header"><h1><span class="chapter-number">08</span>参考資料</h1><p class="lead">リレーショナルデータベースと正規化の理解を深める資料</p></header>
+<section class="article-section">
+<ul>
+<li><a href="https://www.postgresql.org/docs/current/ddl.html" target="_blank" rel="noopener">PostgreSQL Documentation「Data Definition」</a></li>
+<li><a href="https://www.ibm.com/docs/en/db2" target="_blank" rel="noopener">IBM Documentation「Db2」</a></li>
+<li><a href="https://learn.microsoft.com/ja-jp/office/troubleshoot/access/database-normalization-description" target="_blank" rel="noopener">Microsoft Support「データベースの正規化の基本」</a></li>
+<li><a href="https://www.oracle.com/database/what-is-database/" target="_blank" rel="noopener">Oracle「What Is a Database?」</a></li>
+</ul>
+<p>　正規形の判定は、テーブルに含まれる項目名だけでなく、候補キーと業務上成立する関数従属性に基づいて行います。実際の設計では、データの意味や更新ルールを確認することが重要です。</p>
+<aside class="note-box"><h3>ポイント</h3><ul><li>正規形はデータの意味と関数従属性に基づいて判断する</li><li>複合キーがある場合は、部分関数従属の有無を確認する</li><li>テーブル分割後も、主キー・外部キーで整合性を保つ</li></ul></aside>
+</section>
+<section class="conversation">
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">正規化の理解には、キーと関数従属性を具体例で確認するのが近道です。</div></div></div>
+<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">理解した。私の机も正規化しよう。書類を全部一つの引き出しにまとめればいい。</div></div></div>
+<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">それは分類をやめただけです。まずは書類の種類と、どこに保管するかを整理してください。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>08</span></footer>
+</article>
+</main>
+<script src="../../js/menu.js"></script>
+</body>
+</html>
