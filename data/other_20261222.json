@@ -3,6 +3,186 @@
     "source": "Web",
     "date": "2026-12-22",
     "time": null,
+    "organization": "jomo-news.co.jp",
+    "identifier": "情報漏えい",
+    "title": "2026/12/22【三山春秋】不正アクセスによる 情報漏えい が… | 上毛新聞電子版",
+    "url": "https://www.jomo-news.co.jp/articles/-/1092118"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "minpo.jp",
+    "identifier": "情報漏えい",
+    "title": "カード暗証番号流出恐れ 企業の 情報漏えい 相次ぐ | 福島民報デジタル",
+    "url": "https://www.minpo.jp/articles/-/305091"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「ＮＨＫ ＯＮＥ」で 情報漏えい メールアドレスや電話番号被害 | 全国のニュース | 福井新聞Ｄ刊",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2779018"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「ＮＨＫ ＯＮＥ」で 情報漏えい メールアドレスや電話番号被害 - 東京新聞",
+    "url": "https://www.tokyo-np.co.jp/article/536643"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「ＮＨＫ ＯＮＥ」から身に覚えのない再設定メール、１８７１件の個人 情報漏えい 確認…不正 ...",
+    "url": "https://www.yomiuri.co.jp/national/20261222-GYT1T00431/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "「NHK ONE」で 情報漏えい メールアドレスや電話番号被害 - 47NEWS",
+    "url": "https://www.47news.jp/15418206.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "情報漏えい",
+    "title": "「NHK ONE」に不正アクセス、1871アカウントから個人 情報漏えい 視聴した番組のURLも",
+    "url": "https://japan.cnet.com/article/35256814/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "情報漏えい",
+    "title": "「ＮＨＫ ＯＮＥ」で 情報漏えい 個人情報１８７１件、不正アクセスで：時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=2026122201182&g=eco"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「NHK ONE」利用者の個人 情報 1871件 漏えい NHK発表 - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/politics/0b6bfccdfc2341aa863e6f96494afdc4"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏洩",
+    "title": "NHK ONEのシステムに不正アクセス 利用者のアカウント1900件以上でパスワードが不正に変更 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3176462"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "東建コーポレーションに ランサムウェア 攻撃、決算発表を延期 1枚目の写真・画像",
+    "url": "https://s.netsecurity.ne.jp/article/img/2026/12/22/57124/57275.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "kobe-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「ＮＨＫ ＯＮＥ」で 情報漏えい |全国海外 - 神戸新聞NEXT",
+    "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021162697.shtml"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "nna.jp",
+    "identifier": "サイバー攻撃",
+    "title": "豪４大銀、 サイバー攻撃 対策が新たな重荷に - NNA ASIA・オーストラリア・金融",
+    "url": "https://www.nna.jp/news/3001288"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "selectra.jp",
+    "identifier": "サイバー攻撃",
+    "title": "年末年始に サイバー攻撃 で停電したら？国とIPAが警戒呼びかけ、電気・ガスが止まったときの確認 ...",
+    "url": "https://selectra.jp/energy/news/year-end-cyberattack-power-gas-outage-what-to-do"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "不正アクセス",
+    "title": "「マイナポータル」 不正アクセス 、システム停止 名古屋市や愛知県での影響は？ - 中日新聞",
+    "url": "https://www.chunichi.co.jp/article/1356974"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "不正アクセス",
+    "title": "【速報】「NHK ONE」に 不正アクセス - 47NEWS",
+    "url": "https://www.47news.jp/15417900.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "gekiryu-online.jp",
+    "identifier": "情報漏えい",
+    "title": "ココスジャパンでも顧客 情報 が 漏えい - 激流オンライン | 流通業界の国内・海外ニュース",
+    "url": "https://gekiryu-online.jp/2026/12/265451"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "システム障害",
+    "title": "「マイナポータル」不正アクセス、 システム 停止 名古屋市や愛知県での影響は？ - 47NEWS",
+    "url": "https://www.47news.jp/15418785.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "情報漏洩",
+    "title": "「NHK ONE」個人 情報漏洩 身に覚えのないパスワード再設定のメール - ライブドアニュース",
+    "url": "https://news.livedoor.com/topics/detail/33128378/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "不正アクセス",
+    "title": "「NHK ONE」へ 不正アクセス 、1871件の個人情報漏洩 メールアドレスや電話番号 - 産経ニュース",
+    "url": "https://www.sankei.com/article/20261222-IS3WFJMCV5NDFKY3GFURBNSO6A/?outputType=asynd"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
     "organization": "prtimes.com",
     "identifier": "サイバー攻撃",
     "title": "「 サイバー セキュリティ研究所」の専用サイト公開に関するお知らせ - PR TIMES",

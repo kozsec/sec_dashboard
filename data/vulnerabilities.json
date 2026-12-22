@@ -5,11 +5,11 @@
     "product": null,
     "title": "Acronis Backup Improper Authorization Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01124,
+    "epss_current": 0.01,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/21"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-152079",
@@ -17,11 +17,11 @@
     "product": null,
     "title": "Acronis Backup OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03502,
+    "epss_current": 0.03462,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-146888",
@@ -29,11 +29,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.0408,
+    "epss_current": 0.03843,
     "cvss": 9.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/21"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-146879",
@@ -41,11 +41,11 @@
     "product": null,
     "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01572,
+    "epss_current": 0.01376,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-146868",
@@ -53,11 +53,11 @@
     "product": null,
     "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02095,
+    "epss_current": 0.02451,
     "cvss": 9.9,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-146859",
@@ -65,11 +65,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03403,
+    "epss_current": 0.03163,
     "cvss": 7.2,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-146857",
@@ -77,11 +77,11 @@
     "product": null,
     "title": "Mitel MiCollab SQL Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01649,
+    "epss_current": 0.01488,
     "cvss": 7.2,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/19"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-155117",
@@ -89,11 +89,11 @@
     "product": null,
     "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
     "kev": "あり",
-    "epss_current": 0.00642,
+    "epss_current": 0.0057,
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/21"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-155111",
@@ -101,11 +101,11 @@
     "product": null,
     "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01771,
+    "epss_current": 0.01739,
     "cvss": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/21"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-155112",
@@ -113,11 +113,11 @@
     "product": null,
     "title": "Mitel MiCollab OS Command Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.03292,
+    "epss_current": 0.03128,
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/12/18",
-    "last_update": "2026/12/21"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-151754",
@@ -149,11 +149,11 @@
     "product": null,
     "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
     "kev": "あり",
-    "epss_current": 0.02714,
+    "epss_current": 0.02874,
     "cvss": 9.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/12/17",
-    "last_update": "2026/12/20"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2022-32793",
@@ -569,11 +569,11 @@
     "product": null,
     "title": "OSGeo GeoServer XML Injection Vulnerability",
     "kev": "あり",
-    "epss_current": 0.39686,
+    "epss_current": 0.71814,
     "cvss": 8.6,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
     "published": "2026/11/27",
-    "last_update": "2026/12/16"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-129243",
@@ -665,11 +665,11 @@
     "product": null,
     "title": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
     "kev": "あり",
-    "epss_current": 0.01243,
+    "epss_current": 0.01379,
     "cvss": 6.5,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
     "published": "2026/11/20",
-    "last_update": "2026/12/20"
+    "last_update": "2026/12/22"
   },
   {
     "cve": "CVE-2026-76466",
