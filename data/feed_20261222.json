@@ -1,5 +1,41 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-22",
+    "time": "17:00",
+    "organization": "システムサポートＨＤ",
+    "identifier": "4396",
+    "title": "当社連結子会社における不正アクセスの発生および情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261222501031.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-22",
+    "time": "15:58",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-22",
+    "time": "11:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-22",
+    "time": "10:55",
+    "organization": "ゼンショーＨＤ",
+    "identifier": "7550",
+    "title": "当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599592.pdf"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-22",
     "time": "07:15",
@@ -16,6 +52,24 @@
     "identifier": null,
     "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月22日 ITパスポート試験（令和8年11月実施）の合格者受験番号一覧を掲載しました",
+    "url": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pass.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "試験情報 2026年12月22日 情報マネジメント試験・基本情報技術者試験（令和8年11月実施）の合格者受験番号一覧を掲載しました",
+    "url": "https://www.ipa.go.jp/shiken/mousikomi/cbt_sg_fe.html#cbt04"
   },
   {
     "source": "NCO",

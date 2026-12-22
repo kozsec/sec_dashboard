@@ -3,6 +3,141 @@
     "source": "Web",
     "date": "2026-12-22",
     "time": null,
+    "organization": "prtimes.com",
+    "identifier": "サイバー攻撃",
+    "title": "「 サイバー セキュリティ研究所」の専用サイト公開に関するお知らせ - PR TIMES",
+    "url": "https://prtimes.com/main/html/rd/p/000000380.000097511.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 への対処能力強化 法改正に向け有識者会議初会合を開催 政府 相次ぐ不正アクセス ...",
+    "url": "https://article.auone.jp/762bb73f-dae5-4008-87ec-295bdb94f20b"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "申請システムに 不正アクセス マイナポータル：東京新聞デジタル",
+    "url": "https://www.tokyo-np.co.jp/article/536513"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "不正アクセス",
+    "title": "マイナポータル、 不正アクセス で一部機能停止 引っ越し手続きなど - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=2026122200590&g=eco"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "マイナポータルに 不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": null,
+    "title": "偽の採用面接によるマルウェア感染とは？1Password事例に学ぶ手口と対策",
+    "url": "https://cybersecurity-jp.com/column/121195"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "マイナポータル申請システムに 不正アクセス （共同通信） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/9ea50d1fa9d70b7812e98066815e8034300c6066"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "news.dellows.jp",
+    "identifier": "ランサムウェア",
+    "title": "セキュリティ危機、デスクワーカーの43.0%が経験 | Dellows News（デロウズニュース）",
+    "url": "https://news.dellows.jp/1788854/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "cybertrust.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "【調査レポート】情報システム担当者の 8 割がクライアント証明書による端末認証を不正アクセス ...",
+    "url": "https://www.cybertrust.co.jp/pressrelease/2026/1222-client-certificate-survey.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "Cloudbase、NECグループを通じ国産クラウドセキュリティプラットフォーム ... - ScanNetSecurity",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/22/57118.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "cloud.watch.impress.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "システム障害からの早期復旧と事業継続を支援する「IBC サイバーレジリエンスサービス」を2027 ...",
+    "url": "https://cloud.watch.impress.co.jp/docs/news/2166526.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "県河川防災システムに サイバー攻撃 か １７７人分の名前とメールアドレス流出の可能性",
+    "url": "https://www.ncctv.co.jp/news/article/17153668"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "thaich.net",
+    "identifier": "サイバー攻撃",
+    "title": "タイのホテルを狙う サイバー攻撃 、数百万バーツの身代金要求も - タイランドハイパーリンクス",
+    "url": "https://www.thaich.net/news/20261222mx.htm"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 対策、大規模の通信会社に要請へ 総務省が法令整備 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA212CB0R21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 対処、国内通信を分析対象に 政府が法整備へ議論開始",
+    "url": "https://www.nikkei.com/article/DGXZQOUA214FU0R21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-22",
+    "time": null,
     "organization": "s.kabutan.jp",
     "identifier": "不正アクセス",
     "title": "【大和証券】「ダイワファンドラップオンライン」に 不正アクセス 243口座で情報漏えい - 株探",
