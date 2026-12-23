@@ -1,5 +1,77 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "17:30",
+    "organization": "Ｇ－海帆",
+    "identifier": "3133",
+    "title": "（開示事項の経過）ネクスト・セキュリティ株式会社との販売代理店契約の締結に向けた基本合意書の締結に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501909.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "organization": "Ｇ－ＣＣＴ",
+    "identifier": "4371",
+    "title": "不正アクセスの発生および情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501825.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "16:30",
+    "organization": "Ｇ－シンカ",
+    "identifier": "149A",
+    "title": "（開示事項の経過）弊社社内業務システムへの不正アクセスに関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501678.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "15:30",
+    "organization": "カーブスＨＤ",
+    "identifier": "7085",
+    "title": "（第２報）発生原因・被害者への対応・再発防止策・経営責任の明確化について（業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221500342.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "14:15",
+    "organization": "ＮＣＳ＆Ａ",
+    "identifier": "9709",
+    "title": "宿泊予約サービスへの不正アクセスに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "13:00",
+    "organization": "Ｇ－バリューゴルフ",
+    "identifier": "3931",
+    "title": "当社サービスへの不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501374.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-23",
+    "time": "12:35",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-23",
+    "time": "11:43",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+  },
+  {
     "source": "公的機関",
     "date": "2026-12-23",
     "time": "09:10",
