@@ -3,6 +3,123 @@
     "source": "Web",
     "date": "2026-12-23",
     "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 から都市を守るには何が必要か､欧州の専門家が指摘する規制強化だけでは解決 ...",
+    "url": "https://toyokeizai.net/articles/-/967775"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "システム障害",
+    "title": "AIOpsは導入だけでは根づかない、鍵は「横につなぎ、縦に届ける」 | 日経クロステック（xTECH）",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03863/122200003/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "techtarget.itmedia.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "「Active Directory」復旧で“詰む” ランサムウェア 攻撃 被害額3.5億円の実態 - TechTargetジャパン",
+    "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004341/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "que.dailyshincho.jp",
+    "identifier": "不正アクセス",
+    "title": "組織ガバナンスから読み解く「GMO 不正アクセス 問題」――企業経営者のためのサイバー ...",
+    "url": "https://que.dailyshincho.jp/node/22830/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "漏洩 後に姿見せない楽天・三木谷氏 公表4日前「最先端の防御」誇示 - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDQ0BF9VDQULFA02VM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "cargo-news.online",
+    "identifier": "システム障害",
+    "title": "ＩＴ システム障害 、企業規模大きいほど影響 - カーゴニュースオンライン",
+    "url": "https://cargo-news.online/news/detail.php?id=13272"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "kyoto-np.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "京都府内で企業狙う サイバー攻撃 、被害急拡大 京都府警が「相談・通報窓口」新設の狙いとは",
+    "url": "https://www.kyoto-np.co.jp/articles/-/1849730"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "digitaltoday.co.kr",
+    "identifier": "サイバー攻撃",
+    "title": "ウォール街、2027年最大リスクはAI悪用の サイバー攻撃",
+    "url": "https://www.digitaltoday.co.kr/jp/view/143400/wall-street-sees-ai-cyber-attacks-as-biggest-risk-in-2027"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "nna.jp",
+    "identifier": "サイバー攻撃",
+    "title": "金融機関への サイバー攻撃 は国内から、14社標的 - NNA ASIA",
+    "url": "https://www.nna.jp/news/3002519"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "情報漏えい",
+    "title": "[607A.T] 不正アクセスによる個人 情報 等の 漏えい に関するお詫びとお知らせ - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/ir_607A.T_20261210_2b2845560703"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "ryukyushimpo.jp",
+    "identifier": "情報漏えい",
+    "title": "県の介護事業で 情報漏えい ６５件 - 琉球新報",
+    "url": "https://ryukyushimpo.jp/national/entry-5650086.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "楽天証券 漏洩 巡り集団訴訟 - 朝日新聞",
+    "url": "https://www.asahi.com/articles/DA3S16613755.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "moguravr.com",
+    "identifier": "情報漏えい",
+    "title": "カバー、Notion AI委託先の不正アクセスで 情報漏えい の可能性があると発表 - Mogura VR",
+    "url": "https://www.moguravr.com/cover-notion-ai-fireworks-data-breach-possibility/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
     "organization": "active.nikkeibp.co.jp",
     "identifier": "不正アクセス",
     "title": "デジタル庁、マイナポータルへの 不正アクセス 検知で一部サービス停止 | 日経クロステック Active",
