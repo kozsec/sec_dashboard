@@ -3,6 +3,132 @@
     "source": "Web",
     "date": "2026-12-23",
     "time": null,
+    "organization": "active.nikkeibp.co.jp",
+    "identifier": "不正アクセス",
+    "title": "デジタル庁、マイナポータルへの 不正アクセス 検知で一部サービス停止 | 日経クロステック Active",
+    "url": "https://active.nikkeibp.co.jp/atcl/act/19/00012/122301803/?i_cid=nbpnxta_sied_newarticles"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "不正アクセス",
+    "title": "いよてつ高島屋オンラインストアに 不正アクセス 顧客個人情報１万5540件漏えい - 47NEWS",
+    "url": "https://www.47news.jp/15423733.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "テレビ朝日の社内業務システムに 不正アクセス 、個人情報が漏えいした可能性 - ScanNetSecurity",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/23/57133.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "oricon.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ケンタッキー、 不正アクセス で最大1745万人分の会員情報流出の可能性",
+    "url": "https://www.oricon.co.jp/news/2501911/full/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "東京ガス、顧客情報4.5万件漏洩 ミレトスに 不正アクセス - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC23B850T21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "情報漏洩",
+    "title": "“ 情報漏えい ”楽天証券を弁護士らが提訴 補償2000円「精神的苦痛に合わず | KSBニュース",
+    "url": "https://news.ksb.co.jp/ann/article/17158194"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "マイナポータルに不正アクセス サービス一部停止で影響大 困る利用者 見通し立たず",
+    "url": "https://news.yahoo.co.jp/articles/94af1f0cfeaa5ab53767be08aa0d78f1b718951e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "情報漏洩",
+    "title": "資産 情報漏洩 で楽天証券を提訴 1人当たり5万5000円の賠償求め さらに原告募る - 産経ニュース",
+    "url": "https://www.sankei.com/article/20261223-7HI745QOUFPNPARWXETHL6SEM4/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "医師の個人 情報 が 漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所 - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/561b698bb23c942cad4e1420573f8991dd95768c"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "サントリーHDへのサイバー攻撃、個人 情報 最大13.7万人分 漏洩 か - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC236IR0T21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "sortiraparis.com",
+    "identifier": "システム障害",
+    "title": "パリの空港で システム障害 ：クリスマスを前にシャルル・ド・ゴール空港とオルリー空港に影響",
+    "url": "https://www.sortiraparis.com/ja/nyusu/pari-de/articles/362212-kurisumasu-qian-parinorowashi-kong-gangtooruri-kong-gangde-zhang-haiga-fa-sheng"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "サイバー攻撃で一時出荷停止のサントリーＨＤ、商品輸送企業の従業員３０００人の氏名など ...",
+    "url": "https://news.yahoo.co.jp/articles/795f567a0ebf37c76fb185539d7e15808dcb6238"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "cargo-news.online",
+    "identifier": "システム障害",
+    "title": "４ 相次ぐサイバー攻撃、物流業界でも対策が急務に - カーゴニュースオンライン",
+    "url": "https://cargo-news.online/news/detail.php?id=13276"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "ランサムウェア",
+    "title": "やまないサイバー攻撃、募る不安 セキュリティー専門家に聞く心構え - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDL1J4GVDLUCVL01RM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-23",
+    "time": null,
     "organization": "ryutsuu.biz",
     "identifier": "不正アクセス",
     "title": "セカンドリテイリング／セカスト公式サイトに再び 不正アクセス 、18日とは別経路 - 流通ニュース",

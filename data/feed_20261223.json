@@ -1,5 +1,45 @@
 [
   {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Quantum",
+    "product": "CatDV",
+    "identifier": "CVE-2026-156442",
+    "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-156442&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Quantum",
+    "product": "CatDV",
+    "identifier": "CVE-2026-156441",
+    "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-156441&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Six Apart",
+    "product": "Movable Type",
+    "identifier": "CVE-2026-125615",
+    "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-125615&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Six Apart",
+    "product": "Movable Type",
+    "identifier": "CVE-2026-144980",
+    "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-144980&field_cve=&sort_by=field_date_added"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-23",
     "time": "17:30",
