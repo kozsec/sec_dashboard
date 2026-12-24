@@ -1,0 +1,16 @@
+.trend-chart{margin:1.4rem 0 1.8rem;padding:1rem 0;border-top:1px solid #d9e0e8;border-bottom:1px solid #d9e0e8}
+.trend-chart-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.trend-chart svg{display:block;width:100%;min-width:650px;height:auto;overflow:visible}
+.trend-chart .chart-grid{stroke:#dfe5eb;stroke-width:1}
+.trend-chart .chart-axis{stroke:#65717e;stroke-width:1.2}
+.trend-chart .chart-axis-label,.trend-chart .chart-unit{fill:#596675;font-size:12px}
+.trend-chart .chart-line{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.trend-chart .chart-opening{stroke:#2878b9}
+.trend-chart .chart-closure{stroke:#df8738}
+.trend-chart figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1.2rem;margin-top:.7rem;font-size:.88rem;color:#4f5b68}
+.trend-chart .chart-legend{display:inline-flex;align-items:center;gap:.4rem}
+.trend-chart .chart-legend i{display:inline-block;width:22px;height:3px;border-radius:2px}
+.trend-chart .legend-opening{background:#2878b9}
+.trend-chart .legend-closure{background:#df8738}
+.trend-chart .chart-source{flex-basis:100%;font-size:.8rem}
+@media(max-width:600px){.trend-chart{margin-left:-.25rem;margin-right:-.25rem}.trend-chart figcaption{padding:0 .4rem}}
