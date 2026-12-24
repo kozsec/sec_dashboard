@@ -1,5 +1,104 @@
 [
   {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "19:48",
+    "organization": "ＯＤＫ",
+    "identifier": "3839",
+    "title": "当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "18:00",
+    "organization": "Ｇ－ベーシック",
+    "identifier": "519A",
+    "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-24",
+    "time": "16:40",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "16:31",
+    "organization": "ＧＭＯ",
+    "identifier": "9449",
+    "title": "連結子会社（GMOサイバーセキュリティbyイエラエ株式会社）の上場承認及び当社所有株式の一部売出しに伴う子会社等の異動に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502603.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "16:15",
+    "organization": "Ｇ－ＦＩＸＥＲ",
+    "identifier": "5129",
+    "title": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第1報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "Ｊフロント",
+    "identifier": "3086",
+    "title": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502754.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "Ｊフロント",
+    "identifier": "3086",
+    "title": "株式会社パルコデジタルマーケティングのシステムへの不正アクセスによるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ(第二報)",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502760.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "栄研化",
+    "identifier": "4549",
+    "title": "EQCS-Netへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502681.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "Ｊｏｓｈｉｎ",
+    "identifier": "8173",
+    "title": "不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261222500557.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "日産証券グループ",
+    "identifier": "8705",
+    "title": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502419.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "松屋フーズＨＤ",
+    "identifier": "9887",
+    "title": "松屋公式アプリの管理システムに対する第三者からの不正アクセスによる個人情報漏えいに関するお知らせ（第２報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502492.pdf"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-24",
     "time": "08:00",

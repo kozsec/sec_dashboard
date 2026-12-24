@@ -3,6 +3,204 @@
     "source": "Web",
     "date": "2026-12-24",
     "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【年末SP･セキュリティー危機】 サイバー攻撃 による個人情報漏えいとAI進化によるさらなる脅威 ...",
+    "url": "https://news.ntv.co.jp/n/sdt/category/society/sdf3edf86b4e78480d8a61e2b66379a590"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "gizmodo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー 被害の駆け込み先がパンク。AI 攻撃 でアメリカの対応現場がパンク | ギズモード・ジャパン",
+    "url": "https://www.gizmodo.jp/article/us-cyber-insurance-claims-surge-due-to-ai/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "gigazine.net",
+    "identifier": "サイバー攻撃",
+    "title": "Cloudflareの サイバー攻撃 対策チームへの問い合わせ件数が3000％増加 - GIGAZINE",
+    "url": "https://gigazine.net/news/20261224-cloudflare-reports-3000-jump-cyberattack-response-calls/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 被害、前年比２倍超 ２６年企業、ＡＩ悪用が本格化 - 東京新聞",
+    "url": "https://www.tokyo-np.co.jp/article/537174"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 から都市を守るには何が必要か､欧州の専門家が指摘する規制強化だけでは解決 ...",
+    "url": "https://toyokeizai.net/articles/-/967775?page=2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ＡＮＡに不正アクセス、海外ツアー申し込んだ顧客２万４８００人の個人 情報漏えい - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00166/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏えい",
+    "title": "顧客 情報 最大で 600万件 漏えい の可能性 東北電力ネットワークが発表 - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/n/ybc/category/society/yb5d634a4ad6bd40d89e278eff617c2e0c"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "watch.impress.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ケンタッキー、KFCアプリ会員の 情報漏えい 可能性 最大1745万人 - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2167497.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ケンタッキー、最大1745万人分の会員 情報流出 か 外部データ分析サービスに不正アクセス …",
+    "url": "https://news.yahoo.co.jp/articles/4334b43e49f97201bf06675edb8790ce4872d270"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "khb-tv.co.jp",
+    "identifier": "情報漏洩",
+    "title": "“ 情報漏えい ”楽天証券を弁護士らが提訴 補償2000円「精神的苦痛に合わず」",
+    "url": "https://www.khb-tv.co.jp/news/17158196"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏洩",
+    "title": "個人 情報 約600件が 漏洩 か 氏名やメールアドレスも 山口県委託の研修システムに不正アクセス",
+    "url": "https://news.ntv.co.jp/category/society/kr6948b0febee14653945c6e5922928e7e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "iwate-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "岩手県立大、学生9人の個人 情報漏えい か | 岩手日報ONLINE",
+    "url": "https://www.iwate-np.co.jp/article/2026/12/24/199654"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "kyoto-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "京都ポイント、1万1200人の個人 情報漏えい の可能性 不審電話に注意呼びかけ",
+    "url": "https://www.kyoto-np.co.jp/articles/-/1849821"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "techno-edge.net",
+    "identifier": "情報漏えい",
+    "title": "じゃんぱら、計78万673件の個人 情報 が 漏えい 委託先の開発環境を経由した不正アクセス",
+    "url": "https://www.techno-edge.net/article/2026/12/24/6145.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "じゃんぱらで78万件超の個人 情報 が 漏えい 、業務委託先を経由した不正アクセスで（AKIBA PC ...",
+    "url": "https://news.yahoo.co.jp/articles/b43fe3d641a4a12a93e636cfd35f2a0d5a770dfe"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "newsweekjapan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "米新規失業保険申請横ばいの18.1万件、 サイバー攻撃 で実態把握難しく - ニューズウィーク日本版",
+    "url": "https://www.newsweekjapan.jp/articles/-/344310"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“ 攻撃 者視点での対策”を実施",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2167434.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "shinmai.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 被害、前年比2倍超 26年企業、AI悪用が本格化 - 信濃毎日新聞",
+    "url": "https://www.shinmai.co.jp/news/article/gfkn2026122401001000"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "「中国・北朝鮮が日本標的、AI 攻撃 激しく」 クラウドストライクCEO",
+    "url": "https://www.nikkei.com/article/DGXZQOGN2203A0S6A221C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "サイバー攻撃",
+    "title": "刑事デジタル化で一部システム延期 サイバー攻撃 備え、対策強化―最高裁 - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=2026122400963&g=soc"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "ランサムウェア",
+    "title": "「StarCraft II」ユーズマップにマルウェア疑い…Blizzardがマップ機能を一時停止",
+    "url": "https://finance.biggo.jp/news/6c1dc9ad-c5c3-461e-a86c-c155ef3615d1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "tradingview.com",
+    "identifier": "ランサムウェア",
+    "title": "高千穂交易：海外先端セキュリティの目利きと技術力に強み、サイバー・サブスク伸長で上期最高益",
+    "url": "https://www.tradingview.com/news/fisco:e1bcba8a98457:0/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
     "organization": "sankei.com",
     "identifier": "情報漏洩",
     "title": "ジャックスで免許やマイナカード画像など個人 情報 約3万件超流出 委託先に不正アクセス",
