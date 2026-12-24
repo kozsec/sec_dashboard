@@ -3,6 +3,177 @@
     "source": "Web",
     "date": "2026-12-24",
     "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "アジアの銀行、年末も サイバー攻撃 に警戒－担当者の休暇取り消しも | TBS CROSS DIG with ...",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3182767"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "システム障害",
+    "title": "国交省の航空管制 システム障害 、約880便遅延・欠航 「見えない負荷」急増 | 日経クロステック ...",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01157/122300176/?i_cid=nbpnxt_new_top_it_10"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "北海道4市町で住民 情報漏洩 の恐れ 無断再委託先の端末にデータ残存 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC110M40R11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏洩",
+    "title": "競輪全8場が不正アクセスで中止、個人 情報漏洩 か 「有馬記念、大丈夫か」の声",
+    "url": "https://topics.smt.docomo.ne.jp/article/zak2/entertainment/zak2-5HPJCPPCABHFXGJ7D5HU23LFQU?page=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "ランサムウェア",
+    "title": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査 - ZDNET Japan",
+    "url": "https://japan.zdnet.com/article/35256884/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "ランサムウェア",
+    "title": "「休み明けにデータが開けない」被害と漏えいを解明｜年末年始の ランサムウェア 緊急調査を開始",
+    "url": "https://news.livedoor.com/pr_topics/detail/33142141/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "active.nikkeibp.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "【1月20日】AIの進化や サイバー攻撃 の高度化、企業のセキュリティ監視・運用はどう変わるのか",
+    "url": "https://active.nikkeibp.co.jp/atcl/ev/seminar/26/12/16/00503/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "カインズ、会員管理システムにも不正アクセス 38万件超が 漏えい か 2枚目の写真・画像",
+    "url": "https://s.netsecurity.ne.jp/article/img/2026/12/24/57152/57104.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "hochi.news",
+    "identifier": "情報漏えい",
+    "title": "情報漏えい 相次いだ２０２６年、「書いて守る」が増えるなか注目集める「機密文書リサイクル ...",
+    "url": "https://hochi.news/articles/20261224-OHT1T51079.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "サードウェーブ「ドスパラ」、 不正アクセス により約728万件の個人情報流出の可能性",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2167534.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "GMO、 不正アクセス 受けたクラウドサービス終了 データは返却せず（朝日新聞） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/7efed2ae38cd764325e74f8a9cf3f34078f37c13"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "不正アクセス 年末年始は攻撃側に“絶好のタイミング” 漏洩 対策 アナログ回帰も …",
+    "url": "https://news.yahoo.co.jp/articles/a22b857f9f5b4e888c310c3495bd0b6ba61e0e89"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "que.dailyshincho.jp",
+    "identifier": "サイバー攻撃",
+    "title": "「マネーゲーム」を攻略する 究極のAI活用法｜ サイバー攻撃 で「暗号資産」の価値はどうなるか ...",
+    "url": "https://que.dailyshincho.jp/node/22839/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "AI活用の サイバー攻撃 が世界で急増、防御担う企業は対応に限界 - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/gallery/3178885?station=withbloomberg&image=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "fnn.jp",
+    "identifier": "情報漏えい",
+    "title": "松山・いよてつ高島屋で１．５万件の個人 情報漏えい おそれ「オンラインストア」に不正アクセス ...",
+    "url": "https://www.fnn.jp/articles/-/1177880"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "wedge.ismedia.jp",
+    "identifier": "情報漏えい",
+    "title": "平時の個人 情報漏えい 、軽視は禁物！ 来るサイバー攻撃の〝嵐〟に備えよ",
+    "url": "https://wedge.ismedia.jp/articles/-/41431?layout=b"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "kn.itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "“サイバー救急センター”が教える 不正アクセス 判明時、ダメな企業がやってる5つのNG行動",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004381/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "toyokeizai.net",
+    "identifier": "システム障害",
+    "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ ...",
+    "url": "https://toyokeizai.net/articles/-/968416?page=5"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "scan.netsecurity.ne.jp",
+    "identifier": "ランサムウェア",
+    "title": "案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
     "organization": "news.ksb.co.jp",
     "identifier": "ランサムウェア",
     "title": "岡山県備前市のふるさと納税で個人情報流出か 佐川急便への不正アクセスの影響 | KSBニュース",
