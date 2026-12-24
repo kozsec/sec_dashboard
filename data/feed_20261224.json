@@ -7,5 +7,32 @@
     "identifier": null,
     "title": "2026 Wrapped: Unit 42 Insights Edition",
     "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-24",
+    "time": "07:22",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月24日 ITパスポート試験専用サイト終了のお知らせ",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261224.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "試験情報 2026年12月24日 ITパスポート試験、情報マネジメント試験及び基本情報技術者試験の申込受付サイトの開設について",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261224-2.html"
   }
 ]
