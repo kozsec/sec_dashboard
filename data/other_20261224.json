@@ -3,6 +3,330 @@
     "source": "Web",
     "date": "2026-12-24",
     "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "岡山県備前市のふるさと納税で個人情報流出か 佐川急便への不正アクセスの影響 | KSBニュース",
+    "url": "https://news.ksb.co.jp/article/17161553"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "newspicks.com",
+    "identifier": "ランサムウェア",
+    "title": "昭和女子大学が ランサムウェア 被害、公式HPやメールは復旧し教育活動を継続 - NewsPicks",
+    "url": "https://newspicks.com/news/18181038/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "大丸松坂屋に不正アクセス 外商顧客ら最大57万件の個人 情報 が 漏洩 か",
+    "url": "https://www.nikkei.com/article/DGXZQOUC247HU0U6A221C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "不正アクセス",
+    "title": "全競輪場、 不正アクセス で12月24日は開催中止 25日に順延、JKA発表 | 社会 | 福井のニュース",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2780431"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "basketballking.jp",
+    "identifier": "不正アクセス",
+    "title": "Bリーグの業務システムに 不正アクセス …93社1169人分の個人情報など流出 | バスケットボール ...",
+    "url": "https://basketballking.jp/news/japan/20261224/649691.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "ランサムウェア",
+    "title": "無料版「Nessus」でネットワーク上の機器に潜む脆弱性を調べる - ZDNET Japan",
+    "url": "https://japan.zdnet.com/article/35256921/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "ランサムウェア",
+    "title": "「休み明けにデータが開けない」被害と漏えいを解明｜年末年始の ランサムウェア 緊急調査を開始",
+    "url": "https://www.sankei.com/pressrelease/prtimes/N2H4DSKV3ZKBDPRFVBK565RWW4/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "novaist.jp",
+    "identifier": "サイバー攻撃",
+    "title": "Cloudflare、 サイバー攻撃 対応の依頼が3000%増 AI攻撃に備える新WAFも発表 - NOVAIST",
+    "url": "https://novaist.jp/articles/cloudflare-ai-incident-surge/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 の脅威で「現金」が再び主役に？ 欧州中銀も備えを呼び掛け - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/aed007c02b57fd6747ac33e80ec44b6b480d9244"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "forbesjapan.com",
+    "identifier": "システム障害",
+    "title": "システム障害 で広がる「アナログ回帰」 サイバー対策時代の業務継続と顧客対応 - Forbes JAPAN",
+    "url": "https://forbesjapan.com/articles/detail/109848"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "システム障害",
+    "title": "大阪公立大学サイバー被害、NECの認証管理不備が背景か 暗号化せず - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUF11C0R0R11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "newspicks.com",
+    "identifier": "システム障害",
+    "title": "システム障害 で広がる「アナログ回帰」 サイバー対策時代の業務継続と顧客対応 - NewsPicks",
+    "url": "https://newspicks.com/news/18185824/?ref=education&tabKey=C:5"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "nikkansports.com",
+    "identifier": "システム障害",
+    "title": "【競輪】開催中止にベテラン選手はしみじみ「 システム障害 ってのは時代だよねぇ」／玉野",
+    "url": "https://www.nikkansports.com/public_race/news/202612240001425.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "システム障害",
+    "title": "[Ｊｏｓｈｉｎ 8173.T] 不正アクセスによる システム障害 に関する最終調査結果のご報告とお詫び ...",
+    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261222500557"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "西友の一部店舗で一時レジ システム障害 クレジットカード利用やバーコード決済が不可能に 現在 ...",
+    "url": "https://news.yahoo.co.jp/articles/a5293f5318ad6ee983b72be8981148125cee4ebe"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "西友の一部店舗で一時レジ システム障害 クレジットカード利用やバーコード決済が不可能に 現在 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/gallery/3181129?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=partnerLink&ex_position=photo&ex_id=3181129&image=2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "システム障害",
+    "title": "競輪、不正アクセスで中止 25日も一部順延、打ち切り - 47NEWS",
+    "url": "https://www.47news.jp/15425474.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "【競輪】開催中止にベテラン選手はしみじみ「 システム障害 ってのは時代だよねぇ」／玉野 …",
+    "url": "https://news.yahoo.co.jp/articles/c3b35d03688db8ac5a4bcd2c3ef8d926ad91493c"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "np-schools.com",
+    "identifier": "情報漏えい",
+    "title": "県立２高校で個人 情報漏えい 桐生工業で555人分、勢多農林で82人分 チャットやクラウドの設定ミス",
+    "url": "https://np-schools.com/news/30908/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "fnn.jp",
+    "identifier": "情報漏えい",
+    "title": "ケンタッキーで最大1745万人 情報漏えい か フライド・チキン予約に影響なし",
+    "url": "https://www.fnn.jp/articles/-/1178140"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.denfaminicogamer.jp",
+    "identifier": "情報漏えい",
+    "title": "ドスパラに不正アクセス。会員含めた727万人超の個人 情報 が 流出 した可能性",
+    "url": "https://news.denfaminicogamer.jp/news/261224g"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "６００万件 情報漏えい か 東北電気保安協会 不正アクセス受け - 47NEWS",
+    "url": "https://www.47news.jp/15426173.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "情報漏えい",
+    "title": "いよてつ高島屋 オンラインストアに不正アクセス 会員の顧客 情報 が 漏えい 二次被害はなし ...",
+    "url": "https://news.ntv.co.jp/n/rnb/category/society/rb70e6e6ba2fc64655b5fa3fdad2e3ef7e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ＡＮＡに不正アクセス、海外ツアー申し込んだ顧客２万４８００人の個人 情報漏えい …",
+    "url": "https://news.yahoo.co.jp/articles/1dca62920b30601eff183a6097cb518468f7276d"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "nichepcgamer.com",
+    "identifier": "情報漏えい",
+    "title": "ドスパラ・サードウェーブに不正アクセス。約728万人の個人 情報漏えい の可能性",
+    "url": "https://www.nichepcgamer.com/archives/post-135132.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "競輪、25日も一部を除き順延・打ち切り 不正アクセスで 情報漏洩 か - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDS4KGNVDSOXIE03CM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "情報漏洩",
+    "title": "競輪8場で全レース中止、JKAシステム不正アクセスで会員60万人の 情報 流出懸念",
+    "url": "https://finance.biggo.jp/news/a5ccf990-f68d-486b-8888-c0fd1f8dfeb9"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "不正アクセス被害 個人 情報漏えい か 東北電と子会社 - 47NEWS",
+    "url": "https://www.47news.jp/15426175.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客 情報漏えい か 銀行口座情報も …",
+    "url": "https://news.yahoo.co.jp/articles/5a87a6222417e6d15eb5e055dec8ffecc8a8886f"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "gamespark.jp",
+    "identifier": "情報漏えい",
+    "title": "ドスパラ運営するサードウェーブが不正アクセスで約728万件の 情報漏えい - Game*Spark",
+    "url": "https://www.gamespark.jp/article/2026/12/24/176504.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "カバヤ食品、通常出荷再開 不正アクセス で停止 - 東京新聞",
+    "url": "https://www.tokyo-np.co.jp/article/537246"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "不正アクセス",
+    "title": "競輪の基幹システムに 不正アクセス 、24日の全レース中止 「競輪公式投票CTC」会員情報流出か",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "カインズ、会員管理システムにも 不正アクセス 38万件超が漏えいか - ScanNetSecurity",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/24/57152.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "ランサムウェア",
+    "title": "情報漏えい・サイバー攻撃のニュースサイト「日刊セキュリティ」を開設：時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=000000005.000187768&g=prt"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 への対策費増、企業利益を圧迫へ－豪年金基金が警告 - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3180820?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "【競輪】車両情報 システム サーバーへの不正アクセスで全８場開催中止 25日もナイターまで中止 …",
+    "url": "https://news.yahoo.co.jp/articles/5a884db4a8728774db978400272d9571fce9f492"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-24",
+    "time": null,
     "organization": "news.ntv.co.jp",
     "identifier": "サイバー攻撃",
     "title": "【年末SP･セキュリティー危機】 サイバー攻撃 による個人情報漏えいとAI進化によるさらなる脅威 ...",
