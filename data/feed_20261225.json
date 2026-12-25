@@ -1,5 +1,122 @@
 [
   {
+    "source": "NCO",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "報道発表資料",
+    "title": "サイバーセキュリティ戦略本部第８回会合を開催",
+    "url": "https://www.cyber.go.jp/council/cs/index.html#csn08"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "organization": "Ｇ－ウォンテッドリー",
+    "identifier": "3991",
+    "title": "当社サービスへの不正アクセスに関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503529.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "organization": "Ｇ－ＦＩＸＥＲ",
+    "identifier": "5129",
+    "title": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225504065.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "17:10",
+    "organization": "幼児活動研究会",
+    "identifier": "2152",
+    "title": "当社顧客向けWebサイトへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225504099.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "16:30",
+    "organization": "Ｇ－ベーシック",
+    "identifier": "519A",
+    "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225504052.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "16:00",
+    "organization": "フジッコ",
+    "identifier": "2908",
+    "title": "当社通信販売サイトへの不正アクセスによる個人情報の漏えいに関するお知らせとお詫び",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503636.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "16:00",
+    "organization": "アイフリーク",
+    "identifier": "3845",
+    "title": "中長期成長戦略に基づくサイバーセキュリティ事業への進出に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503609.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:30",
+    "organization": "秀英",
+    "identifier": "4678",
+    "title": "業務委託先における不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:30",
+    "organization": "池上通",
+    "identifier": "6771",
+    "title": "当社に対するサイバー攻撃に関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501541.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:00",
+    "organization": "システムサポートＨＤ",
+    "identifier": "4396",
+    "title": "（開示事項の経過）当社連結子会社における不正アクセスの発生および情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503435.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:00",
+    "organization": "オープンＧ",
+    "identifier": "6572",
+    "title": "当社連結子会社のクラウド環境への不正アクセスに関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503484.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:00",
+    "organization": "はせがわ",
+    "identifier": "8230",
+    "title": "当社委託先のメール配信サービスへの不正アクセスによる個人情報漏えいに関するお知らせ（確報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503569.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "14:00",
+    "organization": "ＡＳＪ",
+    "identifier": "2351",
+    "title": "独立行政法人情報処理推進機構（IPA）による「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」の評価機関の指定に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503346.pdf"
+  },
+  {
     "source": "IPA",
     "date": "2026-12-25",
     "time": null,
