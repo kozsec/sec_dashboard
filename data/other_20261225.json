@@ -3,6 +3,168 @@
     "source": "Web",
     "date": "2026-12-25",
     "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "不正アクセス",
+    "title": "【速報】マイナポータル 不正アクセス マイナンバー含む30万件漏洩か | 長崎ニュース",
+    "url": "https://www.ncctv.co.jp/news/article/17164215"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "アイリスオーヤマ通販サイト 不正アクセス による漏えい可能性は875万件（河北新報）",
+    "url": "https://news.yahoo.co.jp/articles/091e59534fc2f2438a11bb7db5592d2af9808984"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "マイナポイント第2弾事務局に 不正アクセス 、個人情報漏えい - ScanNetSecurity",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/25/57166.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "情報漏洩",
+    "title": "インド銀行、認証 情報漏洩 でデジタル送金を停止 SBI生命保険、CSB銀行もインシデントを報告",
+    "url": "https://finance.biggo.jp/news/860f398b-58f7-4901-a9d2-7da1b6f967af"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "kyoto-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ゆうちょ銀、不正アクセスで - ４万５千人分の 情報漏えい か - 京都新聞",
+    "url": "https://www.kyoto-np.co.jp/articles/-/1851546"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "hokkaido-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "国交省、メール 情報漏えい か 不正アクセス受け - 北海道新聞デジタル",
+    "url": "https://www.hokkaido-np.co.jp/article/1433913/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「マイナポータル」へ不正アクセス マイナンバー含む30万人分の個人 情報漏えい か 二次被害は ...",
+    "url": "https://news.yahoo.co.jp/articles/9b221c8aa5c6d1122aae6956d5c0be6ef6ea3d0e"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "システム障害",
+    "title": "デジタル庁が耐量子暗号への移行でタスクフォース設置、AI発達で暗号に懸念",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.ntv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "国会関係者・記者ら信用させ… サイバー攻撃 相次ぐ 北朝鮮ハッカー集団か - 日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/international/da4f5dbe90a9416aa27b5e2572cf70ff"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "simplywall.st",
+    "identifier": "システム障害",
+    "title": "Thinkorswimの システム障害 がシュワブ株の投資家に与える影響 - Simply Wall St",
+    "url": "https://simplywall.st/ja/stocks/us/diversified-financials/nyse-schw/charles-schwab/news/aedee17763efc5d5"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "サイバー攻撃",
+    "title": "米国防総省、 サイバー で中国抑止 新戦略、 攻撃 力重視に転換 - 産経ニュース",
+    "url": "https://www.sankei.com/article/20261225-H7LWE6HOPFNBDKV3JB52GO7I7E/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "nagasaki-np.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー 防御へ法改正検討 首相、国内通信監視念頭 - 長崎新聞 2026/12/25 [16:27] 公開",
+    "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=9f36ecf0d6ff4c81a047354bd44c4632"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "minpo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 被害１２８５件 ２０２６年、１５日時点 前年比２倍超 ＡＩ悪用本格化 | 福島民報 ...",
+    "url": "https://www.minpo.jp/articles/-/307835"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "イケア・ジャパン、顧客 情報 288万人分 漏洩 か 委託先に不正アクセス",
+    "url": "https://www.nikkei.com/article/DGXZQOUC25CD60V21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "情報漏えい",
+    "title": "マイナポータルに不正アクセス、約30万人の個人 情報流出 か マイナンバーや口座番号も",
+    "url": "https://japan.cnet.com/article/35257014/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "shokuhin.net",
+    "identifier": "サイバー攻撃",
+    "title": "アサヒ飲料に再成長の兆し サイバー攻撃 によるシステム障害から一年 「本当に社員一人一人が ...",
+    "url": "https://shokuhin.net/162444/2026/12/26/inryou/inryou-inryou/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "nikkinonline.com",
+    "identifier": "サイバー攻撃",
+    "title": "住友生命、情報漏えいと「コイン」不正交換 委託先への不正アクセスで - ニッキンONLINE",
+    "url": "https://www.nikkinonline.com/article/451182"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "システム障害",
+    "title": "アサヒ飲料に再成長の兆し サイバー攻撃による システム障害 から一年 「本当に社員一人一人が ...",
+    "url": "https://news.infoseek.co.jp/article/shokuhin_162444/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
     "organization": "risktaisaku.com",
     "identifier": "サイバー攻撃",
     "title": "製薬８社、 サイバー攻撃 対策で連携＝中外薬など、来年２月に新組織",
