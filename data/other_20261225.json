@@ -3,6 +3,231 @@
     "source": "Web",
     "date": "2026-12-25",
     "time": null,
+    "organization": "risktaisaku.com",
+    "identifier": "サイバー攻撃",
+    "title": "製薬８社、 サイバー攻撃 対策で連携＝中外薬など、来年２月に新組織",
+    "url": "https://www.risktaisaku.com/articles/370757056239"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "arabnews.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 で約30万人の情報流出か、日本政府が発表 - ARAB NEWS",
+    "url": "https://www.arabnews.jp/business/サイバー攻撃で約30万人の情報流出か日本政府が発表-3002075"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "tradingview.com",
+    "identifier": "情報漏洩",
+    "title": "セカンドリテイリング---大幅反落、不正アクセスによる個人 情報漏洩 を発表 — TradingView News",
+    "url": "https://www.tradingview.com/news/fisco:ed16617b08457:0/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "chunichi.co.jp",
+    "identifier": "情報漏洩",
+    "title": "「セカンドストリート」ECサイトから個人 情報漏洩 5万4000件 クレカの番号全桁やセキュリティ ...",
+    "url": "https://www.chunichi.co.jp/article/1358545"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "sankei.com",
+    "identifier": "情報漏洩",
+    "title": "ゆうちょ銀行、4万5000人分の 情報漏洩 か 不正アクセスで氏名や住所、口座番号など",
+    "url": "https://www.sankei.com/article/20261225-EMY274TVZFMGPE27AUNGEISAY4/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "国交省や住友生命、「セカスト」運営会社…２５日も個人 情報漏えい 相次ぐ - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/economy/20261225-GYT1T00334/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "情報漏えい",
+    "title": "「セカンドストリート」通販サイトでクレカ 情報 など 漏えい ５万件超、セキュリティーコードも",
+    "url": "https://www.jiji.com/jc/article?k=2026122500640&g=eco"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "act1.co.jp",
+    "identifier": "情報漏えい",
+    "title": "国土交通省のメールシステムに不正アクセス 個人 情報漏えい の可能性 - 株式会社アクト",
+    "url": "https://act1.co.jp/2026-12-25-10/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ゆうちょ銀、不正アクセスで顧客 情報漏えい （共同通信） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/547bff947eeb4bea5f5a7cc4cccf6a4ac0874309"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "s.netsecurity.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "マイナポータル電子申請システム等へ 不正アクセス 約30万人分の個人情報漏えいの可能性",
+    "url": "https://s.netsecurity.ne.jp/article/2026/12/25/57172.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "「マイナポータル」への 不正アクセス 、約30万人の個人情報漏えいの可能性（ケータイ Watch）",
+    "url": "https://news.yahoo.co.jp/articles/22b0da6ac8d9a979a1eb47b140d867c621766e7c"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "不正アクセス",
+    "title": "マイナポータル、３０万人分の情報流出か 不正アクセス 、マイナンバー９０００人分 - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=2026122500572&g=eco"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "マイナンバー含む30万人分情報漏洩か マイナポータル 不正アクセス - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "マイナポータルへの 不正アクセス で、約30万人の個人情報が漏えいの可能性 - INTERNET Watch",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "「マイナポータル」への 不正アクセス で、３０万人分の情報が漏えいか…マイナンバーは約 ...",
+    "url": "https://news.yahoo.co.jp/articles/e782fc8bf1723388b4c27db7a6a1ed0638ab70f2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "xtech.nikkei.com",
+    "identifier": "システム障害",
+    "title": "AnthropicやOpenAIでなければ最先端研究は不可能、科学者に広がる懸念 | 日経クロステック ...",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00692/122400206/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "dosyahaber.com",
+    "identifier": "システム障害",
+    "title": "年末スポーツ総括：五輪選考、高校バスケ熱戦と競輪 システム障害 - Dosya Haber",
+    "url": "https://dosyahaber.com/post/ja-f270d0f6-17537384624625"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "ランサムウェア",
+    "title": "[池上通 6771.T] 当社に対するサイバー攻撃に関するお知らせ（最終報） - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261223501541"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "group.nec",
+    "identifier": "ランサムウェア",
+    "title": "機密情報検索ツール「Snaffler」の機能検証 : NECセキュリティブログ",
+    "url": "https://group.nec/jp/ja/solutions/cybersecurity/blog/261225"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "biz.chosun.com",
+    "identifier": "ランサムウェア",
+    "title": "ランサム ウエア組織員を韓国に送還、国際手配から5年 - ChosunBiz",
+    "url": "https://biz.chosun.com/jp/jp-society/2026/12/25/7SYTNGL4WVHODFIWYLFNV6KHNU/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "kantei.go.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー セキュリティ戦略本部 | 総理の一日 - 首相官邸",
+    "url": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "k-tai.watch.impress.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「マイナポータル」への不正アクセス、約30万人の個人 情報漏えい の可能性 - ケータイ Watch",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「マイナポータル」30万人分の個人 情報漏えい か 9000人分のマイナンバーも「多大なご迷惑を ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3185836?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "shizuoka-life.jp",
+    "identifier": "情報漏えい",
+    "title": "「他社のケースとは違う」 管理体制に厳しい意見も セカンドストリートで5万4000件の 情報漏えい",
+    "url": "https://www.shizuoka-life.jp/post-16631/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "nishinippon.co.jp",
+    "identifier": "情報漏えい",
+    "title": "マイナンバー 漏えい か 個人 情報 約30万人分 - 西日本新聞",
+    "url": "https://www.nishinippon.co.jp/item/1576094/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-25",
+    "time": null,
     "organization": "dcross.impress.co.jp",
     "identifier": "サイバー攻撃",
     "title": "フィジカルAI時代のロボットセキュリティは、 攻撃 の成否より安全への影響で優先順位を決める",
