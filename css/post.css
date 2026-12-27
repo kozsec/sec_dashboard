@@ -721,3 +721,97 @@ h1 {
     font-weight: 700;
 }
 
+
+
+/*経済学のグラフ*/
+.economic-figure {
+    width: 100%;
+    margin: 5mm 0 6mm;
+    padding: 4mm;
+    border: 1px solid var(--line);
+    border-radius: 3mm;
+    background: #fbfcfd;
+    break-inside: avoid;
+}
+.economic-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+.economic-chart .chart-grid line {
+    stroke: #e3e8ed;
+    stroke-width: 1;
+}
+.economic-chart .chart-axis path {
+    fill: none;
+    stroke: #536579;
+    stroke-width: 1.6;
+}
+.economic-chart .chart-ticks text {
+    fill: #657180;
+    font-size: 12px;
+    text-anchor: middle;
+}
+.economic-chart .chart-axis-label {
+    fill: #344456;
+    font-size: 13px;
+    text-anchor: middle;
+}
+.economic-chart .chart-bentham {
+    fill: none;
+    stroke: #2474ad;
+    stroke-width: 3.5;
+}
+.economic-chart .chart-rawls {
+    fill: none;
+    stroke: #d97732;
+    stroke-width: 3.5;
+}
+.economic-chart .chart-label {
+    font-size: 12px;
+    font-weight: 700;
+}
+.economic-chart .chart-label-blue {
+    fill: #2474ad;
+}
+.economic-chart .chart-label-orange {
+    fill: #bd6425;
+}
+.economic-chart .chart-guide {
+    stroke: #8a98a8;
+    stroke-width: 1.4;
+    stroke-dasharray: 5 4;
+}
+.economic-chart .chart-point-a {
+    fill: #2474ad;
+    stroke: #fff;
+    stroke-width: 2;
+}
+.economic-chart .chart-point-b {
+    fill: #d97732;
+    stroke: #fff;
+    stroke-width: 2;
+}
+.economic-figure figcaption {
+    margin-top: 2mm;
+    color: var(--muted);
+    font-size: 8.5pt;
+    line-height: 1.6;
+}
+@media screen and (max-width: 600px) {
+    .economic-figure {
+        margin: 14px 0 18px;
+        padding: 8px 5px;
+        border-radius: 8px;
+    }
+    .economic-chart .chart-label {
+        font-size: 13px;
+    }
+    .economic-chart .chart-axis-label {
+        font-size: 13px;
+    }
+    .economic-figure figcaption {
+        font-size: 8pt;
+    }
+}
