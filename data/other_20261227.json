@@ -1,0 +1,272 @@
+[
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "hochi.news",
+    "identifier": "不正アクセス",
+    "title": "「ＮＨＫ ＯＮＥ」も 不正アクセス 被害 ＡＩ悪用で被害１年で倍に「より自動的に - スポーツ報知",
+    "url": "https://hochi.news/articles/20261225-OHT1T51177.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ベネッセに 不正アクセス 全デジタルサービス停止 | 全国のニュース | 福井新聞Ｄ刊",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2782667"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ベネッセに 不正アクセス 全デジタルサービス停止｜Infoseekニュース",
+    "url": "https://news.infoseek.co.jp/article/kyodo_1509540376519197540/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "サイバー攻撃",
+    "title": "ハイブリッド 攻撃 、狙われる欧州 破壊工作と サイバー 連動、イランやロシア関与か - 朝日新聞",
+    "url": "https://www.asahi.com/articles/DA3S16615975.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "nnn.co.jp",
+    "identifier": "システム障害",
+    "title": "一緒に山陰の地域課題解決を 行政・企業と高校生の協働 | 日本海新聞 NetNihonkai",
+    "url": "https://www.nnn.co.jp/articles/-/852277"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "RSA Authentication Managerの脆弱性CVE-2026-103052 - クリスタルメソッド株式会社",
+    "url": "https://crystal-method.com/ja/news/authentication-manager-cve-2026-103052/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "engine.io 脆弱性 CVE-2026-160211——悪用未確認、修正版への更新を",
+    "url": "https://crystal-method.com/ja/news/engine-io-cve-2026-160211/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "ben54.jp",
+    "identifier": "情報漏洩",
+    "title": "楽天証券 漏えい 「2000円」お詫び、受け取っても賠償請求できる？ “予期せぬ二次被害”発生なら ...",
+    "url": "https://www.ben54.jp/news/4231"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "Streamhub 脆弱性 CVE-2026-150062——影響バージョンと今やること",
+    "url": "https://crystal-method.com/ja/news/streamhub-cve-2026-150062/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "ben54.jp",
+    "identifier": "情報漏洩",
+    "title": "楽天証券 漏えい 「2000円」お詫び、受け取っても賠償請求できる？ “予期せぬ二次被害”発生なら ...",
+    "url": "https://www.ben54.jp/news/4231/embed"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "情報漏えい",
+    "title": "ゆうちょ銀、不正アクセスで顧客 情報漏えい | チバテレ＋プラス",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122359566"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "AQライフ、Web請求の約78万件 漏えい 脆弱性悪用の試行から翌日に 流出 、パスワードも …",
+    "url": "https://news.yahoo.co.jp/articles/cfc916c4afc1ff4bd9607ab4ceb7e1ad6e67cdc0"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "minpo.jp",
+    "identifier": "情報漏えい",
+    "title": "マイナ３０万人 情報漏えい か 番号９千人、口座１万人 不正アクセス | 福島民報デジタル",
+    "url": "https://www.minpo.jp/articles/-/308761"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "ランサムウェア",
+    "title": "「Pond OS」が「Arch Linux」最大のセキュリティ問題を解決--代替リポジトリーを提供",
+    "url": "https://japan.zdnet.com/article/35256845/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "hokkoku.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ベネッセに 不正アクセス ｜経済｜全国のニュース - 北國新聞",
+    "url": "https://www.hokkoku.co.jp/articles/-/2334330"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "システム障害",
+    "title": "Gifu Morning Plus - AI記者がお届け - au Webポータル",
+    "url": "https://article.auone.jp/41a65a9d-95cc-4c89-9285-14a77804fcef"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "london3.jp",
+    "identifier": "システム障害",
+    "title": "マイナポータル30万人漏えいの真相〜「分散管理」で守られた情報と、本当に警戒すべき4つの ...",
+    "url": "https://london3.jp/2026/12/mina30/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "vietnam.vn",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 ― 国境を越える脅威 - Vietnam.vn",
+    "url": "https://www.vietnam.vn/ja/tan-cong-mang-moi-de-doa-xuyen-bien-gioi"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "サイバー攻撃",
+    "title": "韓国関税庁がAI活用の サイバー攻撃 を受け推定86万人の個人情報が流出したと発表",
+    "url": "https://news.livedoor.com/article/detail/33159232/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏洩",
+    "title": "マイナ 漏洩 国民不安軽んじた政府の失態 - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/editorial/20261226-GYT1T00331/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "氏名や口座番号など 流出 の可能性－不正アクセスで (25日) | TBS CROSS DIG with Bloomberg",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3186259"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "ゆうちょ銀行 不正アクセス 氏名や口座番号など 流出 か - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/55fe0a2b44f150bb3cf17a968fd9ec1edc80df74"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "システム障害",
+    "title": "Fukushima Morning Plus - AI記者がお届け - au Webポータル",
+    "url": "https://article.auone.jp/2bd977bd-a274-4849-8e3d-702a5ef15d99"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "nara-np.co.jp",
+    "identifier": "システム障害",
+    "title": "【地域この1年2026】奈良市 市立病院で システム障害",
+    "url": "https://www.nara-np.co.jp/news/20261227201557.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "tokyonewsmedia.com",
+    "identifier": "ランサムウェア",
+    "title": "東京ガス系、個人情報約65万5000件流出懸念 クラウド攻撃",
+    "url": "https://tokyonewsmedia.com/archives/32243"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "「AIは倫理を過小評価、長期視点が欠如」 国立 情報 学研・新井教授 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "toonippo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "ベネッセに 不正アクセス 全デジタルサービス停止｜全国のニュース - 東奥日報",
+    "url": "https://www.toonippo.co.jp/articles/-/2433079"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "不正アクセス",
+    "title": "【速報】中国籍の男女 9人逮捕 10月の 不正アクセス で付与されたドンキの電子マネー「majica」の ...",
+    "url": "https://topics.smt.docomo.ne.jp/article/tbs/nation/tbs-3186246"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "smhn.info",
+    "identifier": "不正アクセス",
+    "title": "ゆうちょ銀行の海外送金サイトに 不正アクセス 。約4万5000人分の氏名や口座番号が漏えいした ...",
+    "url": "https://smhn.info/202612-japan-post-bank-remittance-site-unauthorized-access"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-27",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "【 不正アクセス 】10月は約2週間で被害報告830件_サイバー攻撃による情報漏えいが全国で急増",
+    "url": "https://article.auone.jp/83bfc3b8-1bff-42c9-bb59-6d9493dec3eb"
+  }
+]
