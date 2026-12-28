@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "17:40",
+    "organization": "ファベル",
+    "identifier": "220A",
+    "title": "【速報】不正アクセスによる情報漏えいに関するお知らせとお詫び",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504609.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "16:15",
+    "organization": "インテリックスＨＤ",
+    "identifier": "463A",
+    "title": "不正アクセスによるシステム障害発生のお知らせ（第１報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504583.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "16:00",
+    "organization": "ＰＩ",
+    "identifier": "4290",
+    "title": "当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第３報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504462.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "15:30",
+    "organization": "Ｇ－ミンカブ",
+    "identifier": "4436",
+    "title": "当社システムへの不正アクセスによる個人情報等の漏洩に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504603.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "15:30",
+    "organization": "Ｇ－ＢＡＳＥ",
+    "identifier": "4477",
+    "title": "当社連結子会社のEストアーにおける不正アクセスの発生及びサービス一時停止に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504571.pdf"
+  }
+]

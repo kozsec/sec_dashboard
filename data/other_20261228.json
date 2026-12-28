@@ -3,6 +3,159 @@
     "source": "Web",
     "date": "2026-12-28",
     "time": null,
+    "organization": "nk.jiho.jp",
+    "identifier": "情報漏洩",
+    "title": "研究開発提案書など15万6000件 漏洩 AMED、課題評価システムに不正アクセス | 日刊薬業",
+    "url": "https://nk.jiho.jp/article/308036"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "LINEミュージックで1万5200人 情報漏洩 入手メアドで不正ログイン",
+    "url": "https://www.nikkei.com/article/DGXZQOUC282TZ0Y6A221C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "ecnomikata.com",
+    "identifier": "不正アクセス",
+    "title": "「 不正アクセス を受けた経験」大企業の2割、課題は従業員の意識改革 TSR調査 - ECのミカタ",
+    "url": "https://ecnomikata.com/ecnews/marketing/53233/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "metro.tokyo.lg.jp",
+    "identifier": "不正アクセス",
+    "title": "佐川急便株式会社への 不正アクセス による個人情報流出の可能性について",
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "イオンネットスーパーが 不正アクセス で12月26日から停止、影響範囲は調査中 クレジットカード ...",
+    "url": "https://news.yahoo.co.jp/articles/28ea59536fd69e8cfecbf074f5555504731f4505"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "イオンのネットスーパー、 不正アクセス で注文停止 復旧時期は未定 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC282LP0Y6A221C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "システム障害",
+    "title": "イオンのネットスーパー停止 「不正アクセス」原因と判明 影響範囲を調査中で復旧メド立たず ...",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3188916?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "chugoku-np.co.jp",
+    "identifier": "情報漏えい",
+    "title": "【不正アクセス】 流出情報 使い詐欺メール 「来年以降、インフラに実害」の指摘も - 中国新聞",
+    "url": "https://www.chugoku-np.co.jp/articles/-/946592"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "novaist.jp",
+    "identifier": "情報漏えい",
+    "title": "漏えい の可能性がある個人 情報 、延べ6億3792万件に 公表事案642件、前年の約19倍",
+    "url": "https://novaist.jp/articles/record-personal-data-leaks/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "minpo.jp",
+    "identifier": "情報漏えい",
+    "title": "個人 情報漏えい ６億件 ２０２６年過去最多、１９倍に激増 ＡＩ悪用不正アクセス | 福島民報デジタル",
+    "url": "https://www.minpo.jp/articles/-/309724"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "【速報】政府職員らの個人 情報 6万件 漏えい か - 47NEWS",
+    "url": "https://www.47news.jp/15447058.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "イオンネットスーパー停止 不正アクセス で、影響調査：東京新聞デジタル",
+    "url": "https://www.tokyo-np.co.jp/article/537970"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "不正アクセス",
+    "title": "イオンネットスーパー、 不正アクセス 受けサイト一時停止…復旧時期は未定 - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/economy/20261228-GYT1T00329/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "サイバー攻撃",
+    "title": "政府の内部資料や個人情報6万件流出か 政府システムに不正アクセス - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDX32K3VDXULFA01PM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "t.co",
+    "identifier": "サイバー攻撃",
+    "title": "年末年始の サイバー攻撃 に警戒＝休暇中も動く越境ECサイトは点検急務 - t.co / X",
+    "url": "https://t.co/Uvz8aF0REm"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "city.himeji.lg.jp",
+    "identifier": "サイバー攻撃",
+    "title": "「AI時代の『攻め』と『守り』実践講座」申込必要 - 姫路市",
+    "url": "https://www.city.himeji.lg.jp/sangyo/0000034963.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に MM総研",
+    "url": "https://news.yahoo.co.jp/articles/81fdb30fefc8c51ac429877017c372ba91ed8d22"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-28",
+    "time": null,
     "organization": "s.netsecurity.ne.jp",
     "identifier": "サイバー攻撃",
     "title": "GMO サイバー セキュリティ byイエラエ、株式上場承認 - ScanNetSecurity",
