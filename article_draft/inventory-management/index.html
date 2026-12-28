@@ -6,6 +6,95 @@
 <title>在庫管理と発注方式 | Business Post</title>
 <link rel="stylesheet" href="../../css/post.css">
 <link rel="stylesheet" href="../../css/style.css">
+
+<link rel="stylesheet" href="../../css/chart.css">
+<style>
+.inventory-visual-page .inventory-visual-intro {
+    margin: 0 0 5mm;
+    color: #657180;
+    font-size: 10pt;
+}
+.inventory-visual-page .koz-chart {
+    height: 285px;
+    margin: 4mm 0 2mm;
+    border-color: #d7dee6;
+    box-shadow: 0 8px 24px rgb(23 32 51 / 6%);
+}
+.inventory-visual-page .koz-chart--compact {
+    height: 225px;
+}
+.inventory-visual-page .chart-caption {
+    margin: 2mm 1mm 5mm;
+    color: #657180;
+    font-size: 8.5pt;
+    line-height: 1.7;
+}
+.inventory-visual-page .visual-callout {
+    margin-top: 5mm;
+    padding: 4mm 5mm;
+    border-left: 4px solid #48e0dc;
+    border-radius: 0 8px 8px 0;
+    background: #f2f6f9;
+}
+.inventory-visual-page .visual-callout strong {
+    color: #244d70;
+}
+.bin-diagram {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+    margin: 5mm 0 2mm;
+    padding: 5mm;
+    border: 1px solid #d7dee6;
+    border-radius: 12px;
+    background: #fff;
+}
+.bin-box {
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 12px 8px;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+    background: #f5f8ff;
+    text-align: center;
+}
+.bin-box.bin-empty {
+    border-color: #48bfc0;
+    background: #f0fbfb;
+}
+.bin-box strong {
+    color: #172033;
+    font-size: 12pt;
+}
+.bin-box span {
+    color: #657180;
+    font-size: 9pt;
+}
+.bin-arrow {
+    color: #2563eb;
+    font-size: 20pt;
+    font-weight: 700;
+}
+@media (max-width: 600px) {
+    .inventory-visual-page .koz-chart { height: 260px; }
+    .inventory-visual-page .koz-chart--compact { height: 210px; }
+    .bin-diagram { gap: 6px; padding: 8px; }
+    .bin-box { min-height: 100px; padding: 8px 4px; }
+    .bin-box strong { font-size: 10pt; }
+    .bin-box span { font-size: 8pt; }
+    .bin-arrow { font-size: 16pt; }
+}
+@media print {
+    .inventory-visual-page .koz-chart,
+    .bin-diagram,
+    .visual-callout { break-inside: avoid; }
+}
+</style>
 </head>
 <body>
 <main class="book">
@@ -101,6 +190,25 @@
 <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
 </article>
 
+
+<article class="page inventory-visual-page">
+<header class="page-header">
+<h1><span class="chapter-number">02</span>発注点と安全在庫をグラフで見る</h1>
+<p class="lead">在庫が発注点に達してから、商品が入荷するまでの動きを追う</p>
+</header>
+<section class="article-section">
+<p class="inventory-visual-intro">1日平均20個を使用し、調達期間を5日、安全在庫を30個とした例です。発注点は「20個×5日＋30個＝130個」です。</p>
+<div class="koz-chart"><canvas id="inventoryReorderChart" role="img" aria-label="在庫量の推移と発注点、安全在庫を示す折れ線グラフ"></canvas></div>
+<p class="chart-caption">在庫が130個に達した時点で発注します。その後、調達期間中も1日20個ずつ消費し、入荷直前には安全在庫の30個になります。入荷によって在庫が回復します。</p>
+<div class="visual-callout">
+<strong>グラフの読み方</strong>
+<p>青い線が在庫量、シアンの破線が発注点130個、濃紺の破線が安全在庫30個です。発注点は発注の合図であり、安全在庫は調達期間中の需要変動などに備える予備です。</p>
+</div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+
+
 <article class="page">
 <header class="page-header">
 <h1><span class="chapter-number">03</span>発注点方式とダブルビン方式</h1>
@@ -131,7 +239,7 @@
 <div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">容器を二つ用意すれば、どんな部品でも管理できそうですね。</div></div></div>
 <div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">調達期間中に使い切らない容量が必要です。需要や納期が大きく変動する品目には向きません。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
 </article>
 
 <article class="page">
@@ -173,8 +281,35 @@
 <div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">発注点が100個なら、毎回100個を発注すればよいのですね。</div></div></div>
 <div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">100個は発注する基準です。補充点が300個で有効在庫が80個なら、220個を発注します。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
 </article>
+
+
+<article class="page inventory-visual-page">
+<header class="page-header">
+<h1><span class="chapter-number">04</span>補充点と発注方式を図で見る</h1>
+<p class="lead">発注点補充点方式の発注量と、ダブルビン方式の在庫の動き</p>
+</header>
+<section class="article-section">
+<h2>発注点補充点方式：補充点まで戻す</h2>
+<p class="inventory-visual-intro">発注点100個、補充点300個、有効在庫80個の場合、差分の220個を発注します。</p>
+<div class="koz-chart koz-chart--compact"><canvas id="inventoryReplenishmentChart" role="img" aria-label="発注時の有効在庫80個と発注量220個、入荷後の合計300個を示す棒グラフ"></canvas></div>
+<p class="chart-caption">発注時点では有効在庫80個です。発注した220個が入荷すると、合計300個となり補充点に達します。</p>
+<h2>ダブルビン方式：2つの容器で管理する</h2>
+<div class="bin-diagram" role="img" aria-label="一方の容器が空になって発注中となり、もう一方の容器の在庫を使用する図">
+<div class="bin-box bin-empty"><strong>容器 A</strong><span>空になったため発注中</span></div>
+<div class="bin-arrow">←</div>
+<div class="bin-box"><strong>容器 B</strong><span>使用中・入荷までの在庫</span></div>
+</div>
+<p class="chart-caption">容器Aが空になったら、その分を発注して容器Bを使い始めます。容器Bの在庫で調達期間中の需要を賄えるよう、容量を設定します。</p>
+<div class="visual-callout">
+<strong>2つの方式の違い</strong>
+<p>発注点補充点方式は有効在庫の不足分を数量で計算します。ダブルビン方式は容器の切り替えを発注の合図にする、現物を使った簡便な管理方法です。</p>
+</div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+</article>
+
 
 <article class="page">
 <header class="page-header">
@@ -228,9 +363,105 @@
 <div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">発注点と補充点を混同していたようだ。これで発注書の数字も間違えずに済みそうだね。</div></div></div>
 <div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">発注点は「いつ」、補充点は「どこまで」です。この2つを区別すれば整理できます。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
 </article>
 </main>
 <script src="../../js/menu.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="../../js/chart.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const palette = window.KozChart.palette;
+
+    window.KozChart.create(document.getElementById("inventoryReorderChart"), {
+        type: "line",
+        data: {
+            labels: ["開始", "1日", "2日", "3日", "4日", "発注", "6日", "7日", "8日", "9日", "入荷直前", "入荷後"],
+            datasets: [
+                {
+                    label: "在庫量",
+                    data: [230, 210, 190, 170, 150, 130, 110, 90, 70, 50, 30, 230],
+                    borderColor: palette.blue,
+                    backgroundColor: "rgba(37, 99, 235, 0.10)",
+                    borderWidth: 3,
+                    pointRadius: 3,
+                    pointHoverRadius: 5,
+                    tension: 0.18,
+                    fill: true
+                },
+                {
+                    label: "発注点 130個",
+                    data: Array(12).fill(130),
+                    borderColor: palette.cyan,
+                    borderWidth: 2,
+                    borderDash: [7, 5],
+                    pointRadius: 0,
+                    fill: false
+                },
+                {
+                    label: "安全在庫 30個",
+                    data: Array(12).fill(30),
+                    borderColor: palette.navy,
+                    borderWidth: 1.5,
+                    borderDash: [3, 5],
+                    pointRadius: 0,
+                    fill: false
+                }
+            ]
+        },
+        options: {
+            scales: {
+                y: {
+                    min: 0,
+                    max: 260,
+                    ticks: { color: palette.muted, stepSize: 50 },
+                    grid: { color: palette.grid },
+                    title: { display: true, text: "在庫量（個）", color: palette.muted }
+                }
+            }
+        }
+    });
+
+    window.KozChart.create(document.getElementById("inventoryReplenishmentChart"), {
+        type: "bar",
+        data: {
+            labels: ["発注時", "入荷後"],
+            datasets: [
+                {
+                    label: "有効在庫",
+                    data: [80, 80],
+                    backgroundColor: palette.blue,
+                    borderRadius: 5
+                },
+                {
+                    label: "発注量（入荷分）",
+                    data: [0, 220],
+                    backgroundColor: palette.cyan,
+                    borderRadius: 5
+                }
+            ]
+        },
+        options: {
+            scales: {
+                x: {
+                    stacked: true,
+                    ticks: { color: palette.muted },
+                    grid: { display: false }
+                },
+                y: {
+                    stacked: true,
+                    beginAtZero: true,
+                    max: 350,
+                    ticks: { color: palette.muted, stepSize: 50 },
+                    grid: { color: palette.grid },
+                    title: { display: true, text: "数量（個）", color: palette.muted }
+                }
+            }
+        }
+    });
+});
+</script>
+
 </body>
 </html>
