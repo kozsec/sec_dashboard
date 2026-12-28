@@ -1,305 +1,310 @@
 <!DOCTYPE html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>経常利益の推移 | Business Post</title><link rel="stylesheet" href="../../css/post.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/chart.css">
-  <style>
-     .data-note{margin:2mm 0 3mm;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.75} .chart-wrap{margin:3mm 0;padding:12px;border:1px solid #d7dee6;border-radius:12px;background:#fff} .chart-wrap canvas{width:100%;max-height:340px} .table-scroll{overflow-x:auto} .data-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0;white-space:nowrap} .data-table th,.data-table td{border:1px solid #d7dee6;padding:6px 8px;text-align:right} .data-table th{background:#f2f6f9;text-align:center} .data-table td:first-child{text-align:left} .source-list li{overflow-wrap:anywhere} @media print{.chart-wrap,.data-note,.data-table{break-inside:avoid}}
-  </style>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
-  </script>
-  <script src="../../js/chart.js">
-  </script>
-</head>
-<body>
-  <main class="book">
-    <article class="page cover-page">
-      <header class="cover-header">
-        <p class="cover-label">
-          BUSINESS POST
-        </p>
-        <div class="cover-line">
-        </div>
-        <h1>
-          経常利益の推移
-        </h1>
-        <p class="cover-title">
-          法人企業統計調査季報から見る企業規模別の収益動向
-        </p>
-        <p class="cover-description">
-          大企業と中小企業の利益は、景気や経済環境の変化に対してどのように動いてきたのか。
-        </p>
-        <div class="cover-bottom">
-          <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
-    </div>
-  </header>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">01</span>経常利益とは
-  </h1>
-  <p class="lead">
-    本業以外の営業外損益も含めた、企業の経常的な利益
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    経常利益の意味
-  </h2>
-  <p>
-    　経常利益は、企業が通常の事業活動を通じて得た利益を示す指標です。売上高から売上原価や販売費及び一般管理費を差し引いた営業利益に、営業外収益を加え、営業外費用を差し引いて算出します。
-  </p>
-  <div class="data-note">
-    <strong>経常利益 ＝ 営業利益 ＋ 営業外収益 − 営業外費用</strong>
-</div>
-<p>
-  　営業外収益には受取利息や受取配当金など、営業外費用には支払利息などが含まれます。そのため、経常利益は本業の収益力だけでなく、資金調達に伴う利息負担や保有資産から得られる収益なども反映します。
-</p>
-<h2>
-  営業利益との違い
-</h2>
-<p>
-  　営業利益は、企業の本業による利益を表します。一方、経常利益は営業利益に営業外損益を加減した利益です。例えば、借入金の多い企業では支払利息が大きくなり、営業利益に比べて経常利益が小さくなることがあります。
-</p>
-<p>
-  　企業規模別に経常利益を比較すると、企業の収益動向に加えて、金利や金融収支の影響も含めた違いを確認できます。
-</p>
-<h2>
-  今回の比較対象
-</h2>
-<ul>
-  <li>
-    大企業：資本金10億円以上
-  </li>
-  <li>
-    中小企業：資本金1,000万円以上1億円未満
-  </li>
-  <li>
-    全産業。ただし金融業・保険業を除く。
-  </li>
-</ul>
-<p>
-  　ここでの企業規模は、一般的な中小企業基本法上の定義ではなく、法人企業統計調査の資本金階層に基づく比較区分です。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>01</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">02</span>企業規模別の経常利益
-  </h1>
-  <p class="lead">
-    四半期ごとの利益額を比較する
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    四半期別の経常利益
-  </h2>
-  <p>
-    　次のグラフは、2024年1～3月期から2026年7～9月期までの経常利益を、企業規模別に示したものです。法人企業統計調査季報の公表値を兆円に換算しています。
-  </p>
-  <div class="chart-wrap">
-    <canvas id="quarterlyChart" aria-label="企業規模別の四半期経常利益"></canvas>
-</div>
-<p class="graph-note">
-  単位：兆円。各四半期の経常利益額。四半期ごとの季節性や一時的な変動を含みます。
-</p>
-<h2>
-  四半期の数値
-</h2>
-<div class="table-scroll">
-  <table class="data-table">
-    <thead>
-      <tr>
-        <th>
-          四半期
-        </th>
-        <th>
-          大企業
-        </th>
-        <th>
-          中堅企業
-        </th>
-        <th>
-          中小企業
-        </th>
-      </tr>
-    </thead>
-    <tbody id="quarterlyTable">
-    </tbody>
-  </table>
-</div>
-<div class="data-note">
-  中堅企業は資本金1億円以上10億円未満です。大企業・中小企業の比較を主軸にしつつ、統計表にある中間階層も参考として掲載しています。
-</div>
-<h2>
-  規模によって利益額は異なる
-</h2>
-<p>
-  　企業規模が大きいほど、企業数や事業規模、売上高なども大きくなるため、経常利益の総額も大きくなる傾向があります。利益総額だけで企業の収益性を判断することはできません。企業規模による違いを読む際は、売上高に対する利益率なども併せて確認する必要があります。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>02</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">03</span>短期的な変動をならす
-  </h1>
-  <p class="lead">
-    後方4四半期移動平均で基調を確認する
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    なぜ移動平均を使うのか
-  </h2>
-  <p>
-    　企業の利益には、季節的な要因や決算期ごとの変動が含まれます。例えば、業種によっては特定の四半期に売上や利益が集中します。そのため、単一四半期の数値だけでは、企業収益の基調を読み取りにくい場合があります。
-  </p>
-  <p>
-    　そこで、直近4四半期の経常利益を平均する「後方4四半期移動平均」を用います。各時点で直近1年分の四半期利益を平均することで、季節性や一時的な振れをある程度ならし、推移を見やすくします。
-  </p>
-  <div class="data-note">
-    <strong>後方4四半期移動平均</strong><br>当期と、その直前3四半期の経常利益を合計し、4で割った値。
-</div>
-<div class="chart-wrap">
-  <canvas id="averageChart" aria-label="企業規模別の後方4四半期移動平均"></canvas>
-</div>
-<p class="graph-note">
-  単位：兆円。2024年1～3月期から2026年7～9月期までの公表値を用いて計算。移動平均は4四半期分のデータがそろう2024年10～12月期から表示。
-</p>
-<h2>
-  移動平均の読み方
-</h2>
-<p>
-  　線が上向いていれば、直近1年間の平均的な経常利益が増加していることを示します。反対に線が下向いていれば、利益水準が低下していることを示します。
-</p>
-<p>
-  　ただし、移動平均は変化をなだらかにするため、急激な悪化や回復がグラフに表れるまで時間差が生じます。直近の変化を確認するときは、四半期ごとの数値も併せて見ることが重要です。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>03</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">04</span>経常利益の動きを読む
-  </h1>
-  <p class="lead">
-    利益額の差と、収益性の差を混同しない
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    大企業と中小企業の比較
-  </h2>
-  <p>
-    　大企業と中小企業では経常利益の総額に大きな差があります。しかし、この差は企業1社当たりの利益や、売上高に対する利益率の差をそのまま示すものではありません。企業数や企業規模の違いが総額に反映されているためです。
-  </p>
-  <p>
-    　企業規模別の収益力を比較する場合は、経常利益の総額に加えて、売上高経常利益率を確認すると理解が深まります。売上高経常利益率は、売上高に対して経常利益がどの程度あるかを示す指標です。
-  </p>
-  <div class="data-note">
-    <strong>売上高経常利益率 ＝ 経常利益 ÷ 売上高 × 100</strong>
-</div>
-<h2>
-  統計を見るときの注意点
-</h2>
-<ul>
-  <li>
-    四半期別調査の計数は、標本法人の仮決算に基づく推計値である。
-  </li>
-  <li>
-    四半期の利益には季節性があるため、単一四半期の比較だけで判断しない。
-  </li>
-  <li>
-    資本金階層は企業規模を比較するための統計上の区分であり、従業員数や売上高による区分とは異なる。
-  </li>
-  <li>
-    金融業・保険業を除く全産業の数値であり、すべての業種を含むわけではない。
-  </li>
-  <li>
-    2024年1～3月期以降のデータを掲載しているため、長期的な景気循環を分析する資料ではない。
-  </li>
-</ul>
-<h2>
-  まとめ
-</h2>
-<ul>
-  <li>
-    経常利益は、営業利益に営業外収益を加え、営業外費用を差し引いた利益である。
-  </li>
-  <li>
-    法人企業統計調査季報では、資本金階層別に企業収益を比較できる。
-  </li>
-  <li>
-    大企業と中小企業では経常利益の総額に差があるが、総額だけで収益性を判断できない。
-  </li>
-  <li>
-    後方4四半期移動平均を用いると、四半期ごとの変動をならして利益の基調を確認できる。
-  </li>
-</ul>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>04</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">05</span>参考資料・データ
-  </h1>
-  <p class="lead">
-    財務省の公表統計に基づく
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    データの出典
-  </h2>
-  <ul class="source-list">
-    <li>
-      財務省「法人企業統計調査・四半期別調査」第3表「経常利益の推移」（令和8年7～9月期）。
-    </li>
-    <li>
-      厚生労働省「労働経済の分析」掲載資料「法人企業統計による企業収益②（四半期）」。
-    </li>
-    <li>
-      中小企業庁「2024年版中小企業白書」第1-3-5図「経常利益の推移（企業規模別）」。長期的な推移と企業規模区分の参考。
-    </li>
-  </ul>
-  <h2>
-    データの範囲・加工方法
-  </h2>
-  <p>
-    　四半期別の経常利益は、各資料に掲載された金額（億円）を兆円に換算しています。移動平均は、各企業規模について直近4四半期の金額を単純平均して算出しています。公表資料にない数値を補間・推計していません。
-  </p>
-  <p>
-    　掲載期間は2024年1～3月期から2026年7～9月期です。長期系列を確認する場合は、財務省が案内するe-Statの時系列データを利用してください。時系列データは1954年4～6月期以降が掲載対象です。
-  </p>
-  <h2>
-    統計上の留意事項
-  </h2>
-  <p>
-    　財務省は、四半期別調査の計数が標本法人の仮決算に基づくこと、標本の抽出替えが行われる4～6月期は前期との単純比較が困難であること、2009年4～6月期に調査対象業種の見直しがあったことを説明しています。時系列を分析する際は、これらの点に留意する必要があります。
-  </p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>05</span>
-</footer>
-</article>
-</main>
-<script>
-   (() => { const labels = ['2024 Q1','2024 Q2','2024 Q3','2024 Q4','2025 Q1','2025 Q2','2025 Q3','2025 Q4','2026 Q1','2026 Q2','2026 Q3']; const series = { large: [13.6516,25.4157,14.6106,16.2227,13.8830,24.9814,17.5535,17.7112,17.3061,32.3187,20.0144], medium: [4.9086,4.4612,4.2556,5.3125,5.3105,4.6099,5.0428,5.2087,5.9048,5.8313,5.2185], small: [8.8677,5.8911,4.1461,7.1567,9.2759,6.2425,4.9422,7.1071,9.4162,6.5168,5.6032] }; const names = {large:'大企業（資本金10億円以上）',medium:'中堅企業（資本金1億円以上10億円未満）',small:'中小企業（資本金1,000万円以上1億円未満）'}; const palette = window.KozChart ? window.KozChart.palette : ['#2563eb','#48e0dc','#e39a42']; const colors = {large:'#2563eb',medium:'#48b9b2',small:'#e39a42'}; const avg = values => values.map((_,i) => i < 3 ? null : (values[i]+values[i-1]+values[i-2]+values[i-3])/4); const datasets = keys => keys.map(k => ({label:names[k],data:series[k],borderColor:colors[k],backgroundColor:colors[k],borderWidth:2.5,pointRadius:2.5,tension:.22,spanGaps:false})); const baseOptions = {responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:ctx=>ctx.dataset.label+': '+ctx.parsed.y.toFixed(2)+'兆円'}}},scales:{y:{beginAtZero:true,title:{display:true,text:'兆円'}},x:{ticks:{maxRotation:0,autoSkip:true,maxTicksLimit:8}}}}; document.getElementById('quarterlyChart').parentElement.style.height='330px'; document.getElementById('averageChart').parentElement.style.height='330px'; new Chart(document.getElementById('quarterlyChart'),{type:'line',data:{labels,datasets:datasets(['large','medium','small'])},options:baseOptions}); const avgDatasets = ['large','medium','small'].map(k=>({label:names[k],data:avg(series[k]),borderColor:colors[k],backgroundColor:colors[k],borderWidth:2.8,pointRadius:3,tension:.22,spanGaps:false})); new Chart(document.getElementById('averageChart'),{type:'line',data:{labels,datasets:avgDatasets},options:baseOptions}); const tbody=document.getElementById('quarterlyTable'); labels.forEach((label,i)=>{ const tr=document.createElement('tr'); [label,series.large[i].toFixed(2),series.medium[i].toFixed(2),series.small[i].toFixed(2)].forEach((v,j)=>{ const td=document.createElement('td');td.textContent=j===0?v:Number(v).toFixed(2);tr.appendChild(td); }); tbody.appendChild(tr); }); })();
-</script>
-</body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>経常利益の推移 | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/chart.css">
+    <style>
+       .data-note{margin:2mm 0 3mm;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.75} .chart-wrap{margin:3mm 0;padding:12px;border:1px solid #d7dee6;border-radius:12px;background:#fff} .chart-wrap canvas{width:100%;max-height:340px} .table-scroll{overflow-x:auto} .data-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0;white-space:nowrap} .data-table th,.data-table td{border:1px solid #d7dee6;padding:6px 8px;text-align:right} .data-table th{background:#f2f6f9;text-align:center} .data-table td:first-child{text-align:left} .source-list li{overflow-wrap:anywhere} @media print{.chart-wrap,.data-note,.data-table{break-inside:avoid}}
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
+    </script>
+    <script src="../../js/chart.js">
+    </script>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">
+            BUSINESS POST
+          </p>
+          <div class="cover-line">
+          </div>
+          <h1>
+             経常利益の推移
+          </h1>
+          <p class="cover-title">
+             法人企業統計調査季報から見る企業規模別の収益動向
+          </p>
+          <p class="cover-description">
+             大企業と中小企業の利益は、景気や経済環境の変化に対してどのように動いてきたのか。
+          </p>
+          <div class="cover-bottom">
+            <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
+          </div>
+        </header>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">01</span>経常利益とは
+          </h1>
+          <p class="lead">
+             本業以外の営業外損益も含めた、企業の経常的な利益
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             経常利益の意味
+          </h2>
+          <p>
+             　経常利益は、企業が通常の事業活動を通じて得た利益を示す指標です。売上高から売上原価や販売費及び一般管理費を差し引いた営業利益に、営業外収益を加え、営業外費用を差し引いて算出します。
+          </p>
+          <div class="data-note">
+            <strong>経常利益 ＝ 営業利益 ＋ 営業外収益 − 営業外費用</strong>
+          </div>
+          <p>
+             　営業外収益には受取利息や受取配当金など、営業外費用には支払利息などが含まれます。そのため、経常利益は本業の収益力だけでなく、資金調達に伴う利息負担や保有資産から得られる収益なども反映します。
+          </p>
+          <h2>
+             営業利益との違い
+          </h2>
+          <p>
+             　営業利益は、企業の本業による利益を表します。一方、経常利益は営業利益に営業外損益を加減した利益です。例えば、借入金の多い企業では支払利息が大きくなり、営業利益に比べて経常利益が小さくなることがあります。
+          </p>
+          <p>
+             　企業規模別に経常利益を比較すると、企業の収益動向に加えて、金利や金融収支の影響も含めた違いを確認できます。
+          </p>
+          <h2>
+             今回の比較対象
+          </h2>
+          <ul>
+            <li>
+               大企業：資本金10億円以上
+            </li>
+            <li>
+               中小企業：資本金1,000万円以上1億円未満
+            </li>
+            <li>
+               全産業。ただし金融業・保険業を除く。
+            </li>
+          </ul>
+          <p>
+             　ここでの企業規模は、一般的な中小企業基本法上の定義ではなく、法人企業統計調査の資本金階層に基づく比較区分です。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>01</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">02</span>企業規模別の経常利益
+          </h1>
+          <p class="lead">
+             四半期ごとの利益額を比較する
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             四半期別の経常利益
+          </h2>
+          <p>
+             　次のグラフは、2024年1～3月期から2026年7～9月期までの経常利益を、企業規模別に示したものです。法人企業統計調査季報の公表値を兆円に換算しています。
+          </p>
+          <div class="chart-wrap">
+            <canvas id="quarterlyChart" aria-label="企業規模別の四半期経常利益"></canvas>
+          </div>
+          <p class="graph-note">
+             単位：兆円。各四半期の経常利益額。四半期ごとの季節性や一時的な変動を含みます。
+          </p>
+          <h2>
+             四半期の数値
+          </h2>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>
+                     四半期
+                  </th>
+                  <th>
+                     大企業
+                  </th>
+                  <th>
+                     中堅企業
+                  </th>
+                  <th>
+                     中小企業
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="quarterlyTable">
+              </tbody>
+            </table>
+          </div>
+          <div class="data-note">
+             中堅企業は資本金1億円以上10億円未満です。大企業・中小企業の比較を主軸にしつつ、統計表にある中間階層も参考として掲載しています。
+          </div>
+          <h2>
+             規模によって利益額は異なる
+          </h2>
+          <p>
+             　企業規模が大きいほど、企業数や事業規模、売上高なども大きくなるため、経常利益の総額も大きくなる傾向があります。利益総額だけで企業の収益性を判断することはできません。企業規模による違いを読む際は、売上高に対する利益率なども併せて確認する必要があります。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>02</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">03</span>短期的な変動をならす
+          </h1>
+          <p class="lead">
+             後方4四半期移動平均で基調を確認する
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             なぜ移動平均を使うのか
+          </h2>
+          <p>
+             　企業の利益には、季節的な要因や決算期ごとの変動が含まれます。例えば、業種によっては特定の四半期に売上や利益が集中します。そのため、単一四半期の数値だけでは、企業収益の基調を読み取りにくい場合があります。
+          </p>
+          <p>
+             　そこで、直近4四半期の経常利益を平均する「後方4四半期移動平均」を用います。各時点で直近1年分の四半期利益を平均することで、季節性や一時的な振れをある程度ならし、推移を見やすくします。
+          </p>
+          <div class="data-note">
+            <strong>後方4四半期移動平均</strong><br>当期と、その直前3四半期の経常利益を合計し、4で割った値。
+          </div>
+          <div class="chart-wrap">
+            <canvas id="averageChart" aria-label="企業規模別の後方4四半期移動平均"></canvas>
+          </div>
+          <p class="graph-note">
+             単位：兆円。2024年1～3月期から2026年7～9月期までの公表値を用いて計算。移動平均は4四半期分のデータがそろう2024年10～12月期から表示。
+          </p>
+          <h2>
+             移動平均の読み方
+          </h2>
+          <p>
+             　線が上向いていれば、直近1年間の平均的な経常利益が増加していることを示します。反対に線が下向いていれば、利益水準が低下していることを示します。
+          </p>
+          <p>
+             　ただし、移動平均は変化をなだらかにするため、急激な悪化や回復がグラフに表れるまで時間差が生じます。直近の変化を確認するときは、四半期ごとの数値も併せて見ることが重要です。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>03</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">04</span>経常利益の動きを読む
+          </h1>
+          <p class="lead">
+             利益額の差と、収益性の差を混同しない
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             大企業と中小企業の比較
+          </h2>
+          <p>
+             　大企業と中小企業では経常利益の総額に大きな差があります。しかし、この差は企業1社当たりの利益や、売上高に対する利益率の差をそのまま示すものではありません。企業数や企業規模の違いが総額に反映されているためです。
+          </p>
+          <p>
+             　企業規模別の収益力を比較する場合は、経常利益の総額に加えて、売上高経常利益率を確認すると理解が深まります。売上高経常利益率は、売上高に対して経常利益がどの程度あるかを示す指標です。
+          </p>
+          <div class="data-note">
+            <strong>売上高経常利益率 ＝ 経常利益 ÷ 売上高 × 100</strong>
+          </div>
+          <h2>
+             統計を見るときの注意点
+          </h2>
+          <ul>
+            <li>
+               四半期別調査の計数は、標本法人の仮決算に基づく推計値である。
+            </li>
+            <li>
+               四半期の利益には季節性があるため、単一四半期の比較だけで判断しない。
+            </li>
+            <li>
+               資本金階層は企業規模を比較するための統計上の区分であり、従業員数や売上高による区分とは異なる。
+            </li>
+            <li>
+               金融業・保険業を除く全産業の数値であり、すべての業種を含むわけではない。
+            </li>
+            <li>
+               2024年1～3月期以降のデータを掲載しているため、長期的な景気循環を分析する資料ではない。
+            </li>
+          </ul>
+          <h2>
+             まとめ
+          </h2>
+          <ul>
+            <li>
+               経常利益は、営業利益に営業外収益を加え、営業外費用を差し引いた利益である。
+            </li>
+            <li>
+               法人企業統計調査季報では、資本金階層別に企業収益を比較できる。
+            </li>
+            <li>
+               大企業と中小企業では経常利益の総額に差があるが、総額だけで収益性を判断できない。
+            </li>
+            <li>
+               後方4四半期移動平均を用いると、四半期ごとの変動をならして利益の基調を確認できる。
+            </li>
+          </ul>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>04</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">05</span>参考資料・データ
+          </h1>
+          <p class="lead">
+             財務省の公表統計に基づく
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             データの出典
+          </h2>
+          <ul class="source-list">
+            <li>
+               財務省「法人企業統計調査・四半期別調査」第3表「経常利益の推移」（令和8年7～9月期）。
+            </li>
+            <li>
+               厚生労働省「労働経済の分析」掲載資料「法人企業統計による企業収益②（四半期）」。
+            </li>
+            <li>
+               中小企業庁「2024年版中小企業白書」第1-3-5図「経常利益の推移（企業規模別）」。長期的な推移と企業規模区分の参考。
+            </li>
+          </ul>
+          <h2>
+             データの範囲・加工方法
+          </h2>
+          <p>
+             　四半期別の経常利益は、各資料に掲載された金額（億円）を兆円に換算しています。移動平均は、各企業規模について直近4四半期の金額を単純平均して算出しています。公表資料にない数値を補間・推計していません。
+          </p>
+          <p>
+             　掲載期間は2024年1～3月期から2026年7～9月期です。長期系列を確認する場合は、財務省が案内するe-Statの時系列データを利用してください。時系列データは1954年4～6月期以降が掲載対象です。
+          </p>
+          <h2>
+             統計上の留意事項
+          </h2>
+          <p>
+             　財務省は、四半期別調査の計数が標本法人の仮決算に基づくこと、標本の抽出替えが行われる4～6月期は前期との単純比較が困難であること、2009年4～6月期に調査対象業種の見直しがあったことを説明しています。時系列を分析する際は、これらの点に留意する必要があります。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>05</span>
+        </footer>
+      </article>
+    </main>
+    <script>
+       (() => { const labels = ['2024 Q1','2024 Q2','2024 Q3','2024 Q4','2025 Q1','2025 Q2','2025 Q3','2025 Q4','2026 Q1','2026 Q2','2026 Q3']; const series = { large: [13.6516,25.4157,14.6106,16.2227,13.8830,24.9814,17.5535,17.7112,17.3061,32.3187,20.0144], medium: [4.9086,4.4612,4.2556,5.3125,5.3105,4.6099,5.0428,5.2087,5.9048,5.8313,5.2185], small: [8.8677,5.8911,4.1461,7.1567,9.2759,6.2425,4.9422,7.1071,9.4162,6.5168,5.6032] }; const names = {large:'大企業（資本金10億円以上）',medium:'中堅企業（資本金1億円以上10億円未満）',small:'中小企業（資本金1,000万円以上1億円未満）'}; const palette = window.KozChart ? window.KozChart.palette : ['#2563eb','#48e0dc','#e39a42']; const colors = {large:'#2563eb',medium:'#48b9b2',small:'#e39a42'}; const avg = values => values.map((_,i) => i < 3 ? null : (values[i]+values[i-1]+values[i-2]+values[i-3])/4); const datasets = keys => keys.map(k => ({label:names[k],data:series[k],borderColor:colors[k],backgroundColor:colors[k],borderWidth:2.5,pointRadius:2.5,tension:.22,spanGaps:false})); const baseOptions = {responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:ctx=>ctx.dataset.label+': '+ctx.parsed.y.toFixed(2)+'兆円'}}},scales:{y:{beginAtZero:true,title:{display:true,text:'兆円'}},x:{ticks:{maxRotation:0,autoSkip:true,maxTicksLimit:8}}}}; document.getElementById('quarterlyChart').parentElement.style.height='330px'; document.getElementById('averageChart').parentElement.style.height='330px'; new Chart(document.getElementById('quarterlyChart'),{type:'line',data:{labels,datasets:datasets(['large','medium','small'])},options:baseOptions}); const avgDatasets = ['large','medium','small'].map(k=>({label:names[k],data:avg(series[k]),borderColor:colors[k],backgroundColor:colors[k],borderWidth:2.8,pointRadius:3,tension:.22,spanGaps:false})); new Chart(document.getElementById('averageChart'),{type:'line',data:{labels,datasets:avgDatasets},options:baseOptions}); const tbody=document.getElementById('quarterlyTable'); labels.forEach((label,i)=>{ const tr=document.createElement('tr'); [label,series.large[i].toFixed(2),series.medium[i].toFixed(2),series.small[i].toFixed(2)].forEach((v,j)=>{ const td=document.createElement('td');td.textContent=j===0?v:Number(v).toFixed(2);tr.appendChild(td); }); tbody.appendChild(tr); }); })();
+    </script>
+  </body>
 </html>

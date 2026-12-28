@@ -1,301 +1,306 @@
 <!DOCTYPE html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>研究開発費の推移 | Business Post</title><link rel="stylesheet" href="../../css/post.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/chart.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
-  </script>
-  <script src="../../js/chart.js">
-  </script>
-  <style>
-     .rd-chart { height: 245px; margin: 3mm 0 2mm; padding: 12px; border: 1px solid #d7dee6; border-radius: 12px; background: linear-gradient(180deg,#fff 0%,#f8fafc 100%); box-shadow: 0 6px 20px rgb(23 32 51 / 5%); } .rd-chart-note { margin: 0 1mm 3mm; color: #657180; font-size: 8.5pt; line-height: 1.7; } .rd-stat-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:4mm 0; } .rd-stat { padding:4mm; border:1px solid #d7dee6; border-radius:10px; background:#f8fafc; } .rd-stat strong { display:block; color:#172033; font-size:23pt; line-height:1.25; } .rd-stat span { color:#657180; font-size:9pt; } .rd-callout { margin:4mm 0; padding:4mm 5mm; border-left:4px solid #48e0dc; border-radius:0 8px 8px 0; background:#f2f6f9; } .rd-callout strong { color:#244d70; } .source-list { padding-left:1.2em; font-size:9pt; line-height:1.8; overflow-wrap:anywhere; } .source-list a { color:#245f91; } @media(max-width:600px) { .rd-chart { height:260px; padding:8px; } .rd-stat strong {font-size:19pt;} .rd-stat-grid {gap:7px;} } @media print { .rd-chart,.rd-stat-grid,.rd-callout { break-inside:avoid; } }
-  </style>
-</head>
-<body>
-  <main class="book">
-    <article class="page cover-page">
-      <header class="cover-header">
-        <p class="cover-label">
-          BUSINESS POST
-        </p>
-        <div class="cover-line">
-        </div>
-        <h1>
-          研究開発費の推移
-        </h1>
-        <p class="cover-title">
-          大企業と中小企業の投資を比較する
-        </p>
-        <p class="cover-description">
-          企業活動基本調査から見る、約30年間の研究開発投資と売上高比率の変化
-        </p>
-        <div class="cover-bottom">
-          <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
-    </div>
-  </header>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">01</span>研究開発費を見る
-  </h1>
-  <p class="lead">
-    企業は将来の製品・サービスや生産技術のために、どれだけ投資しているのか
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    研究開発費とは
-  </h2>
-  <p>
-    　研究開発費は、新しい製品・サービスや製造方法などを生み出すための研究・開発活動に支出する費用です。企業にとって研究開発は、既存事業の競争力を維持するだけでなく、新たな市場や事業を生み出すための投資でもあります。
-  </p>
-  <p>
-    　ただし、研究開発の成果が製品化や売上につながるまでには時間がかかり、すべての研究が事業化されるわけではありません。そのため、研究開発費の増減だけで、企業の競争力や研究成果を直接判断することはできません。
-  </p>
-  <h2>
-    企業規模別に比較する
-  </h2>
-  <p>
-    　ここでは、経済産業省「企業活動基本調査」を基に中小企業庁が再編加工したデータを用い、大企業と中小企業の研究開発費を比較します。対象は1994年度から2022年度までの29年間です。
-  </p>
-  <p>
-    　企業規模の区分は、中小企業基本法上の定義によるものです。中小企業に該当しない企業を大企業として扱っています。
-  </p>
-  <div class="rd-callout">
-    <strong>この分析で見る2つの指標</strong>
-  <p>
-    ①研究開発費の総額：企業規模ごとの研究開発投資の規模
-  </p>
-  <p>
-    ②売上高研究開発費比率：売上高に対して研究開発費をどの程度支出しているか
-  </p>
-</div>
-<h2>
-  調査データの範囲
-</h2>
-<p>
-  　企業活動基本調査は、企業の事業活動を把握するために経済産業省が実施する基幹統計調査です。本記事の長期比較は、2025年版中小企業白書に掲載された再編加工データに基づきます。金額・比率は公表図表のデータに合わせ、小数第1位まで表示しています。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>01</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">02</span>研究開発費の総額
-  </h1>
-  <p class="lead">
-    大企業は規模を拡大し、中小企業は近年増加している
-  </p>
-</header>
-<section class="article-section">
-  <div class="rd-stat-grid">
-    <div class="rd-stat">
-      <span>大企業・2022年度</span><strong>16.2兆円</strong><span>1994年度：7.4兆円</span>
-</div>
-<div class="rd-stat">
-  <span>中小企業・2022年度</span><strong>1.4兆円</strong><span>1994年度：0.5兆円</span>
-</div>
-</div>
-<div class="rd-chart">
-  <canvas id="rdTotalChart" role="img" aria-label="1994年度から2022年度までの大企業と中小企業の研究開発費総額の推移"></canvas>
-</div>
-<p class="rd-chart-note">
-  資料：経済産業省「企業活動基本調査」再編加工。単位は兆円。各年度の値は小数第1位。横軸は年度。
-</p>
-<h2>
-  大企業の研究開発費
-</h2>
-<p>
-  　大企業の研究開発費は、1994年度の7.4兆円から増加し、2008年度には12.3兆円となりました。2009年度には9.8兆円まで低下していますが、その後は再び増加傾向となり、2022年度には16.2兆円に達しています。
-</p>
-<p>
-  　長期的には、研究開発費の規模を大きく拡大してきたことが分かります。一方、年度によって増減があり、特に2009年度には大きな落ち込みが見られます。
-</p>
-<h2>
-  中小企業の研究開発費
-</h2>
-<p>
-  　中小企業の研究開発費は、1994年度から長期間にわたり0.5～0.8兆円程度で推移してきました。2021年度には0.9兆円、2022年度には1.4兆円となり、直近で増加しています。
-</p>
-<div class="rd-callout">
-  <strong>読み取れること</strong>
-<p>
-  大企業と中小企業では研究開発費の総額に大きな差があります。ただし、中小企業の研究開発費も直近では増加しており、長期的な横ばいから変化が見られます。
-</p>
-</div>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>02</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">03</span>売上高研究開発費比率
-  </h1>
-  <p class="lead">
-    売上高に対して、どの程度を研究開発に支出しているか
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    総額だけでは分からないこと
-  </h2>
-  <p>
-    　研究開発費の総額は、企業規模が大きいほど大きくなりやすい指標です。そこで、企業の売上高に対する研究開発費の割合も確認します。この比率を見ることで、売上高の規模の違いをある程度考慮して、研究開発への支出水準を比較できます。
-  </p>
-  <div class="rd-stat-grid">
-    <div class="rd-stat">
-      <span>大企業・2022年度</span><strong>2.6%</strong><span>2021年度：2.7%</span>
-</div>
-<div class="rd-stat">
-  <span>中小企業・2022年度</span><strong>0.7%</strong><span>2021年度：0.5%</span>
-</div>
-</div>
-<div class="rd-chart">
-  <canvas id="rdRatioChart" role="img" aria-label="1994年度から2022年度までの大企業と中小企業の売上高研究開発費比率の推移"></canvas>
-</div>
-<p class="rd-chart-note">
-  売上高研究開発費比率＝研究開発費÷売上高×100。単位は％。資料：経済産業省「企業活動基本調査」再編加工。
-</p>
-<h2>
-  大企業の比率
-</h2>
-<p>
-  　大企業の売上高研究開発費比率は、1994年度の1.6％から上昇し、2020年度と2021年度には2.7％となりました。2022年度は2.6％に低下しています。研究開発費の総額は2022年度も増加していますが、売上高に対する比率は前年を下回っています。
-</p>
-<h2>
-  中小企業の比率
-</h2>
-<p>
-  　中小企業の比率は、長期間おおむね0.4～0.5％で推移してきました。2022年度には0.7％となり、直近で上昇しています。研究開発費の総額だけでなく、売上高に対する比率にも増加が表れています。
-</p>
-<div class="rd-callout">
-  <strong>総額と比率は異なる動きをする</strong>
-<p>
-  2022年度は、大企業の研究開発費総額が増加する一方で、売上高研究開発費比率は低下しました。中小企業では、総額・比率の両方が上昇しています。
-</p>
-</div>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>03</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">04</span>企業規模による違いを考える
-  </h1>
-  <p class="lead">
-    投資額の差と、投資の強さを分けて捉える
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    研究開発費の総額には大きな差がある
-  </h2>
-  <p>
-    　2022年度の研究開発費は、大企業が16.2兆円、中小企業が1.4兆円です。大企業の総額は中小企業の約11.6倍に相当します。研究開発には専門人材、設備、研究施設、長期的な資金負担などが必要となるため、企業規模による経営資源の差が投資総額にも表れていると考えられます。
-  </p>
-  <h2>
-    比率で見ても差は残る
-  </h2>
-  <p>
-    　売上高研究開発費比率は、2022年度に大企業が2.6％、中小企業が0.7％です。売上高の規模を考慮しても、大企業の方が研究開発に支出する割合は高いことが分かります。
-  </p>
-  <p>
-    　ただし、中小企業の比率は2020年度の0.4％から2022年度の0.7％へ上昇しています。中小企業の研究開発投資は、総額・売上高比率の両面で直近の増加が確認できます。
-  </p>
-  <h2>
-    研究開発費の増加は成果を意味するか
-  </h2>
-  <p>
-    　研究開発費の増加は、研究開発活動への投入が増えたことを示します。しかし、それだけで技術力や生産性、売上高、利益が向上したとは判断できません。研究開発の成果が事業化されるまでには時間がかかり、成果が市場で評価されるかどうかも別の問題です。
-  </p>
-  <p>
-    　研究開発投資を評価するには、研究開発費の推移だけでなく、新製品・新サービスの売上、特許などの知的財産、製造工程の改善、生産性、利益への寄与なども合わせて見る必要があります。
-  </p>
-  <div class="rd-callout">
-    <strong>このデータから言えること・言えないこと</strong>
-  <p>
-    言えること：企業規模別の研究開発費総額と売上高比率の推移、直近の増減。
-  </p>
-  <p>
-    言えないこと：研究開発費の増加が、企業の成長や競争力向上を直接引き起こしたという因果関係。
-  </p>
-</div>
-<h2>
-  まとめ
-</h2>
-<ul>
-  <li>
-    大企業の研究開発費は、長期的に増加して2022年度に16.2兆円。
-  </li>
-  <li>
-    中小企業は長期間横ばいで推移した後、2021年度以降に増加し、2022年度に1.4兆円。
-  </li>
-  <li>
-    売上高研究開発費比率は、大企業2.6％、中小企業0.7％。
-  </li>
-  <li>
-    中小企業では、研究開発費総額と売上高比率の双方に直近の上昇が見られる。
-  </li>
-  <li>
-    研究開発費は投資の投入額であり、成果を評価するには別の指標も必要。
-  </li>
-</ul>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>04</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">05</span>参考資料
-  </h1>
-  <p class="lead">
-    本記事で使用した統計・公表資料
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    統計データ
-  </h2>
-  <ul class="source-list">
-    <li>
-      経済産業省「企業活動基本調査」
-    </li>
-    <li>
-      中小企業庁『2025年版 中小企業白書』第2部 第2章 第3節「スケールアップに向けた投資行動と海外展開」第2-2-69図「研究開発費の推移（企業規模別）」、第2-2-70図「売上高比研究開発費の推移（企業規模別）」
-    </li>
-    <li>
-      <a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_2_3.html" target="_blank" rel="noopener">中小企業白書 2025年版・該当節（中小企業庁）</a>
-  </li>
-  <li>
-    <a href="https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004062626" target="_blank" rel="noopener">経済産業省企業活動基本調査・e-Stat統計表（研究開発に関する表）</a>
-</li>
-</ul>
-<h2>
-  データの注記
-</h2>
-<p>
-  　本記事の長期時系列グラフは、2025年版中小企業白書に掲載された「企業活動基本調査」の再編加工データに基づきます。企業規模の分類は中小企業基本法上の定義によります。研究開発費の総額は兆円、売上高研究開発費比率は％で表示しています。値は公表データに合わせて小数第1位に丸めています。
-</p>
-<p>
-  　e-Statで公開されている企業活動基本調査の研究開発関連表は、調査年ごとの産業別集計表です。本記事の企業規模別長期比較は、中小企業白書の再編加工系列を使用しており、e-Statの産業別表をそのまま企業規模別データとして扱ったものではありません。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>05</span>
-</footer>
-</article>
-</main>
-<script>
-   (function () { const years = ["1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022"]; const smallTotal = [0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.7,0.7,0.7,0.8,0.8,0.7,0.7,0.7,0.7,0.7,0.9,1.4]; const largeTotal = [7.4,8.1,8.5,9.0,9.1,8.9,9.4,9.7,9.5,9.6,10.2,10.7,11.9,11.9,12.3,9.8,10.8,11.0,11.4,11.8,13.3,13.7,13.3,14.2,14.3,14.5,14.0,15.1,16.2]; const smallRatio = [0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.5,0.5,0.5,0.4,0.4,0.4,0.4,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.4,0.4,0.4,0.4,0.5,0.7]; const largeRatio = [1.6,1.7,1.7,1.9,2.0,2.0,1.9,2.0,2.0,2.0,1.9,2.0,2.1,2.0,2.2,2.0,2.1,2.1,2.1,2.1,2.4,2.5,2.5,2.5,2.5,2.6,2.7,2.7,2.6]; const p = window.KozChart.palette; const common = {borderWidth:2.5, pointRadius:2, pointHoverRadius:5, tension:0.22}; const xTicks = {color:p.muted, maxRotation:0, autoSkip:true, maxTicksLimit:15}; window.KozChart.create(document.getElementById("rdTotalChart"), { type:"line", data:{labels:years,datasets:[ {label:"大企業",data:largeTotal,borderColor:p.blue,backgroundColor:p.blue,...common}, {label:"中小企業",data:smallTotal,borderColor:"#e39a42",backgroundColor:"#e39a42",...common} ]}, options:{scales:{x:{ticks:xTicks,title:{display:true,text:"年度",color:p.muted}},y:{beginAtZero:true,max:18,title:{display:true,text:"研究開発費（兆円）",color:p.muted},ticks:{color:p.muted},grid:{color:p.grid}}}} }); window.KozChart.create(document.getElementById("rdRatioChart"), { type:"line", data:{labels:years,datasets:[ {label:"大企業",data:largeRatio,borderColor:p.blue,backgroundColor:p.blue,...common}, {label:"中小企業",data:smallRatio,borderColor:"#e39a42",backgroundColor:"#e39a42",...common} ]}, options:{scales:{x:{ticks:xTicks,title:{display:true,text:"年度",color:p.muted}},y:{beginAtZero:true,max:3,title:{display:true,text:"売上高研究開発費比率（％）",color:p.muted},ticks:{color:p.muted,callback:value=>value.toFixed(1)+"%"},grid:{color:p.grid}}}} }); })();
-</script>
-</body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>研究開発費の推移 | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/chart.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
+    </script>
+    <script src="../../js/chart.js">
+    </script>
+    <style>
+       .rd-chart { height: 245px; margin: 3mm 0 2mm; padding: 12px; border: 1px solid #d7dee6; border-radius: 12px; background: linear-gradient(180deg,#fff 0%,#f8fafc 100%); box-shadow: 0 6px 20px rgb(23 32 51 / 5%); } .rd-chart-note { margin: 0 1mm 3mm; color: #657180; font-size: 8.5pt; line-height: 1.7; } .rd-stat-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:4mm 0; } .rd-stat { padding:4mm; border:1px solid #d7dee6; border-radius:10px; background:#f8fafc; } .rd-stat strong { display:block; color:#172033; font-size:23pt; line-height:1.25; } .rd-stat span { color:#657180; font-size:9pt; } .rd-callout { margin:4mm 0; padding:4mm 5mm; border-left:4px solid #48e0dc; border-radius:0 8px 8px 0; background:#f2f6f9; } .rd-callout strong { color:#244d70; } .source-list { padding-left:1.2em; font-size:9pt; line-height:1.8; overflow-wrap:anywhere; } .source-list a { color:#245f91; } @media(max-width:600px) { .rd-chart { height:260px; padding:8px; } .rd-stat strong {font-size:19pt;} .rd-stat-grid {gap:7px;} } @media print { .rd-chart,.rd-stat-grid,.rd-callout { break-inside:avoid; } }
+    </style>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">
+            BUSINESS POST
+          </p>
+          <div class="cover-line">
+          </div>
+          <h1>
+             研究開発費の推移
+          </h1>
+          <p class="cover-title">
+             大企業と中小企業の投資を比較する
+          </p>
+          <p class="cover-description">
+             企業活動基本調査から見る、約30年間の研究開発投資と売上高比率の変化
+          </p>
+          <div class="cover-bottom">
+            <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
+          </div>
+        </header>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">01</span>研究開発費を見る
+          </h1>
+          <p class="lead">
+             企業は将来の製品・サービスや生産技術のために、どれだけ投資しているのか
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             研究開発費とは
+          </h2>
+          <p>
+             　研究開発費は、新しい製品・サービスや製造方法などを生み出すための研究・開発活動に支出する費用です。企業にとって研究開発は、既存事業の競争力を維持するだけでなく、新たな市場や事業を生み出すための投資でもあります。
+          </p>
+          <p>
+             　ただし、研究開発の成果が製品化や売上につながるまでには時間がかかり、すべての研究が事業化されるわけではありません。そのため、研究開発費の増減だけで、企業の競争力や研究成果を直接判断することはできません。
+          </p>
+          <h2>
+             企業規模別に比較する
+          </h2>
+          <p>
+             　ここでは、経済産業省「企業活動基本調査」を基に中小企業庁が再編加工したデータを用い、大企業と中小企業の研究開発費を比較します。対象は1994年度から2022年度までの29年間です。
+          </p>
+          <p>
+             　企業規模の区分は、中小企業基本法上の定義によるものです。中小企業に該当しない企業を大企業として扱っています。
+          </p>
+          <div class="rd-callout">
+            <strong>この分析で見る2つの指標</strong>
+            <p>
+               ①研究開発費の総額：企業規模ごとの研究開発投資の規模
+            </p>
+            <p>
+               ②売上高研究開発費比率：売上高に対して研究開発費をどの程度支出しているか
+            </p>
+          </div>
+          <h2>
+             調査データの範囲
+          </h2>
+          <p>
+             　企業活動基本調査は、企業の事業活動を把握するために経済産業省が実施する基幹統計調査です。本記事の長期比較は、2025年版中小企業白書に掲載された再編加工データに基づきます。金額・比率は公表図表のデータに合わせ、小数第1位まで表示しています。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>01</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">02</span>研究開発費の総額
+          </h1>
+          <p class="lead">
+             大企業は規模を拡大し、中小企業は近年増加している
+          </p>
+        </header>
+        <section class="article-section">
+          <div class="rd-stat-grid">
+            <div class="rd-stat">
+              <span>大企業・2022年度</span><strong>16.2兆円</strong><span>1994年度：7.4兆円</span>
+            </div>
+            <div class="rd-stat">
+              <span>中小企業・2022年度</span><strong>1.4兆円</strong><span>1994年度：0.5兆円</span>
+            </div>
+          </div>
+          <div class="rd-chart">
+            <canvas id="rdTotalChart" role="img" aria-label="1994年度から2022年度までの大企業と中小企業の研究開発費総額の推移"></canvas>
+          </div>
+          <p class="rd-chart-note">
+             資料：経済産業省「企業活動基本調査」再編加工。単位は兆円。各年度の値は小数第1位。横軸は年度。
+          </p>
+          <h2>
+             大企業の研究開発費
+          </h2>
+          <p>
+             　大企業の研究開発費は、1994年度の7.4兆円から増加し、2008年度には12.3兆円となりました。2009年度には9.8兆円まで低下していますが、その後は再び増加傾向となり、2022年度には16.2兆円に達しています。
+          </p>
+          <p>
+             　長期的には、研究開発費の規模を大きく拡大してきたことが分かります。一方、年度によって増減があり、特に2009年度には大きな落ち込みが見られます。
+          </p>
+          <h2>
+             中小企業の研究開発費
+          </h2>
+          <p>
+             　中小企業の研究開発費は、1994年度から長期間にわたり0.5～0.8兆円程度で推移してきました。2021年度には0.9兆円、2022年度には1.4兆円となり、直近で増加しています。
+          </p>
+          <div class="rd-callout">
+            <strong>読み取れること</strong>
+            <p>
+               大企業と中小企業では研究開発費の総額に大きな差があります。ただし、中小企業の研究開発費も直近では増加しており、長期的な横ばいから変化が見られます。
+            </p>
+          </div>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>02</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">03</span>売上高研究開発費比率
+          </h1>
+          <p class="lead">
+             売上高に対して、どの程度を研究開発に支出しているか
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             総額だけでは分からないこと
+          </h2>
+          <p>
+             　研究開発費の総額は、企業規模が大きいほど大きくなりやすい指標です。そこで、企業の売上高に対する研究開発費の割合も確認します。この比率を見ることで、売上高の規模の違いをある程度考慮して、研究開発への支出水準を比較できます。
+          </p>
+          <div class="rd-stat-grid">
+            <div class="rd-stat">
+              <span>大企業・2022年度</span><strong>2.6%</strong><span>2021年度：2.7%</span>
+            </div>
+            <div class="rd-stat">
+              <span>中小企業・2022年度</span><strong>0.7%</strong><span>2021年度：0.5%</span>
+            </div>
+          </div>
+          <div class="rd-chart">
+            <canvas id="rdRatioChart" role="img" aria-label="1994年度から2022年度までの大企業と中小企業の売上高研究開発費比率の推移"></canvas>
+          </div>
+          <p class="rd-chart-note">
+             売上高研究開発費比率＝研究開発費÷売上高×100。単位は％。資料：経済産業省「企業活動基本調査」再編加工。
+          </p>
+          <h2>
+             大企業の比率
+          </h2>
+          <p>
+             　大企業の売上高研究開発費比率は、1994年度の1.6％から上昇し、2020年度と2021年度には2.7％となりました。2022年度は2.6％に低下しています。研究開発費の総額は2022年度も増加していますが、売上高に対する比率は前年を下回っています。
+          </p>
+          <h2>
+             中小企業の比率
+          </h2>
+          <p>
+             　中小企業の比率は、長期間おおむね0.4～0.5％で推移してきました。2022年度には0.7％となり、直近で上昇しています。研究開発費の総額だけでなく、売上高に対する比率にも増加が表れています。
+          </p>
+          <div class="rd-callout">
+            <strong>総額と比率は異なる動きをする</strong>
+            <p>
+               2022年度は、大企業の研究開発費総額が増加する一方で、売上高研究開発費比率は低下しました。中小企業では、総額・比率の両方が上昇しています。
+            </p>
+          </div>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>03</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">04</span>企業規模による違いを考える
+          </h1>
+          <p class="lead">
+             投資額の差と、投資の強さを分けて捉える
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             研究開発費の総額には大きな差がある
+          </h2>
+          <p>
+             　2022年度の研究開発費は、大企業が16.2兆円、中小企業が1.4兆円です。大企業の総額は中小企業の約11.6倍に相当します。研究開発には専門人材、設備、研究施設、長期的な資金負担などが必要となるため、企業規模による経営資源の差が投資総額にも表れていると考えられます。
+          </p>
+          <h2>
+             比率で見ても差は残る
+          </h2>
+          <p>
+             　売上高研究開発費比率は、2022年度に大企業が2.6％、中小企業が0.7％です。売上高の規模を考慮しても、大企業の方が研究開発に支出する割合は高いことが分かります。
+          </p>
+          <p>
+             　ただし、中小企業の比率は2020年度の0.4％から2022年度の0.7％へ上昇しています。中小企業の研究開発投資は、総額・売上高比率の両面で直近の増加が確認できます。
+          </p>
+          <h2>
+             研究開発費の増加は成果を意味するか
+          </h2>
+          <p>
+             　研究開発費の増加は、研究開発活動への投入が増えたことを示します。しかし、それだけで技術力や生産性、売上高、利益が向上したとは判断できません。研究開発の成果が事業化されるまでには時間がかかり、成果が市場で評価されるかどうかも別の問題です。
+          </p>
+          <p>
+             　研究開発投資を評価するには、研究開発費の推移だけでなく、新製品・新サービスの売上、特許などの知的財産、製造工程の改善、生産性、利益への寄与なども合わせて見る必要があります。
+          </p>
+          <div class="rd-callout">
+            <strong>このデータから言えること・言えないこと</strong>
+            <p>
+               言えること：企業規模別の研究開発費総額と売上高比率の推移、直近の増減。
+            </p>
+            <p>
+               言えないこと：研究開発費の増加が、企業の成長や競争力向上を直接引き起こしたという因果関係。
+            </p>
+          </div>
+          <h2>
+             まとめ
+          </h2>
+          <ul>
+            <li>
+               大企業の研究開発費は、長期的に増加して2022年度に16.2兆円。
+            </li>
+            <li>
+               中小企業は長期間横ばいで推移した後、2021年度以降に増加し、2022年度に1.4兆円。
+            </li>
+            <li>
+               売上高研究開発費比率は、大企業2.6％、中小企業0.7％。
+            </li>
+            <li>
+               中小企業では、研究開発費総額と売上高比率の双方に直近の上昇が見られる。
+            </li>
+            <li>
+               研究開発費は投資の投入額であり、成果を評価するには別の指標も必要。
+            </li>
+          </ul>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>04</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">05</span>参考資料
+          </h1>
+          <p class="lead">
+             本記事で使用した統計・公表資料
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             統計データ
+          </h2>
+          <ul class="source-list">
+            <li>
+               経済産業省「企業活動基本調査」
+            </li>
+            <li>
+               中小企業庁『2025年版 中小企業白書』第2部 第2章 第3節「スケールアップに向けた投資行動と海外展開」第2-2-69図「研究開発費の推移（企業規模別）」、第2-2-70図「売上高比研究開発費の推移（企業規模別）」
+            </li>
+            <li>
+              <a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_2_3.html" target="_blank" rel="noopener">中小企業白書 2025年版・該当節（中小企業庁）</a>
+            </li>
+            <li>
+              <a href="https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004062626" target="_blank" rel="noopener">経済産業省企業活動基本調査・e-Stat統計表（研究開発に関する表）</a>
+            </li>
+          </ul>
+          <h2>
+             データの注記
+          </h2>
+          <p>
+             　本記事の長期時系列グラフは、2025年版中小企業白書に掲載された「企業活動基本調査」の再編加工データに基づきます。企業規模の分類は中小企業基本法上の定義によります。研究開発費の総額は兆円、売上高研究開発費比率は％で表示しています。値は公表データに合わせて小数第1位に丸めています。
+          </p>
+          <p>
+             　e-Statで公開されている企業活動基本調査の研究開発関連表は、調査年ごとの産業別集計表です。本記事の企業規模別長期比較は、中小企業白書の再編加工系列を使用しており、e-Statの産業別表をそのまま企業規模別データとして扱ったものではありません。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>05</span>
+        </footer>
+      </article>
+    </main>
+    <script>
+       (function () { const years = ["1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022"]; const smallTotal = [0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.7,0.7,0.7,0.8,0.8,0.7,0.7,0.7,0.7,0.7,0.9,1.4]; const largeTotal = [7.4,8.1,8.5,9.0,9.1,8.9,9.4,9.7,9.5,9.6,10.2,10.7,11.9,11.9,12.3,9.8,10.8,11.0,11.4,11.8,13.3,13.7,13.3,14.2,14.3,14.5,14.0,15.1,16.2]; const smallRatio = [0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.5,0.5,0.5,0.4,0.4,0.4,0.4,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.4,0.4,0.4,0.4,0.5,0.7]; const largeRatio = [1.6,1.7,1.7,1.9,2.0,2.0,1.9,2.0,2.0,2.0,1.9,2.0,2.1,2.0,2.2,2.0,2.1,2.1,2.1,2.1,2.4,2.5,2.5,2.5,2.5,2.6,2.7,2.7,2.6]; const p = window.KozChart.palette; const common = {borderWidth:2.5, pointRadius:2, pointHoverRadius:5, tension:0.22}; const xTicks = {color:p.muted, maxRotation:0, autoSkip:true, maxTicksLimit:15}; window.KozChart.create(document.getElementById("rdTotalChart"), { type:"line", data:{labels:years,datasets:[ {label:"大企業",data:largeTotal,borderColor:p.blue,backgroundColor:p.blue,...common}, {label:"中小企業",data:smallTotal,borderColor:"#e39a42",backgroundColor:"#e39a42",...common} ]}, options:{scales:{x:{ticks:xTicks,title:{display:true,text:"年度",color:p.muted}},y:{beginAtZero:true,max:18,title:{display:true,text:"研究開発費（兆円）",color:p.muted},ticks:{color:p.muted},grid:{color:p.grid}}}} }); window.KozChart.create(document.getElementById("rdRatioChart"), { type:"line", data:{labels:years,datasets:[ {label:"大企業",data:largeRatio,borderColor:p.blue,backgroundColor:p.blue,...common}, {label:"中小企業",data:smallRatio,borderColor:"#e39a42",backgroundColor:"#e39a42",...common} ]}, options:{scales:{x:{ticks:xTicks,title:{display:true,text:"年度",color:p.muted}},y:{beginAtZero:true,max:3,title:{display:true,text:"売上高研究開発費比率（％）",color:p.muted},ticks:{color:p.muted,callback:value=>value.toFixed(1)+"%"},grid:{color:p.grid}}}} }); })();
+    </script>
+  </body>
 </html>

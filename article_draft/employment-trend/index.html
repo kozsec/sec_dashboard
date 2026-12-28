@@ -1,394 +1,399 @@
 <!DOCTYPE html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>就業者数の推移 | Business Post</title><link rel="stylesheet" href="../../css/post.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/chart.css">
-  <style>
-     .data-note{margin:3mm 0;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.75} .chart-wrap{height:270px;margin:3mm 0;padding:12px;border:1px solid #d7dee6;border-radius:12px;background:#fff} .chart-wrap.tall{height:310px} .chart-wrap canvas{width:100%;height:100%} .table-scroll{overflow-x:auto} .data-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0;white-space:nowrap} .data-table th,.data-table td{border:1px solid #d7dee6;padding:6px 8px;text-align:right} .data-table th{background:#f2f6f9;text-align:center} .data-table td:first-child{text-align:left} .source-list li{overflow-wrap:anywhere} .key-number{font-size:20pt;font-weight:700;color:#244d70;line-height:1.3} .key-label{font-size:8.5pt;color:#687386} .key-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4mm 0} .key-card{padding:4mm;border:1px solid #d7dee6;border-radius:10px;background:#fff} @media(max-width:600px){.chart-wrap{height:245px}.chart-wrap.tall{height:280px}.key-number{font-size:17pt}} @media print{.chart-wrap,.data-note,.data-table,.key-card{break-inside:avoid}}
-  </style>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
-  </script>
-  <script src="../../js/chart.js">
-  </script>
-</head>
-<body>
-  <main class="book">
-    <article class="page cover-page">
-      <header class="cover-header">
-        <p class="cover-label">
-          BUSINESS POST
-        </p>
-        <div class="cover-line">
-        </div>
-        <h1>
-          就業者数の推移
-        </h1>
-        <p class="cover-title">
-          労働力調査から見る全産業と製造業
-        </p>
-        <p class="cover-description">
-          女性の就業拡大は、働く人の数をどのように変えてきたのか。産業全体と製造業を分けて確認する。
-        </p>
-        <div class="cover-bottom">
-          <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
-    </div>
-  </header>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">01</span>就業者数を見る
-  </h1>
-  <p class="lead">
-    働いている人の人数と、その内訳を確認する
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    就業者とは
-  </h2>
-  <p>
-    　労働力調査における就業者は、調査期間中に収入を伴う仕事を少しでもした者、または仕事を持ちながら休業していた者などを指します。会社員だけでなく、自営業主や家族従業者なども含みます。
-  </p>
-  <p>
-    　就業者数は、労働市場で実際に働いている人の規模を示す指標です。働く人が増えたかどうかを見るときは、男女別の人数を確認することが重要です。女性比率が上昇していても、女性の人数そのものが増えたとは限らないためです。
-  </p>
-  <h2>
-    今回の比較
-  </h2>
-  <ul>
-    <li>
-      全産業：産業全体の就業者数を男女別に確認
-    </li>
-    <li>
-      製造業：製造業の就業者数を男女別に確認
-    </li>
-    <li>
-      期間：全産業は2005～2025年、製造業は2002～2025年
-    </li>
-    <li>
-      単位：万人。各年の平均値
-    </li>
-  </ul>
-  <div class="data-note">
-    「就業者数」と「雇用者数」は異なります。就業者数には自営業主や家族従業者も含まれます。本記事では労働力調査の就業者数を使用します。
-  </div>
-  <h2>
-    最初に押さえたいポイント
-  </h2>
-  <p>
-    　全産業では、女性就業者数が増加してきました。一方、製造業では女性就業者数も男性就業者数も、長期的には減少しています。同じ「働く女性の増加」というテーマでも、産業全体と製造業では異なる動きが見られます。
-  </p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>01</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">02</span>全産業の就業者数
-  </h1>
-  <p class="lead">
-    女性の就業者数が増え、全体を押し上げてきた
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    男女別の就業者数
-  </h2>
-  <p>
-    　全産業の就業者数を男女別に見ると、女性は増加傾向で推移しています。男性は長期的には大きく増えておらず、近年はおおむね横ばいです。女性の増加が、就業者総数の拡大を支えていることが分かります。
-  </p>
-  <div class="chart-wrap tall">
-    <canvas id="allIndustryChart" aria-label="全産業の男女別就業者数の推移"></canvas>
-</div>
-<p class="graph-note">
-  単位：万人。年平均。2005～2025年。男女別の折れ線。
-</p>
-<h2>
-  変化の大きさ
-</h2>
-<div class="key-grid">
-  <div class="key-card">
-    <div class="key-label">
-      女性（2005年→2025年）
-    </div>
-    <div class="key-number">
-      +493万人
-    </div>
-    <div class="key-label">
-      2,633万人 → 3,126万人
-    </div>
-  </div>
-  <div class="key-card">
-    <div class="key-label">
-      男性（2005年→2025年）
-    </div>
-    <div class="key-number">
-      −21万人
-    </div>
-    <div class="key-label">
-      3,723万人 → 3,702万人
-    </div>
-  </div>
-</div>
-<p>
-  　この期間の就業者数の増加は、ほぼ女性の増加によって説明できます。女性の就業機会の拡大や就業継続の進展が、労働市場全体の変化に大きく関わっていると考えられます。
-</p>
-<h2>
-  女性の構成比
-</h2>
-<p>
-  　女性の就業者数が増えた結果、全産業の就業者に占める女性の割合も上昇しています。2005年は約41.4％でしたが、2025年には約45.8％となりました。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>02</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">03</span>製造業の就業者数
-  </h1>
-  <p class="lead">
-    女性の就業者数も、男性と同じく減少傾向
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    男女別の就業者数
-  </h2>
-  <p>
-    　製造業では、2002年から2025年にかけて男女ともに就業者数が減少しています。女性の就業者数は2002年の403万人から2025年の318万人へ減少しました。男性も798万人から715万人へ減少しています。
-  </p>
-  <div class="chart-wrap tall">
-    <canvas id="manufacturingChart" aria-label="製造業の男女別就業者数の推移"></canvas>
-</div>
-<p class="graph-note">
-  単位：万人。年平均。2002～2025年。2011年は東日本大震災の影響により補完推計値。
-</p>
-<h2>
-  変化の大きさ
-</h2>
-<div class="key-grid">
-  <div class="key-card">
-    <div class="key-label">
-      女性（2002年→2025年）
-    </div>
-    <div class="key-number">
-      −85万人
-    </div>
-    <div class="key-label">
-      403万人 → 318万人
-    </div>
-  </div>
-  <div class="key-card">
-    <div class="key-label">
-      男性（2002年→2025年）
-    </div>
-    <div class="key-number">
-      −83万人
-    </div>
-    <div class="key-label">
-      798万人 → 715万人
-    </div>
-  </div>
-</div>
-<p>
-  　製造業では、女性の就業者数が増えているわけではありません。女性比率は2002年の33.5％から2025年には約30.8％となっており、全産業とは異なる動きです。
-</p>
-<h2>
-  製造業全体も縮小
-</h2>
-<p>
-  　製造業の就業者総数は、2002年の約1,202万人から2025年の1,033万人へ減少しています。女性の活躍が進む産業全体の動きと、製造業の就業者数の減少は、分けて捉える必要があります。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>03</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">04</span>全産業と製造業を比べる
-  </h1>
-  <p class="lead">
-    女性の就業拡大は、すべての産業で同じように起きたわけではない
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    女性就業者の割合
-  </h2>
-  <div class="chart-wrap">
-    <canvas id="femaleShareChart" aria-label="全産業と製造業の女性就業者割合"></canvas>
-</div>
-<p class="graph-note">
-  単位：％。全産業は男女別就業者数から算出。製造業は男女別就業者数から算出。端数処理により公表資料の比率とわずかに異なる場合があります。
-</p>
-<h2>
-  2つの産業で異なる動き
-</h2>
-<table class="data-table">
-  <thead>
-    <tr>
-      <th>
-        比較
-      </th>
-      <th>
-        全産業
-      </th>
-      <th>
-        製造業
-      </th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        女性就業者数
-      </td>
-      <td>
-        増加
-      </td>
-      <td>
-        減少
-      </td>
-    </tr>
-    <tr>
-      <td>
-        男性就業者数
-      </td>
-      <td>
-        おおむね横ばい
-      </td>
-      <td>
-        減少
-      </td>
-    </tr>
-    <tr>
-      <td>
-        女性比率
-      </td>
-      <td>
-        上昇
-      </td>
-      <td>
-        低下後、約30％で推移
-      </td>
-    </tr>
-  </tbody>
-</table>
-<p>
-  　全産業では、女性の就業者数が増え、男性の人数を大きく上回る増加幅となっています。一方、製造業では男女ともに就業者数が減少し、女性比率も全産業のようには上昇していません。
-</p>
-<h2>
-  なぜ製造業は違うのか
-</h2>
-<p>
-  　製造業の就業者数には、生産拠点の海外移転、国内生産の変化、自動化・省人化、年齢構成、職種構成など複数の要因が影響します。労働力調査の就業者数だけで、減少の原因を一つに特定することはできません。
-</p>
-<p>
-  　女性の就業機会が広がっていることと、製造業の雇用規模が縮小していることは両立します。女性活躍の進展を評価するときは、全産業の比率だけでなく、産業ごとの人数と構成も確認することが大切です。
-</p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>04</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      <span class="chapter-number">05</span>統計の読み方と参考資料
-  </h1>
-  <p class="lead">
-    人数の変化から分かること、分からないこと
-  </p>
-</header>
-<section class="article-section">
-  <h2>
-    就業者数だけでは分からないこと
-  </h2>
-  <p>
-    　就業者数は働いている人の人数を示しますが、労働時間や雇用形態、賃金、生産性までは表しません。短時間勤務の人が増えた場合も、就業者数は増加します。労働投入量を比較するには、労働時間なども併せて確認する必要があります。
-  </p>
-  <h2>
-    統計上の注意
-  </h2>
-  <ul>
-    <li>
-      年平均値を使用。月ごとの季節変動をならした数値
-    </li>
-    <li>
-      全産業の男女別系列は2005～2025年を掲載
-    </li>
-    <li>
-      製造業の男女別系列は2002～2025年を掲載
-    </li>
-    <li>
-      2011年は東日本大震災の影響により補完推計値を使用
-    </li>
-    <li>
-      産業分類の改定や推計方法の変更があるため、長期比較では注記の確認が必要
-    </li>
-    <li>
-      男女別人数は万人単位の公表値を使用しており、合計や比率に丸め誤差が生じる場合がある
-    </li>
-  </ul>
-  <h2>
-    まとめ
-  </h2>
-  <p>
-    　全産業では、女性就業者数が増加し、就業者総数の拡大を支えてきました。しかし、製造業では女性就業者数も男性就業者数も減少しています。「女性の活躍によって就業者が増えている」という見方は産業全体では確認できますが、製造業にそのまま当てはめることはできません。
-  </p>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>05</span>
-</footer>
-</article>
-<article class="page">
-  <header class="page-header">
-    <h1>
-      参考資料
-    </h1>
-  </header>
-  <section class="article-section">
-    <h2>
-      参考資料
-    </h2>
-    <ul class="source-list">
-      <li>
-        総務省統計局「労働力調査」長期時系列データ・年平均結果（表5-1 主な産業別就業者数）<br><a href="https://www.e-stat.go.jp/stat-search/files?cycle=0&layout=dataset&page=1&stat_infid=000001082692&tclass1=000001226851&tclass2=000001226852&tclass3val=0&toukei=00200531&toukei_kind=6&tstat=000001226583" target="_blank" rel="noopener">e-Stat 統計表</a>
-    </li>
-    <li>
-      総務省統計局「労働力調査 2025年平均結果の概要」<br><a href="https://www.stat.go.jp/data/roudou/sokuhou/nen/ft/pdf/gaiyou.pdf" target="_blank" rel="noopener">2025年平均結果（PDF）</a>
-  </li>
-  <li>
-    総務省統計局「第76回日本統計年鑑」第19章 19-3 男女別就業者数（2020～2025年）<br><a href="https://www.stat.go.jp/data/nenkan/76nenkan/pdf/19.pdf" target="_blank" rel="noopener">統計年鑑（PDF）</a>
-</li>
-<li>
-  経済産業省「2024年版ものづくり白書」第1部第2章（2023年の製造業における男女別就業者数）<br><a href="https://www.meti.go.jp/report/whitepaper/mono/2024/pdf/honbun_1_2_1.pdf" target="_blank" rel="noopener">白書（PDF）</a>
-</li>
-<li>
-  経済産業省「2023年版ものづくり白書」第1部第2章（製造業の男女別就業者数、女性比率の推移）<br><a href="https://www.meti.go.jp/report/whitepaper/mono/2023/pdf/honbun_1_2_1.pdf" target="_blank" rel="noopener">白書（PDF）</a>
-</li>
-<li>
-  厚生労働省「令和7年版ものづくり白書」第2章（製造業の就業者数）<br><a href="https://www.mhlw.go.jp/content/001705160.pdf" target="_blank" rel="noopener">白書資料（PDF）</a>
-</li>
-<li>
-  厚生労働省「令和6年の働く女性の状況」<br><a href="https://www.mhlw.go.jp/content/11901000/001572302.pdf" target="_blank" rel="noopener">資料（PDF）</a>
-</li>
-</ul>
-</section>
-<footer class="page-footer">
-  <span>BUSINESS POST BY KOZ</span><span>06</span>
-</footer>
-</article>
-</main>
-<script>
-   const allYears = ["2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const allMale = [3723,3735,3763,3745,3666,3643,3639,3622,3620,3635,3639,3657,3677,3726,3744,3724,3711,3699,3696,3699,3702]; const allFemale = [2633,2654,2665,2664,2649,2656,2654,2658,2707,2737,2764,2813,2865,2956,3005,2986,3002,3024,3051,3082,3126]; const manufacturingYears = ["2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const manufacturingMale = [798,785,772,774,789,804,797,758,743,736,729,734,733,726,731,736,741,747,737,732,732,738,729,715]; const manufacturingFemale = [403,394,378,368,373,366,354,324,317,313,305,308,310,314,315,318,323,321,314,313,312,317,317,318]; const palette = window.KozChart.palette; const common = {responsive:true,maintainAspectRatio:false,interaction:{intersect:false,mode:"index"},plugins:{legend:{position:"bottom",labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+ctx.parsed.y.toLocaleString()+"万人"}}},scales:{x:{grid:{display:false}},y:{beginAtZero:false,title:{display:true,text:"万人"}}}}; window.KozChart.create(document.getElementById("allIndustryChart"),{type:"line",data:{labels:allYears,datasets:[{label:"男性",data:allMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:allFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); window.KozChart.create(document.getElementById("manufacturingChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"男性",data:manufacturingMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:manufacturingFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); const allShare = allYears.map((_,i)=>allFemale[i]/(allMale[i]+allFemale[i])*100); const manufacturingShare = manufacturingYears.map((_,i)=>manufacturingFemale[i]/(manufacturingMale[i]+manufacturingFemale[i])*100); window.KozChart.create(document.getElementById("femaleShareChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"全産業（2005年以降）",data:manufacturingYears.map((y,i)=>{const j=allYears.indexOf(y);return j<0?null:allShare[j]}),borderColor:palette.blue,backgroundColor:palette.blue,spanGaps:false,tension:.25,pointRadius:2},{label:"製造業",data:manufacturingShare,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:{...common,scales:{x:{grid:{display:false}},y:{min:25,max:50,title:{display:true,text:"女性比率（％）"}}},plugins:{...common.plugins,tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+(ctx.parsed.y===null?"—":ctx.parsed.y.toFixed(1)+"％")}}}}});
-</script>
-</body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>就業者数の推移 | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/chart.css">
+    <style>
+       .data-note{margin:3mm 0;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.75} .chart-wrap{height:270px;margin:3mm 0;padding:12px;border:1px solid #d7dee6;border-radius:12px;background:#fff} .chart-wrap.tall{height:310px} .chart-wrap canvas{width:100%;height:100%} .table-scroll{overflow-x:auto} .data-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0;white-space:nowrap} .data-table th,.data-table td{border:1px solid #d7dee6;padding:6px 8px;text-align:right} .data-table th{background:#f2f6f9;text-align:center} .data-table td:first-child{text-align:left} .source-list li{overflow-wrap:anywhere} .key-number{font-size:20pt;font-weight:700;color:#244d70;line-height:1.3} .key-label{font-size:8.5pt;color:#687386} .key-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4mm 0} .key-card{padding:4mm;border:1px solid #d7dee6;border-radius:10px;background:#fff} @media(max-width:600px){.chart-wrap{height:245px}.chart-wrap.tall{height:280px}.key-number{font-size:17pt}} @media print{.chart-wrap,.data-note,.data-table,.key-card{break-inside:avoid}}
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
+    </script>
+    <script src="../../js/chart.js">
+    </script>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">
+            BUSINESS POST
+          </p>
+          <div class="cover-line">
+          </div>
+          <h1>
+             就業者数の推移
+          </h1>
+          <p class="cover-title">
+             労働力調査から見る全産業と製造業
+          </p>
+          <p class="cover-description">
+             女性の就業拡大は、働く人の数をどのように変えてきたのか。産業全体と製造業を分けて確認する。
+          </p>
+          <div class="cover-bottom">
+            <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
+          </div>
+        </header>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">01</span>就業者数を見る
+          </h1>
+          <p class="lead">
+             働いている人の人数と、その内訳を確認する
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             就業者とは
+          </h2>
+          <p>
+             　労働力調査における就業者は、調査期間中に収入を伴う仕事を少しでもした者、または仕事を持ちながら休業していた者などを指します。会社員だけでなく、自営業主や家族従業者なども含みます。
+          </p>
+          <p>
+             　就業者数は、労働市場で実際に働いている人の規模を示す指標です。働く人が増えたかどうかを見るときは、男女別の人数を確認することが重要です。女性比率が上昇していても、女性の人数そのものが増えたとは限らないためです。
+          </p>
+          <h2>
+             今回の比較
+          </h2>
+          <ul>
+            <li>
+               全産業：産業全体の就業者数を男女別に確認
+            </li>
+            <li>
+               製造業：製造業の就業者数を男女別に確認
+            </li>
+            <li>
+               期間：全産業は2005～2025年、製造業は2002～2025年
+            </li>
+            <li>
+               単位：万人。各年の平均値
+            </li>
+          </ul>
+          <div class="data-note">
+             「就業者数」と「雇用者数」は異なります。就業者数には自営業主や家族従業者も含まれます。本記事では労働力調査の就業者数を使用します。
+          </div>
+          <h2>
+             最初に押さえたいポイント
+          </h2>
+          <p>
+             　全産業では、女性就業者数が増加してきました。一方、製造業では女性就業者数も男性就業者数も、長期的には減少しています。同じ「働く女性の増加」というテーマでも、産業全体と製造業では異なる動きが見られます。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>01</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">02</span>全産業の就業者数
+          </h1>
+          <p class="lead">
+             女性の就業者数が増え、全体を押し上げてきた
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             男女別の就業者数
+          </h2>
+          <p>
+             　全産業の就業者数を男女別に見ると、女性は増加傾向で推移しています。男性は長期的には大きく増えておらず、近年はおおむね横ばいです。女性の増加が、就業者総数の拡大を支えていることが分かります。
+          </p>
+          <div class="chart-wrap tall">
+            <canvas id="allIndustryChart" aria-label="全産業の男女別就業者数の推移"></canvas>
+          </div>
+          <p class="graph-note">
+             単位：万人。年平均。2005～2025年。男女別の折れ線。
+          </p>
+          <h2>
+             変化の大きさ
+          </h2>
+          <div class="key-grid">
+            <div class="key-card">
+              <div class="key-label">
+                 女性（2005年→2025年）
+              </div>
+              <div class="key-number">
+                 +493万人
+              </div>
+              <div class="key-label">
+                 2,633万人 → 3,126万人
+              </div>
+            </div>
+            <div class="key-card">
+              <div class="key-label">
+                 男性（2005年→2025年）
+              </div>
+              <div class="key-number">
+                 −21万人
+              </div>
+              <div class="key-label">
+                 3,723万人 → 3,702万人
+              </div>
+            </div>
+          </div>
+          <p>
+             　この期間の就業者数の増加は、ほぼ女性の増加によって説明できます。女性の就業機会の拡大や就業継続の進展が、労働市場全体の変化に大きく関わっていると考えられます。
+          </p>
+          <h2>
+             女性の構成比
+          </h2>
+          <p>
+             　女性の就業者数が増えた結果、全産業の就業者に占める女性の割合も上昇しています。2005年は約41.4％でしたが、2025年には約45.8％となりました。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>02</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">03</span>製造業の就業者数
+          </h1>
+          <p class="lead">
+             女性の就業者数も、男性と同じく減少傾向
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             男女別の就業者数
+          </h2>
+          <p>
+             　製造業では、2002年から2025年にかけて男女ともに就業者数が減少しています。女性の就業者数は2002年の403万人から2025年の318万人へ減少しました。男性も798万人から715万人へ減少しています。
+          </p>
+          <div class="chart-wrap tall">
+            <canvas id="manufacturingChart" aria-label="製造業の男女別就業者数の推移"></canvas>
+          </div>
+          <p class="graph-note">
+             単位：万人。年平均。2002～2025年。2011年は東日本大震災の影響により補完推計値。
+          </p>
+          <h2>
+             変化の大きさ
+          </h2>
+          <div class="key-grid">
+            <div class="key-card">
+              <div class="key-label">
+                 女性（2002年→2025年）
+              </div>
+              <div class="key-number">
+                 −85万人
+              </div>
+              <div class="key-label">
+                 403万人 → 318万人
+              </div>
+            </div>
+            <div class="key-card">
+              <div class="key-label">
+                 男性（2002年→2025年）
+              </div>
+              <div class="key-number">
+                 −83万人
+              </div>
+              <div class="key-label">
+                 798万人 → 715万人
+              </div>
+            </div>
+          </div>
+          <p>
+             　製造業では、女性の就業者数が増えているわけではありません。女性比率は2002年の33.5％から2025年には約30.8％となっており、全産業とは異なる動きです。
+          </p>
+          <h2>
+             製造業全体も縮小
+          </h2>
+          <p>
+             　製造業の就業者総数は、2002年の約1,202万人から2025年の1,033万人へ減少しています。女性の活躍が進む産業全体の動きと、製造業の就業者数の減少は、分けて捉える必要があります。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>03</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">04</span>全産業と製造業を比べる
+          </h1>
+          <p class="lead">
+             女性の就業拡大は、すべての産業で同じように起きたわけではない
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             女性就業者の割合
+          </h2>
+          <div class="chart-wrap">
+            <canvas id="femaleShareChart" aria-label="全産業と製造業の女性就業者割合"></canvas>
+          </div>
+          <p class="graph-note">
+             単位：％。全産業は男女別就業者数から算出。製造業は男女別就業者数から算出。端数処理により公表資料の比率とわずかに異なる場合があります。
+          </p>
+          <h2>
+             2つの産業で異なる動き
+          </h2>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>
+                   比較
+                </th>
+                <th>
+                   全産業
+                </th>
+                <th>
+                   製造業
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                   女性就業者数
+                </td>
+                <td>
+                   増加
+                </td>
+                <td>
+                   減少
+                </td>
+              </tr>
+              <tr>
+                <td>
+                   男性就業者数
+                </td>
+                <td>
+                   おおむね横ばい
+                </td>
+                <td>
+                   減少
+                </td>
+              </tr>
+              <tr>
+                <td>
+                   女性比率
+                </td>
+                <td>
+                   上昇
+                </td>
+                <td>
+                   低下後、約30％で推移
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+             　全産業では、女性の就業者数が増え、男性の人数を大きく上回る増加幅となっています。一方、製造業では男女ともに就業者数が減少し、女性比率も全産業のようには上昇していません。
+          </p>
+          <h2>
+             なぜ製造業は違うのか
+          </h2>
+          <p>
+             　製造業の就業者数には、生産拠点の海外移転、国内生産の変化、自動化・省人化、年齢構成、職種構成など複数の要因が影響します。労働力調査の就業者数だけで、減少の原因を一つに特定することはできません。
+          </p>
+          <p>
+             　女性の就業機会が広がっていることと、製造業の雇用規模が縮小していることは両立します。女性活躍の進展を評価するときは、全産業の比率だけでなく、産業ごとの人数と構成も確認することが大切です。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>04</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+            <span class="chapter-number">05</span>統計の読み方と参考資料
+          </h1>
+          <p class="lead">
+             人数の変化から分かること、分からないこと
+          </p>
+        </header>
+        <section class="article-section">
+          <h2>
+             就業者数だけでは分からないこと
+          </h2>
+          <p>
+             　就業者数は働いている人の人数を示しますが、労働時間や雇用形態、賃金、生産性までは表しません。短時間勤務の人が増えた場合も、就業者数は増加します。労働投入量を比較するには、労働時間なども併せて確認する必要があります。
+          </p>
+          <h2>
+             統計上の注意
+          </h2>
+          <ul>
+            <li>
+               年平均値を使用。月ごとの季節変動をならした数値
+            </li>
+            <li>
+               全産業の男女別系列は2005～2025年を掲載
+            </li>
+            <li>
+               製造業の男女別系列は2002～2025年を掲載
+            </li>
+            <li>
+               2011年は東日本大震災の影響により補完推計値を使用
+            </li>
+            <li>
+               産業分類の改定や推計方法の変更があるため、長期比較では注記の確認が必要
+            </li>
+            <li>
+               男女別人数は万人単位の公表値を使用しており、合計や比率に丸め誤差が生じる場合がある
+            </li>
+          </ul>
+          <h2>
+             まとめ
+          </h2>
+          <p>
+             　全産業では、女性就業者数が増加し、就業者総数の拡大を支えてきました。しかし、製造業では女性就業者数も男性就業者数も減少しています。「女性の活躍によって就業者が増えている」という見方は産業全体では確認できますが、製造業にそのまま当てはめることはできません。
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>05</span>
+        </footer>
+      </article>
+      <article class="page">
+        <header class="page-header">
+          <h1>
+             参考資料
+          </h1>
+        </header>
+        <section class="article-section">
+          <h2>
+             参考資料
+          </h2>
+          <ul class="source-list">
+            <li>
+               総務省統計局「労働力調査」長期時系列データ・年平均結果（表5-1 主な産業別就業者数）<br><a href="https://www.e-stat.go.jp/stat-search/files?cycle=0&layout=dataset&page=1&stat_infid=000001082692&tclass1=000001226851&tclass2=000001226852&tclass3val=0&toukei=00200531&toukei_kind=6&tstat=000001226583" target="_blank" rel="noopener">e-Stat 統計表</a>
+            </li>
+            <li>
+               総務省統計局「労働力調査 2025年平均結果の概要」<br><a href="https://www.stat.go.jp/data/roudou/sokuhou/nen/ft/pdf/gaiyou.pdf" target="_blank" rel="noopener">2025年平均結果（PDF）</a>
+            </li>
+            <li>
+               総務省統計局「第76回日本統計年鑑」第19章 19-3 男女別就業者数（2020～2025年）<br><a href="https://www.stat.go.jp/data/nenkan/76nenkan/pdf/19.pdf" target="_blank" rel="noopener">統計年鑑（PDF）</a>
+            </li>
+            <li>
+               経済産業省「2024年版ものづくり白書」第1部第2章（2023年の製造業における男女別就業者数）<br><a href="https://www.meti.go.jp/report/whitepaper/mono/2024/pdf/honbun_1_2_1.pdf" target="_blank" rel="noopener">白書（PDF）</a>
+            </li>
+            <li>
+               経済産業省「2023年版ものづくり白書」第1部第2章（製造業の男女別就業者数、女性比率の推移）<br><a href="https://www.meti.go.jp/report/whitepaper/mono/2023/pdf/honbun_1_2_1.pdf" target="_blank" rel="noopener">白書（PDF）</a>
+            </li>
+            <li>
+               厚生労働省「令和7年版ものづくり白書」第2章（製造業の就業者数）<br><a href="https://www.mhlw.go.jp/content/001705160.pdf" target="_blank" rel="noopener">白書資料（PDF）</a>
+            </li>
+            <li>
+               厚生労働省「令和6年の働く女性の状況」<br><a href="https://www.mhlw.go.jp/content/11901000/001572302.pdf" target="_blank" rel="noopener">資料（PDF）</a>
+            </li>
+          </ul>
+        </section>
+        <footer class="page-footer">
+          <span>BUSINESS POST BY KOZ</span><span>06</span>
+        </footer>
+      </article>
+    </main>
+    <script>
+       const allYears = ["2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const allMale = [3723,3735,3763,3745,3666,3643,3639,3622,3620,3635,3639,3657,3677,3726,3744,3724,3711,3699,3696,3699,3702]; const allFemale = [2633,2654,2665,2664,2649,2656,2654,2658,2707,2737,2764,2813,2865,2956,3005,2986,3002,3024,3051,3082,3126]; const manufacturingYears = ["2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const manufacturingMale = [798,785,772,774,789,804,797,758,743,736,729,734,733,726,731,736,741,747,737,732,732,738,729,715]; const manufacturingFemale = [403,394,378,368,373,366,354,324,317,313,305,308,310,314,315,318,323,321,314,313,312,317,317,318]; const palette = window.KozChart.palette; const common = {responsive:true,maintainAspectRatio:false,interaction:{intersect:false,mode:"index"},plugins:{legend:{position:"bottom",labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+ctx.parsed.y.toLocaleString()+"万人"}}},scales:{x:{grid:{display:false}},y:{beginAtZero:false,title:{display:true,text:"万人"}}}}; window.KozChart.create(document.getElementById("allIndustryChart"),{type:"line",data:{labels:allYears,datasets:[{label:"男性",data:allMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:allFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); window.KozChart.create(document.getElementById("manufacturingChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"男性",data:manufacturingMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:manufacturingFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); const allShare = allYears.map((_,i)=>allFemale[i]/(allMale[i]+allFemale[i])*100); const manufacturingShare = manufacturingYears.map((_,i)=>manufacturingFemale[i]/(manufacturingMale[i]+manufacturingFemale[i])*100); window.KozChart.create(document.getElementById("femaleShareChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"全産業（2005年以降）",data:manufacturingYears.map((y,i)=>{const j=allYears.indexOf(y);return j<0?null:allShare[j]}),borderColor:palette.blue,backgroundColor:palette.blue,spanGaps:false,tension:.25,pointRadius:2},{label:"製造業",data:manufacturingShare,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:{...common,scales:{x:{grid:{display:false}},y:{min:25,max:50,title:{display:true,text:"女性比率（％）"}}},plugins:{...common.plugins,tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+(ctx.parsed.y===null?"—":ctx.parsed.y.toFixed(1)+"％")}}}}});
+    </script>
+  </body>
 </html>
