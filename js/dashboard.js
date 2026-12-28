@@ -1017,6 +1017,23 @@ function renderVulnerabilityItem(item) {
             item.cvss_vector
         );
     
+    const pocUrls = Array.isArray(item.poc_urls)
+        ? item.poc_urls.filter(url =>
+            typeof url === "string" && /^https?:\/\//i.test(url)
+        )
+        : [];
+
+    const pocDisplay = pocUrls.length
+        ? pocUrls.map((url, index) => `
+            <a
+                class="vulnerability-poc-link"
+                href="${escapeHtml(url)}"
+                target="_blank"
+                rel="noopener noreferrer"
+            >PoC${pocUrls.length > 1 ? ` ${index + 1}` : ""}</a>
+        `).join(" / ")
+        : '<span class="vulnerability-poc-unconfirmed">未確認</span>';
+
     const epss =
         item.epss_current !== null &&
         item.epss_current !== undefined
@@ -1112,6 +1129,10 @@ function renderVulnerabilityItem(item) {
                 <span class="vulnerability-cvss-vector">
                     ${cvssVector || "—"}
                 </span>
+            </td>
+
+            <td class="vulnerability-poc">
+                ${pocDisplay}
             </td>
     
         </tr>

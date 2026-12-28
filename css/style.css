@@ -575,6 +575,25 @@ display: flex;
     width: 650px;
 }
 
+.vulnerability-table th:nth-child(9),
+.vulnerability-table td:nth-child(9) {
+    width: 100px;
+}
+
+.vulnerability-poc-link {
+    color: #1769aa;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.vulnerability-poc-link:hover {
+    text-decoration: underline;
+}
+
+.vulnerability-poc-unconfirmed {
+    color: #8a94a6;
+}
+
 .vulnerability-table th,
 .vulnerability-table td {
     font-size: 12px;

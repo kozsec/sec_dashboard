@@ -8,6 +8,7 @@ on:
       - "src/**"
       - "js/dashboard.js"
       - "index.html"
+      - "config/security_keywords.json"
   schedule:
     - cron: "49 * * * *"
   workflow_dispatch:

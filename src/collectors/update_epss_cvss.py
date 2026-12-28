@@ -273,9 +273,22 @@ def get_cvss(cves):
                             "vectorString"
                         )
 
+                    poc_urls = sorted({
+                        reference.get("url")
+                        for reference in cve_data.get("references", [])
+                        if isinstance(reference, dict)
+                        and "exploit" in [
+                            str(tag).lower()
+                            for tag in reference.get("tags", [])
+                        ]
+                        and isinstance(reference.get("url"), str)
+                        and reference.get("url").startswith(("https://", "http://"))
+                    })
+
                     cvss_map[cve_id] = {
                         "cvss": score,
-                        "cvss_vector": vector
+                        "cvss_vector": vector,
+                        "poc_urls": poc_urls
                     }
 
                 break
@@ -408,6 +421,13 @@ def update_scores(data):
                     "cvss_vector"
                 ] = new_vector
 
+                changed = True
+
+            old_poc_urls = item.get("poc_urls") or []
+            new_poc_urls = cvss_map[cve].get("poc_urls", [])
+
+            if old_poc_urls != new_poc_urls:
+                item["poc_urls"] = new_poc_urls
                 changed = True
 
         if changed:
