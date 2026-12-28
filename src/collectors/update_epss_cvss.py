@@ -429,6 +429,14 @@ def update_scores(data):
 def save_json(data):
     save_records("vulnerabilities", data)
 
-if __name__ == "__main__":
 
+def main():
+    data = load_json()
+    if not data:
+        return
+    data, updated_count = update_scores(data)
+    save_json(data)
+
+
+if __name__ == "__main__":
     main()
