@@ -6,6 +6,36 @@
     <title>Security Post by koz</title>
     <link rel="stylesheet" href="../../css/post.css">
     <link rel="stylesheet" href="../../css/style.css">
+
+<link rel="stylesheet" href="../../css/chart.css">
+<style>
+.econ-chart {
+    height: 205px;
+    margin: 3mm 0 2mm;
+    padding: 12px;
+    border: 1px solid #d7dee6;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    box-shadow: 0 6px 20px rgb(23 32 51 / 5%);
+}
+.econ-chart-note {
+    margin: 0 1mm 3mm;
+    color: #657180;
+    font-size: 8.5pt;
+    line-height: 1.65;
+}
+.econ-chart-heading {
+    margin: 4mm 0 1mm !important;
+    color: #244d70;
+    font-size: 11pt !important;
+}
+@media (max-width: 600px) {
+    .econ-chart { height: 235px; padding: 8px; }
+}
+@media print {
+    .econ-chart { break-inside: avoid; }
+}
+</style>
 </head>
 <body>
 <main class="book">
@@ -40,6 +70,10 @@
                 P*：均衡価格　／　Q*：均衡数量
             </aside>
             <p>　ただし、均衡点がどこにあるかという「結果」だけでは、価格や数量がどのように変化して均衡に到達するのかは分かりません。その調整過程を説明する代表的な考え方が、ワルラス的調整とマーシャル的調整です。</p>
+<h2 class="econ-chart-heading">需要曲線と供給曲線の交点</h2>
+<div class="econ-chart"><canvas id="econEquilibrium" role="img" aria-label="右下がりの需要曲線と右上がりの供給曲線、均衡点を示すグラフ"></canvas></div>
+<p class="econ-chart-note">需要曲線と供給曲線の交点が均衡点です。この例では均衡価格P*=4、均衡数量Q*=60です。曲線は説明用の仮想データです。</p>
+
         </section>
         <section class="conversation">
             <div class="chat-row chat-left">
@@ -77,6 +111,10 @@
                 k ＞ 0：調整速度を表す係数
             </aside>
             <p>　価格が高すぎれば売れ残りが生じて価格を下げる圧力が働き、低すぎれば品不足となって価格を上げる圧力が働く、という仕組みです。</p>
+<h2 class="econ-chart-heading">価格が均衡価格より高い場合・低い場合</h2>
+<div class="econ-chart"><canvas id="econWalras" role="img" aria-label="需要曲線と供給曲線上に価格が高い場合の超過供給と低い場合の超過需要を示すグラフ"></canvas></div>
+<p class="econ-chart-note">価格P=6では供給量が需要量を上回り、超過供給が発生します。価格P=2では需要量が供給量を上回り、超過需要が発生します。ワルラス的調整では、この需給差を受けて価格が変化します。</p>
+
         </section>
         <section class="article-section">
             <h2>試行錯誤（タトヌマン）</h2>
@@ -114,6 +152,10 @@
             <h2>生産・供給の調整に注目する</h2>
             <p>　マーシャル的な見方は、生産量を短期間で変えられない市場や、企業が採算を見ながら生産規模を調整する場面を考えると理解しやすくなります。たとえば、工場が追加生産の採算性を見て翌月以降の生産計画を増減させる場合です。</p>
             <p>　ここでいう数量調整は、単に買い手が購入量を変えることだけではなく、売り手側の生産・供給量が調整される過程を中心に捉えています。</p>
+<h2 class="econ-chart-heading">数量が均衡数量より少ない場合・多い場合</h2>
+<div class="econ-chart"><canvas id="econMarshall" role="img" aria-label="需要曲線と供給曲線上に数量が少ない場合の需要価格と供給価格の差を示すグラフ"></canvas></div>
+<p class="econ-chart-note">数量Q=40では需要価格が供給価格を上回り、生産を増やす誘因が生じます。数量Q=80では供給価格が需要価格を上回り、生産を減らす誘因が生じます。マーシャル的調整では、この価格差を受けて数量が変化します。</p>
+
         </section>
         <footer class="page-footer"><span>SECURITY POST BY KOZ</span><span>03</span></footer>
     </article>
@@ -245,6 +287,115 @@
 
 </main>
 <div id="bottom-nav"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="../../js/chart.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const c = window.KozChart;
+    const p = c.palette;
+    const demand = [{x:10,y:9},{x:20,y:8},{x:30,y:7},{x:40,y:6},{x:50,y:5},{x:60,y:4},{x:70,y:3},{x:80,y:2},{x:90,y:1},{x:100,y:0}];
+    const supply = [{x:20,y:0},{x:30,y:1},{x:40,y:2},{x:50,y:3},{x:60,y:4},{x:70,y:5},{x:80,y:6},{x:90,y:7},{x:100,y:8}];
+
+    function curve(label, data, color) {
+        return {
+            label: label, data: data, showLine: true, borderColor: color,
+            backgroundColor: color, borderWidth: 2.5, pointRadius: 0,
+            pointHitRadius: 8, tension: 0
+        };
+    }
+    function point(label, x, y, color, radius) {
+        return {
+            label: label, data: [{x:x,y:y}], showLine: false,
+            borderColor: color, backgroundColor: color,
+            pointRadius: radius || 5, pointHoverRadius: 7
+        };
+    }
+    function baseOptions() {
+        return {
+            parsing: false,
+            plugins: {
+                legend: { position: "bottom" }
+            },
+            scales: {
+                x: {
+                    type: "linear", min: 0, max: 110,
+                    title: { display: true, text: "数量 Q", color: p.muted },
+                    ticks: { color: p.muted, stepSize: 20 },
+                    grid: { color: p.grid }
+                },
+                y: {
+                    min: 0, max: 10,
+                    title: { display: true, text: "価格 P", color: p.muted },
+                    ticks: { color: p.muted, stepSize: 2 },
+                    grid: { color: p.grid }
+                }
+            }
+        };
+    }
+
+    c.create(document.getElementById("econEquilibrium"), {
+        type: "scatter",
+        data: {
+            datasets: [
+                curve("需要曲線 D", demand, p.blue),
+                curve("供給曲線 S", supply, p.cyan),
+                point("均衡点 E（Q*=60, P*=4）", 60, 4, p.navy, 6)
+            ]
+        },
+        options: baseOptions()
+    });
+
+    c.create(document.getElementById("econWalras"), {
+        type: "scatter",
+        data: {
+            datasets: [
+                curve("需要曲線 D", demand, p.blue),
+                curve("供給曲線 S", supply, p.cyan),
+                {
+                    label: "価格 P=6（超過供給）",
+                    data: [{x:40,y:6},{x:80,y:6}],
+                    showLine: true, borderColor: p.navy, borderWidth: 2,
+                    borderDash: [6,4], pointRadius: 4, pointBackgroundColor: p.navy
+                },
+                {
+                    label: "価格 P=2（超過需要）",
+                    data: [{x:40,y:2},{x:80,y:2}],
+                    showLine: true, borderColor: "#8b6bb8", borderWidth: 2,
+                    borderDash: [3,4], pointRadius: 4, pointBackgroundColor: "#8b6bb8"
+                },
+                point("均衡点", 60, 4, p.navy, 5)
+            ]
+        },
+        options: baseOptions()
+    });
+
+    c.create(document.getElementById("econMarshall"), {
+        type: "scatter",
+        data: {
+            datasets: [
+                curve("需要価格 Pd", demand, p.blue),
+                curve("供給価格 Ps", supply, p.cyan),
+                {
+                    label: "Q=40（Pd > Ps）",
+                    data: [{x:40,y:2},{x:40,y:6}],
+                    showLine: true, borderColor: p.navy, borderWidth: 2,
+                    borderDash: [5,4], pointRadius: 4, pointBackgroundColor: p.navy
+                },
+                {
+                    label: "Q=80（Pd < Ps）",
+                    data: [{x:80,y:2},{x:80,y:6}],
+                    showLine: true, borderColor: "#8b6bb8", borderWidth: 2,
+                    borderDash: [3,4], pointRadius: 4, pointBackgroundColor: "#8b6bb8"
+                },
+                point("均衡点", 60, 4, p.navy, 5)
+            ]
+        },
+        options: baseOptions()
+    });
+});
+</script>
+
 <script src="../../js/menu.js"></script>
 </body>
 </html>
