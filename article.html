@@ -10,26 +10,30 @@
         .article-catalog > h1 { margin: 0 0 6px; font-size: 26px; }
         .article-catalog-description { color: #687386; font-size: 13px; margin: 0 0 20px; }
         .article-search { width: 100%; margin: 0 0 16px; padding: 12px 14px; border: 1px solid #dfe5ed; border-radius: 10px; background: #fff; box-sizing: border-box; }
-        .article-tree { display: grid; gap: 10px; margin-top: 14px; }
-        .article-domain-heading { margin: 28px 0 8px; padding-bottom: 8px; border-bottom: 2px solid #344054; color: #243247; font-size: 24px; }
-        .article-domain-heading:first-child { margin-top: 8px; }
-        .article-middle { border: 0; border-radius: 0; background: transparent; }
-        .article-minor { border: 0; border-radius: 0; background: transparent; }
-        .article-middle > summary { padding: 12px 4px; font-weight: 700; color: #243247; cursor: pointer; background: transparent; }
+        .article-tree { display: grid; gap: 2px; margin-top: 8px; }
+        .article-domain-heading { margin: 14px 0 4px; padding-bottom: 4px; border-bottom: 2px solid #344054; color: #243247; font-size: 20px; }
+        .article-domain-heading:first-child { margin-top: 4px; }
+        .article-middle, .article-minor { border: 0; border-radius: 0; background: transparent; }
+        .article-middle > summary { padding: 5px 4px; font-weight: 700; line-height: 1.3; color: #243247; cursor: pointer; background: transparent; }
         .article-middle[open] > summary { border-bottom: 0; }
-        .article-minor { margin: 8px 12px; }
-        .article-minor > summary { padding: 10px 4px; font-weight: 600; color: #344054; cursor: pointer; }
-        .article-tree-item { padding: 10px 14px 12px 30px; border-top: 1px solid #edf0f4; }
+        .article-minor { margin: 1px 8px; }
+        .article-minor > summary { padding: 4px; font-weight: 600; line-height: 1.3; color: #344054; cursor: pointer; }
+        .article-tree-item { display: grid; grid-template-columns: minmax(180px, 0.8fr) minmax(220px, 1.2fr); align-items: center; gap: 10px; padding: 4px 8px 4px 24px; border-top: 1px solid #edf0f4; }
+        .article-tree-item-main { min-width: 0; }
         .article-tree-item a { color: #1769aa; font-weight: 700; text-decoration: none; }
         .article-tree-item a:hover { text-decoration: underline; }
         .article-updated { display: inline; margin-left: 8px; color: #8a94a4; font-size: 11px; font-weight: 400; }
+        .article-comment { width: 100%; min-width: 0; min-height: 32px; box-sizing: border-box; padding: 5px 8px; border: 1px solid #dfe5ed; border-radius: 6px; background: #fff; color: #243247; font: inherit; font-size: 12px; line-height: 1.35; resize: vertical; }
+        .article-comment:focus { min-height: 68px; outline: 2px solid #b8d5ef; border-color: #1769aa; }
+        .article-comment::placeholder { color: #a0a9b6; }
         .article-count { color: #687386; font-size: 12px; margin: 12px 0; }
         .article-empty { padding: 24px 0; color: #687386; text-align: center; }
         @media (max-width: 600px) {
             .article-catalog { padding: 0 14px; }
-            .article-middle > summary { padding: 11px 4px; }
-            .article-minor { margin: 6px 8px; }
-            .article-tree-item { padding-left: 22px; }
+            .article-middle > summary { padding: 5px 4px; }
+            .article-minor { margin: 1px 6px; }
+            .article-tree-item { grid-template-columns: 1fr; gap: 4px; padding: 5px 6px 6px 18px; }
+            .article-comment { min-height: 32px; }
         }
     </style>
 </head>
