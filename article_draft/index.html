@@ -1,1 +1,71 @@
-
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Draft Articles | Security Link by koz</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.draft-catalog{max-width:1100px;margin:0 auto;padding:24px 20px 48px}
+.draft-catalog h1{margin:0 0 8px;font-size:26px;color:#243247}
+.draft-description{margin:0 0 20px;color:#687386;font-size:13px;line-height:1.7}
+.draft-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0}
+.draft-search{flex:1;min-width:220px;padding:12px 14px;border:1px solid #dfe5ed;border-radius:10px;background:#fff;box-sizing:border-box}
+.draft-count{color:#687386;font-size:12px;white-space:nowrap}
+.draft-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.draft-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 16px;border:1px solid #e5eaf0;border-radius:10px;background:#fff;text-decoration:none;color:#243247;transition:border-color .15s,transform .15s}
+.draft-item:hover{border-color:#7aa7d1;transform:translateY(-1px)}
+.draft-item-title{font-size:14px;font-weight:700;line-height:1.5}
+.draft-item-arrow{color:#1769aa;font-size:18px;flex:none}
+.draft-status{padding:20px 0;color:#687386;font-size:13px}
+@media(max-width:600px){.draft-catalog{padding:20px 14px 36px}.draft-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="container header-inner"><div class="brand"><div class="brand-mark"><img src="../asset/movi.png" alt=""></div><div class="brand-text"><div class="brand-title">Security Link by koz</div><div class="brand-subtitle">Draft Articles / 公開前確認用</div></div></div></div></header>
+<main class="draft-catalog">
+<h1>Draft Articles</h1>
+<p class="draft-description">公開前の記事一覧です。記事を開いて内容を確認してください。公開を依頼いただいた記事だけ、公開記事一覧へ順次反映します。</p>
+<div class="draft-toolbar"><input id="draft-search" class="draft-search" type="search" placeholder="記事名で検索"><span id="draft-count" class="draft-count">読み込み中…</span></div>
+<div id="draft-status" class="draft-status">記事タイトルを読み込んでいます。</div>
+<div id="draft-list" class="draft-list"></div>
+</main>
+<div id="bottom-nav"></div>
+<script src="../js/menu.js"></script>
+<script>
+const draftPaths = ["article_draft/allowance-rate/index.html","article_draft/audit-committee/index.html","article_draft/binary-classification/index.html","article_draft/blue-white-tax-return/index.html","article_draft/business-opening-closure-rates/index.html","article_draft/cash-flow-statement/index.html","article_draft/chart-demo/index.html","article_draft/city-planning-law/index.html","article_draft/company-dissolution-action/index.html","article_draft/contract-rescission/index.html","article_draft/copyright-law/index.html","article_draft/corporate-credit-financing/index.html","article_draft/current-account/index.html","article_draft/database-normalization/index.html","article_draft/digital-skill-standard/index.html","article_draft/distribution-channels/index.html","article_draft/divisional-manager-performance/index.html","article_draft/employment-trend/index.html","article_draft/equal-employment-opportunity-act/index.html","article_draft/extinctive-prescription/index.html","article_draft/fiedler-contingency-theory/index.html","article_draft/financial-instruments-and-exchange-act/index.html","article_draft/fire-safety/index.html","article_draft/foot-in-the-door/index.html","article_draft/gdp-deflator/index.html","article_draft/in-store-promotion/index.html","article_draft/innovators-dilemma/index.html","article_draft/instant-acquisition/index.html","article_draft/internal-marketing/index.html","article_draft/internal-reference-price/index.html","article_draft/interview-selection/index.html","article_draft/inventory-management/index.html","article_draft/joint-production-profit-maximization/index.html","article_draft/labor-share/index.html","article_draft/landscape-law/index.html","article_draft/location-management/index.html","article_draft/lot-size/index.html","article_draft/ma-valuation/index.html","article_draft/machizukuri-three-laws/index.html","article_draft/marketing-mix-4p/index.html","article_draft/marketing-research/index.html","article_draft/mm-theory/index.html","article_draft/mrp/index.html","article_draft/nda/index.html","article_draft/new-business-subsidy/index.html","article_draft/ordinary-profit-trend/index.html","article_draft/path-goal-theory/index.html","article_draft/picking-methods/index.html","article_draft/porters-generic-strategies/index.html","article_draft/portfolio-theory/index.html","article_draft/premium-labeling-act/index.html","article_draft/price-elasticity-of-demand/index.html","article_draft/price-pass-through-supply-chain/index.html","article_draft/product-portfolio-management/index.html","article_draft/production-metrics/index.html","article_draft/provisions/index.html","article_draft/push-pull-strategy/index.html","article_draft/put-call-options/index.html","article_draft/rating-coefficient/index.html","article_draft/research-and-development/index.html","article_draft/sales-mix-cross-product-contribution/index.html","article_draft/sampling-inspection/index.html","article_draft/service-dominant-logic/index.html","article_draft/service-marketing-7ps/index.html","article_draft/service-profit-chain/index.html","article_draft/servqual/index.html","article_draft/situational-leadership-theory/index.html","article_draft/small-and-medium-enterprise-basic-act/index.html","article_draft/small-business-sustainability-subsidy-startup/index.html","article_draft/small-business-sustainability-subsidy/index.html","article_draft/smrj-overseas-expansion/index.html","article_draft/social-welfare-function/index.html","article_draft/software-testing-techniques/index.html","article_draft/span-of-control/index.html","article_draft/special-trademarks/index.html","article_draft/subsidy-and-surplus/index.html","article_draft/tangible-fixed-assets-depreciation/index.html","article_draft/toriteki-law/index.html","article_draft/trademark-law/index.html","article_draft/utility-model/index.html","article_draft/vrio-analysis/index.html","article_draft/vroom-yetton-leader-participation/index.html","article_draft/walras-marshall-equilibrium/index.html","article_draft/work-design-and-training/index.html"];
+const list = document.getElementById("draft-list");
+const status = document.getElementById("draft-status");
+const count = document.getElementById("draft-count");
+const search = document.getElementById("draft-search");
+let articles = [];
+function render(){
+  const q = search.value.trim().toLocaleLowerCase();
+  const filtered = articles.filter(a => a.title.toLocaleLowerCase().includes(q));
+  list.innerHTML = filtered.map(a => '<a class="draft-item" href="./' + a.slug + '/"><span class="draft-item-title">' + escapeHtml(a.title) + '</span><span class="draft-item-arrow">›</span></a>').join("");
+  count.textContent = filtered.length + " / " + articles.length + " 件";
+  status.hidden = articles.length > 0;
+  if (!filtered.length && articles.length) { status.hidden = false; status.textContent = "該当する記事はありません。"; }
+}
+function escapeHtml(value){return value.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+search.addEventListener("input",render);
+Promise.all(draftPaths.map(async path => {
+  const slug = path.split("/")[1];
+  const response = await fetch("./" + slug + "/index.html");
+  if (!response.ok) throw new Error(path);
+  const html = await response.text();
+  const doc = new DOMParser().parseFromString(html,"text/html");
+  const title = (doc.querySelector("title")?.textContent || doc.querySelector("h1")?.textContent || slug).trim();
+  return {slug,title};
+})).then(items => {
+  articles = items.sort((a,b)=>a.title.localeCompare(b.title,"ja"));
+  status.hidden = true;
+  render();
+}).catch(error => {
+  status.hidden = false;
+  status.textContent = "記事タイトルの読み込みに失敗しました。ページを再読み込みしてください。";
+  console.error(error);
+});
+</script>
+</body>
+</html>
