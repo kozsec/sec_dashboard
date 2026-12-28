@@ -14,6 +14,25 @@ fetch("./config/articles.json")
         count.className = "article-count";
         const results = document.createElement("div");
         results.className = "article-tree";
+        const commentStorageKey = "koz-article-catalog-comments-v1";
+
+        function loadComments() {
+            try {
+                return JSON.parse(localStorage.getItem(commentStorageKey) || "{}");
+            } catch {
+                return {};
+            }
+        }
+
+        function saveComment(article, value) {
+            try {
+                const comments = loadComments();
+                comments[article.url] = value;
+                localStorage.setItem(commentStorageKey, JSON.stringify(comments));
+            } catch (error) {
+                console.warn("Could not save article comment in this browser:", error);
+            }
+        }
 
         function createGroup(label, className) {
             const details = document.createElement("details");
@@ -28,14 +47,29 @@ fetch("./config/articles.json")
         function appendArticle(parent, article) {
             const item = document.createElement("div");
             item.className = "article-tree-item";
+
+            const main = document.createElement("div");
+            main.className = "article-tree-item-main";
             const link = document.createElement("a");
             link.href = article.url;
             link.textContent = article.title;
-            item.appendChild(link);
+            main.appendChild(link);
+
             const updated = document.createElement("span");
             updated.className = "article-updated";
             updated.textContent = `（最終更新：${article.last_updated || "未確認"}）`;
-            item.appendChild(updated);
+            main.appendChild(updated);
+            item.appendChild(main);
+
+            const comment = document.createElement("textarea");
+            comment.className = "article-comment";
+            comment.rows = 1;
+            comment.placeholder = "コメント・確認メモ";
+            comment.setAttribute("aria-label", `${article.title} のコメント`);
+            comment.value = loadComments()[article.url] || "";
+            comment.addEventListener("input", () => saveComment(article, comment.value));
+            item.appendChild(comment);
+
             parent.appendChild(item);
         }
 
