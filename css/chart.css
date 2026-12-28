@@ -1,0 +1,36 @@
+/* Reusable chart component */
+.koz-chart {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: 320px;
+    padding: 18px;
+    border: 1px solid #e6eaf0;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.koz-chart canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.koz-chart-note {
+    margin: 10px 2px 0;
+    color: #687386;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .koz-chart {
+        height: 260px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .koz-chart-note {
+        font-size: 11px;
+    }
+}
