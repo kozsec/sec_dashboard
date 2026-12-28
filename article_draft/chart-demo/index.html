@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>グラフ表示テスト | Business Post</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/chart.css">
+<style>
+.chart-demo-page {
+    width: min(900px, calc(100% - 32px));
+    margin: 28px auto 48px;
+    padding: 28px;
+    border: 1px solid #e6eaf0;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 12px 40px rgba(30, 41, 59, 0.05);
+}
+.chart-demo-page h1 {
+    margin: 0 0 8px;
+    color: #1769aa;
+    font-size: 26px;
+}
+.chart-demo-page h2 {
+    margin: 28px 0 12px;
+    padding-left: 10px;
+    border-left: 3px solid #244d70;
+    color: #172033;
+    font-size: 17px;
+}
+.chart-demo-page p {
+    color: #687386;
+    font-size: 13px;
+    line-height: 1.9;
+}
+.chart-demo-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #687386;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+@media (max-width: 600px) {
+    .chart-demo-page {
+        width: calc(100% - 20px);
+        margin: 10px auto 80px;
+        padding: 18px 14px;
+        border-radius: 12px;
+    }
+    .chart-demo-page h1 {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+<body>
+<main class="chart-demo-page">
+<span class="chart-demo-label">BUSINESS POST / CHART TEST</span>
+<h1>グラフ表示テスト</h1>
+<p>Chart.jsを使ったグラフの表示確認ページです。既存の記事や共通CSSは変更せず、追加したグラフ用ファイルだけで動作します。</p>
+
+<h2>在庫の推移と発注点</h2>
+<p>在庫が日々減少し、発注点に達する様子を表したサンプルです。数値は表示確認用の仮データです。</p>
+<div class="koz-chart">
+    <canvas id="inventoryChart" role="img" aria-label="在庫数量の推移と発注点・安全在庫を示す折れ線グラフ"></canvas>
+</div>
+<p class="koz-chart-note">発注点：130個 ／ 安全在庫：30個。実際の記事に掲載する場合は、説明に合わせたデータへ差し替えます。</p>
+
+<h2>表示できない場合</h2>
+<p>このページはChart.jsをCDNから読み込みます。ネットワークやCDNへの接続が制限されている環境では、グラフが表示されない場合があります。</p>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="../../js/chart.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const canvas = document.getElementById("inventoryChart");
+
+    if (!window.Chart || !window.KozChart) {
+        canvas.parentElement.innerHTML = "<p>グラフライブラリを読み込めませんでした。ネットワーク接続をご確認ください。</p>";
+        return;
+    }
+
+    KozChart.create(canvas, {
+        type: "line",
+        data: {
+            labels: ["開始", "1日目", "2日目", "3日目", "4日目", "5日目", "6日目", "7日目"],
+            datasets: [
+                {
+                    label: "在庫数量",
+                    data: [250, 220, 195, 165, 140, 115, 90, 65],
+                    borderColor: KozChart.palette.blue,
+                    backgroundColor: "rgba(37, 99, 235, 0.08)",
+                    borderWidth: 3,
+                    pointRadius: 3,
+                    pointHoverRadius: 5,
+                    tension: 0.25
+                },
+                {
+                    label: "発注点",
+                    data: [130, 130, 130, 130, 130, 130, 130, 130],
+                    borderColor: KozChart.palette.cyan,
+                    borderWidth: 2,
+                    borderDash: [6, 5],
+                    pointRadius: 0
+                },
+                {
+                    label: "安全在庫",
+                    data: [30, 30, 30, 30, 30, 30, 30, 30],
+                    borderColor: KozChart.palette.muted,
+                    borderWidth: 1.5,
+                    borderDash: [3, 5],
+                    pointRadius: 0
+                }
+            ]
+        },
+        options: {
+            scales: {
+                y: {
+                    min: 0,
+                    max: 300,
+                    title: {
+                        display: true,
+                        text: "在庫数量（個）",
+                        color: KozChart.palette.muted
+                    }
+                },
+                x: {
+                    title: {
+                        display: true,
+                        text: "経過日数",
+                        color: KozChart.palette.muted
+                    }
+                }
+            }
+        }
+    });
+});
+</script>
+</body>
+</html>
