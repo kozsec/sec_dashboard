@@ -1,3 +1,4 @@
+from data_store import append_records
 import os
 import json
 import requests
@@ -180,94 +181,8 @@ def fetch_nist():
 
         return
 
-    output_file = os.path.join(
-        OUTPUT_DIR,
-        f"feed_{target_date.replace('-', '')}.json"
-    )
-
-    existing = []
-
-    if os.path.exists(output_file):
-
-        try:
-
-            with open(
-                output_file,
-                "r",
-                encoding="utf-8"
-            ) as f:
-
-                existing = json.load(f)
-
-        except Exception:
-
-            existing = []
-
-    existing_urls = {
-        item.get("url")
-        for item in existing
-    }
-
-    new_articles = []
-
-    for article in articles:
-
-        if article["url"] in existing_urls:
-            continue
-
-        existing_urls.add(
-            article["url"]
-        )
-
-        new_articles.append(
-            article
-        )
-
-    if not new_articles:
-
-        print(
-            "NIST: 新しい記事なし"
-        )
-
-        return
-
-    existing.extend(
-        new_articles
-    )
-
-    existing.sort(
-        key=lambda x: (
-            x.get("date", ""),
-            x.get("time") or ""
-        ),
-        reverse=True
-    )
-
-    os.makedirs(
-        OUTPUT_DIR,
-        exist_ok=True
-    )
-
-    with open(
-        output_file,
-        "w",
-        encoding="utf-8"
-    ) as f:
-
-        json.dump(
-            existing,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-    print(
-        f"NIST: {len(new_articles)}件追加"
-    )
-
-    print(
-        f"保存先: {output_file}"
-    )
+    added = append_records("feed", articles)
+    print(f"NIST: {added}件追加")
 
 
 if __name__ == "__main__":

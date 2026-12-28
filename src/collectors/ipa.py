@@ -1,3 +1,4 @@
+from data_store import append_records
 import json
 import os
 import re
@@ -115,83 +116,8 @@ def extract_date(text):
 
 
 def save_json(data):
-    if not data:
-        print("No IPA updates.")
-        return
-
-    date_str = data[0]["date"].replace("-", "")
-
-    filename = f"data/feed_{date_str}.json"
-
-    os.makedirs(
-        "data",
-        exist_ok=True
-    )
-
-    existing_data = []
-
-    if os.path.exists(filename):
-        try:
-            with open(
-                filename,
-                "r",
-                encoding="utf-8"
-            ) as f:
-                existing_data = json.load(f)
-
-            if not isinstance(existing_data, list):
-                existing_data = []
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-            existing_data = []
-
-    existing_urls = {
-        item.get("url")
-        for item in existing_data
-        if isinstance(item, dict)
-    }
-
-    new_data = []
-
-    for item in data:
-
-        if item.get("url") in existing_urls:
-            continue
-
-        new_data.append(item)
-
-
-    merged_data = (
-        new_data +
-        existing_data
-    )
-
-
-    with open(
-        filename,
-        "w",
-        encoding="utf-8"
-    ) as f:
-
-        json.dump(
-            merged_data,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-        f.write("\n")
-
-
-    print(
-        f"Saved: {filename} "
-        f"(new: {len(new_data)}, "
-        f"total: {len(merged_data)})"
-    )
-
+    added = append_records("feed", data)
+    print(f"New feed records: {added}")
 
 if __name__ == "__main__":
     fetch_ipa()

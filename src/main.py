@@ -1,3 +1,4 @@
+from data_store import cleanup_old_data, migrate_legacy_data
 from collectors.tdnet import fetch_tdnet
 from collectors.cisa_kev import fetch_cisa_kev
 from collectors.ipa import fetch_ipa
@@ -10,6 +11,9 @@ from collectors.rss_sources import fetch_rss_sources
 
 
 def main():
+    migrated = migrate_legacy_data()
+    print(f"Legacy data files migrated: {migrated}")
+    cleanup_old_data()
     fetch_tdnet()
     fetch_cisa_kev()
     fetch_ipa()
@@ -19,6 +23,7 @@ def main():
     fetch_enisa()
     fetch_rss_sources()
     update_epss_cvss()
+    cleanup_old_data()
 
 
 if __name__ == "__main__":

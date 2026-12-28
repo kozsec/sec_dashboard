@@ -4,6 +4,11 @@ import base64
 import html
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse, parse_qs, unquote
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from data_store import append_records, cleanup_old_data
 
 import requests
 from bs4 import BeautifulSoup
@@ -516,139 +521,49 @@ def save_json(path, data):
         f.write("\n")
 
 
-def append_articles(
-    date_string,
-    articles,
-):
-
-    os.makedirs(
-        OUTPUT_DIR,
-        exist_ok=True,
-    )
-
-    current_path = os.path.join(
-        OUTPUT_DIR,
-        f"other_{date_string.replace('-', '')}.json",
-    )
-
-    current_data = load_json(
-        current_path
-    )
-
-    date_dt = datetime.strptime(
-        date_string,
-        "%Y-%m-%d",
-    )
-
-    previous_date = (
-        date_dt - timedelta(days=1)
-    ).strftime("%Y-%m-%d")
-
-    previous_path = os.path.join(
-        OUTPUT_DIR,
-        f"other_{previous_date.replace('-', '')}.json",
-    )
-
-    previous_data = load_json(
-        previous_path
-    )
-
-    existing_urls = {
-        item.get("url")
-        for item in (
-            current_data + previous_data
-        )
-        if isinstance(item, dict)
-        and item.get("url")
-    }
-
-    added = 0
+def append_articles(date_string, articles):
+    records = []
     skipped = 0
 
     for article in articles:
-
-        url = article["url"]
-
-        if url in existing_urls:
-
+        url = article.get("url")
+        if not url:
             skipped += 1
-
             continue
 
-        published_date = get_article_published_date(
-            url
-        )
-
+        published_date = get_article_published_date(url)
         if not published_date:
-
             skipped += 1
-
             continue
 
         try:
-
             published_dt = datetime.fromisoformat(
-                published_date.replace(
-                    "Z",
-                    "+00:00"
-                )
+                published_date.replace("Z", "+00:00")
             )
-
             if published_dt.tzinfo is None:
-
-                published_dt = published_dt.replace(
-                    tzinfo=timezone.utc
-                )
+                published_dt = published_dt.replace(tzinfo=timezone.utc)
 
             now = datetime.now(timezone.utc)
-
-            if (
-                published_dt < now - timedelta(days=3)
-                or published_dt > now
-            ):
-
+            if published_dt < now - timedelta(days=3) or published_dt > now:
                 skipped += 1
-
                 continue
-
         except Exception:
-
             skipped += 1
-
             continue
 
-        record = {
+        records.append({
             "source": "Web",
             "date": date_string,
             "time": None,
-            "organization": article.get(
-                "organization"
-            ),
-            "identifier": article.get(
-                "identifier"
-            ),
-            "title": article["title"],
+            "organization": article.get("organization"),
+            "identifier": article.get("identifier"),
+            "title": article.get("title"),
             "url": url,
-        }
+        })
 
-        current_data.insert(
-            0,
-            record,
-        )
-
-        existing_urls.add(url)
-
-        added += 1
-
-    if added > 0:
-
-        save_json(
-            current_path,
-            current_data,
-        )
-
-    return added, skipped
-
+    added = append_records("articles", records)
+    cleanup_old_data()
+    return added, skipped + max(0, len(records) - added)
 
 def fetch_gmail_alerts():
 

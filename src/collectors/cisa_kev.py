@@ -1,3 +1,4 @@
+from data_store import append_records, load_records, save_records
 import json
 import os
 import requests
@@ -81,166 +82,34 @@ def fetch_cisa_kev():
 
 # -- Save(Feed)
 def save_json(data):
+    added = append_records("feed", data)
+    print(f"New CISA KEV feed records: {added}")
 
-    if not data:
-        print("No new CISA KEV vulnerabilities.")
-        return
-
-    date_str = data[0]["date"].replace("-", "")
-
-    filename = (
-        f"data/feed_{date_str}.json"
-    )
-
-    os.makedirs(
-        "data",
-        exist_ok=True
-    )
-
-    existing_data = []
-
-    if os.path.exists(filename):
-
-        with open(
-            filename,
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            try:
-                existing_data = json.load(f)
-
-            except json.JSONDecodeError:
-                existing_data = []
-
-
-    existing_urls = {
-        item.get("url")
-        for item in existing_data
-        if isinstance(item, dict)
-        and item.get("url")
-    }
-
-
-    new_data = [
-        item
-        for item in data
-        if item.get("url")
-        and item["url"] not in existing_urls
-    ]
-
-    combined_data = (
-        new_data +
-        existing_data
-    )
-
-
-    with open(
-        filename,
-        "w",
-        encoding="utf-8"
-    ) as f:
-
-        json.dump(
-            combined_data,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-        f.write("\n")
-
-
-    print(
-        f"New data: {len(new_data)}"
-    )
-
-    print(
-        f"Total vulnerabilities: "
-        f"{len(combined_data)}"
-    )
-
-    print(
-        f"Saved: {filename}"
-    )
-
-
-# -- Save(vuln)
 def save_vulnerabilities_json(data):
-
-    if not data:
-        print(
-            "No new CISA KEV vulnerabilities "
-            "for vulnerabilities.json."
-        )
-        return
-
-    filename = "data/vulnerabilities.json"
-
-    os.makedirs(
-        "data",
-        exist_ok=True
-    )
-
-
-    existing_records = []
-
-    if os.path.exists(filename):
-
-        with open(
-            filename,
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            try:
-                existing_records = json.load(f)
-
-            except json.JSONDecodeError:
-                existing_records = []
-
-
+    existing_records = load_records("vulnerabilities")
     existing_by_cve = {
         item.get("cve"): item
         for item in existing_records
-        if isinstance(item, dict)
-        and item.get("cve")
+        if item.get("cve")
     }
 
-
-    new_records = []
-
-
     for item in data:
-
         date_added = item.get("date")
-
-        if date_added:
-
-            published = datetime.strptime(
-                date_added,
-                "%Y-%m-%d"
-            ).strftime("%Y/%m/%d")
-
-        else:
-
-            published = None
-
-
+        published = (
+            datetime.strptime(date_added, "%Y-%m-%d").strftime("%Y/%m/%d")
+            if date_added else None
+        )
         cve = item.get("identifier")
+        if not cve:
+            continue
 
         if cve in existing_by_cve:
-
             record = existing_by_cve[cve]
-
             record["kev"] = "あり"
-
             if not record.get("published"):
                 record["published"] = published
-
             if not record.get("last_update"):
                 record["last_update"] = published
-
             continue
 
         record = {
@@ -253,49 +122,14 @@ def save_vulnerabilities_json(data):
             "cvss": None,
             "cvss_vector": None,
             "published": published,
-            "last_update": published
+            "last_update": published,
         }
+        existing_records.append(record)
+        existing_by_cve[cve] = record
 
-        new_records.append(record)
+    save_records("vulnerabilities", existing_records)
+    print(f"Vulnerability records saved: {len(existing_records)}")
 
-    combined_records = (
-        new_records +
-        existing_records
-    )
-
-
-    with open(
-        filename,
-        "w",
-        encoding="utf-8"
-    ) as f:
-
-        json.dump(
-            combined_records,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-        f.write("\n")
-
-
-    print(
-        f"New vulnerabilities: "
-        f"{len(new_records)}"
-    )
-
-    print(
-        f"Total vulnerabilities: "
-        f"{len(combined_records)}"
-    )
-
-    print(
-        f"Saved: {filename}"
-    )
-
-
-# -- Main
 if __name__ == "__main__":
 
     vulnerabilities = fetch_cisa_kev()

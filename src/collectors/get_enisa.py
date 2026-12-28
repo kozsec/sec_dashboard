@@ -1,3 +1,4 @@
+from data_store import append_records
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
@@ -13,11 +14,6 @@ PUBLICATIONS_URL = f"{BASE_URL}/publications"
 target_data = datetime.now().strftime("%Y-%m-%d")
 
 OUTPUT_DIR = "data"
-OUTPUT_FILE = os.path.join(
-    OUTPUT_DIR,
-    f"feed_{target_data.replace('-', '')}.json"
-)
-
 
 def get_publication_type(url):
 
@@ -170,53 +166,8 @@ def fetch_enisa():
 
 
 def save_results(results):
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-    existing = []
-
-    if os.path.exists(OUTPUT_FILE):
-        try:
-            with open(
-                OUTPUT_FILE,
-                "r",
-                encoding="utf-8"
-            ) as f:
-                existing = json.load(f)
-
-        except (
-            json.JSONDecodeError,
-            OSError
-        ):
-            existing = []
-
-    existing_urls = {
-        item.get("url")
-        for item in existing
-    }
-
-    new_items = [
-        item
-        for item in results
-        if item.get("url") not in existing_urls
-    ]
-
-    existing.extend(new_items)
-
-    with open(
-        OUTPUT_FILE,
-        "w",
-        encoding="utf-8"
-    ) as f:
-        json.dump(
-            existing,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-    print(f"ENISA新規追加: {len(new_items)}件")
-    print(f"保存先: {OUTPUT_FILE}")
-
+    added = append_records("feed", results)
+    print(f"ENISA新規追加: {added}件")
 
 if __name__ == "__main__":
     fetch_enisa()

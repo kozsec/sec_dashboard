@@ -1,6 +1,13 @@
 name: Security Watch
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "js/dashboard.js"
+      - "index.html"
   schedule:
     - cron: "49 * * * *"
   workflow_dispatch:

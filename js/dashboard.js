@@ -343,134 +343,63 @@ async function fetchJson(filename) {
     }
 }
 
+function isWithinSelectedRange(value) {
+    const date = parseLocalDate(value);
+    if (!date) return false;
+
+    const { start, end } = getDateRange();
+    return date >= start && date <= end;
+}
+
 async function loadData() {
-
     try {
-
-        const today =
-            new Date();
-
-        const days =
-            Number(
-                document.getElementById(
-                    "days-select"
-                ).value
-            );
-
-
-        const feedRequests = [];
-
-        const otherRequests = [];
-
-
-        for (
-            let i = 0;
-            i < days;
-            i++
-        ) {
-
-            const date =
-                new Date(today);
-
-            date.setDate(
-                today.getDate() - i
-            );
-
-            const dateString =
-                formatDate(date);
-
-
-            const feedFile =
-                `${DATA_DIR}/feed_${dateString}.json`;
-
-            feedRequests.push(
-                fetchJson(feedFile)
-            );
-
-
-
-            const otherFile =
-                `${DATA_DIR}/other_${dateString}.json`;
-
-            otherRequests.push(
-                fetchJson(otherFile)
-            );
-        }
-
-        const vulnerabilityRequest =
-            fetchJson(
-                `${DATA_DIR}/vulnerabilities.json`
-            );
-
-
         const [
-            feedResults,
-            otherResults,
+            feedData,
+            articleData,
             vulnerabilityData
         ] = await Promise.all([
-            Promise.all(feedRequests),
-            Promise.all(otherRequests),
-            vulnerabilityRequest
+            fetchJson(`${DATA_DIR}/feed.json`),
+            fetchJson(`${DATA_DIR}/articles.json`),
+            fetchJson(`${DATA_DIR}/vulnerabilities.json`)
         ]);
 
-        const allFeedItems = feedResults.flat();
+        const selectedFeed = feedData.filter(item =>
+            isWithinSelectedRange(item.date)
+        );
 
         overseaArticles = sortDisclosures(
-            allFeedItems.filter(item => (item.source || "").startsWith("海外"))
-        );
-
-        disclosures = allFeedItems.filter(
-            item => !(item.source || "").startsWith("海外")
-        );
-
-        disclosures =
-            sortDisclosures(
-                disclosures
-            );
-
-        securityArticles =
-            otherResults.flat();
-
-
-        securityArticles =
-            sortSecurityArticles(
-                securityArticles
-            );
-
-
-        vulnerabilities =
-            Array.isArray(
-                vulnerabilityData
+            selectedFeed.filter(item =>
+                (item.source || "").startsWith("海外")
             )
-                ? vulnerabilityData
-                : [];
+        );
 
+        disclosures = sortDisclosures(
+            selectedFeed.filter(item =>
+                !(item.source || "").startsWith("海外")
+            )
+        );
+
+        securityArticles = sortSecurityArticles(
+            articleData.filter(item =>
+                isWithinSelectedRange(item.date)
+            )
+        );
+
+        vulnerabilities = Array.isArray(vulnerabilityData)
+            ? vulnerabilityData
+            : [];
 
         initializeDashboard();
-
-
     } catch (error) {
-
         console.error(error);
-
-        document.getElementById(
-            "disclosures"
-        ).innerHTML = `
-
+        document.getElementById("disclosures").innerHTML = `
             <div class="error">
-
                 データを読み込めませんでした。<br>
-
-                ${escapeHtml(
-                    error.message
-                )}
-
+                ${escapeHtml(error.message)}
             </div>
-
         `;
     }
 }
-
 
 
 function initializeDashboard() {

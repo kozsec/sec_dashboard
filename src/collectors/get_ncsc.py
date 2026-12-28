@@ -1,3 +1,4 @@
+from data_store import append_records
 import os
 import json
 import requests
@@ -80,67 +81,8 @@ def parse_rss(xml_data, category):
 
 
 def save_json(articles):
-
-    if not articles:
-        print("NCSC: 新しい記事はありません")
-        return
-
-    today = datetime.now().strftime("%Y%m%d")
-
-    output_file = os.path.join(
-        OUTPUT_DIR,
-        f"feed_{today}.json"
-    )
-
-    existing = []
-
-    if os.path.exists(output_file):
-        try:
-            with open(output_file, "r", encoding="utf-8") as f:
-                existing = json.load(f)
-        except Exception:
-            existing = []
-
-    # URLで重複排除
-    existing_urls = {
-        item.get("url")
-        for item in existing
-    }
-
-    new_articles = []
-
-    for article in articles:
-
-        if article["url"] in existing_urls:
-            continue
-
-        existing_urls.add(article["url"])
-        new_articles.append(article)
-
-    if not new_articles:
-        print("NCSC: 新しい記事なし")
-        return
-
-    existing.extend(new_articles)
-    
-    existing.sort(
-        key=lambda x: (
-            x.get("date") or "",
-            x.get("time") or ""
-        ),
-        reverse=True
-    )
-
-    with open(output_file, "w", encoding="utf-8") as f:
-        json.dump(
-            existing,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-    print(f"NCSC: {len(new_articles)}件追加")
-    print(f"保存先: {output_file}")
+    added = append_records("feed", articles)
+    print(f"NCSC: {added}件追加")
 
 def main():
 

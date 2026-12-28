@@ -1,3 +1,4 @@
+from data_store import append_records
 import json
 import os
 import xml.etree.ElementTree as ET
@@ -78,7 +79,7 @@ def parse_feed(content, source):
             continue
 
         now = datetime.now(JST)
-        if published_at < now - timedelta(days=90) or published_at > now:
+        if published_at < now - timedelta(days=30) or published_at > now:
             continue
 
         articles.append({
@@ -100,58 +101,8 @@ def parse_feed(content, source):
 
 
 def save_articles(articles):
-    grouped = {}
-
-    for article in articles:
-        filename = os.path.join(
-            OUTPUT_DIR,
-            f"feed_{article['date'].replace('-', '')}.json"
-        )
-        grouped.setdefault(filename, []).append(article)
-
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-    for filename, new_articles in grouped.items():
-        existing = []
-
-        if os.path.exists(filename):
-            try:
-                with open(filename, "r", encoding="utf-8") as file:
-                    existing = json.load(file)
-                if not isinstance(existing, list):
-                    existing = []
-            except (OSError, json.JSONDecodeError):
-                existing = []
-
-        urls = {
-            item.get("url")
-            for item in existing
-            if isinstance(item, dict)
-        }
-
-        added = [
-            item for item in new_articles
-            if item["url"] not in urls
-        ]
-
-        if not added:
-            continue
-
-        merged = existing + added
-        merged.sort(
-            key=lambda item: (
-                item.get("date") or "",
-                item.get("time") or ""
-            ),
-            reverse=True
-        )
-
-        with open(filename, "w", encoding="utf-8") as file:
-            json.dump(merged, file, ensure_ascii=False, indent=2)
-            file.write("\n")
-
-        print(f"{filename}: {len(added)}件追加")
-
+    added = append_records("feed", articles)
+    print(f"RSS新規追加: {added}件")
 
 def fetch_rss_sources():
     with open(CONFIG_FILE, "r", encoding="utf-8") as file:

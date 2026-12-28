@@ -1,3 +1,4 @@
+from data_store import save_records
 import json
 import time
 from pathlib import Path
@@ -426,41 +427,7 @@ def update_scores(data):
 
 
 def save_json(data):
-
-    with open(
-        JSON_FILE,
-        "w",
-        encoding="utf-8"
-    ) as f:
-
-        json.dump(
-            data,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-        f.write(
-            "\n"
-        )
-
-
-def main():
-
-
-    data = load_json()
-
-    if not data:
-
-        return
-
-    data, updated_count = (
-        update_scores(data)
-    )
-
-    save_json(
-        data
-    )
+    save_records("vulnerabilities", data)
 
 if __name__ == "__main__":
 

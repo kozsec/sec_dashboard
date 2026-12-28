@@ -1,3 +1,4 @@
+from data_store import append_records
 import json
 import os
 import requests
@@ -277,90 +278,8 @@ def filter_security_disclosures(disclosures):
 
 
 def save_json(data):
-    if not data:
-        print("No security-related disclosures.")
-        return
-
-    date_str = data[0]["date"].replace("-", "")
-
-    filename = (
-        f"data/feed_{date_str}.json"
-    )
-
-    os.makedirs(
-        "data",
-        exist_ok=True
-    )
-
-    existing_data = []
-
-    if os.path.exists(filename):
-
-        with open(
-            filename,
-            "r",
-            encoding="utf-8"
-        ) as f:
-
-            try:
-                existing_data = json.load(f)
-
-            except json.JSONDecodeError:
-                existing_data = []
-
-
-    existing_urls = {
-        item.get("url")
-        for item in existing_data
-        if isinstance(item, dict)
-        and item.get("url")
-    }
-
-
-    new_data = [
-        item
-        for item in data
-        if item.get("url")
-        and item["url"] not in existing_urls
-    ]
-
-    combined_data = (
-        new_data +
-        existing_data
-    )
-
-
-    with open(
-        filename,
-        "w",
-        encoding="utf-8"
-    ) as f:
-
-        json.dump(
-            combined_data,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-        f.write("\n")
-
-
-    print(
-        f"New data: "
-        f"{len(new_data)}"
-    )
-
-    print(
-        f"Total disclosures: "
-        f"{len(combined_data)}"
-    )
-
-    print(
-        f"Saved: {filename}"
-    )
-
-
+    added = append_records("feed", data)
+    print(f"New feed records: {added}")
 
 if __name__ == "__main__":
     fetch_tdnet()
