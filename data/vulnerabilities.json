@@ -731,6 +731,42 @@
     ]
   },
   {
+    "cve": "CVE-2026-152654",
+    "company": "SonicWall",
+    "product": null,
+    "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.01991,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/12/28",
+    "last_update": "2026/12/28"
+  },
+  {
+    "cve": "CVE-2026-139968",
+    "company": "Six Apart",
+    "product": null,
+    "title": "Six Apart Movable Type Code Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.02231,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/12/28",
+    "last_update": "2026/12/28"
+  },
+  {
+    "cve": "CVE-2026-155261",
+    "company": "Rocket Software",
+    "product": null,
+    "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.00584,
+    "cvss": 6.9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/12/28",
+    "last_update": "2026/12/28"
+  },
+  {
     "cve": "CVE-2023-45648",
     "company": "Apache",
     "product": null,
