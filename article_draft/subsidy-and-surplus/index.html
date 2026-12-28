@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>補助金と余剰 | Business & Economics</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+<style>
+.subsidy-figure{margin:3mm 0 2mm;padding:10px;border:1px solid #d7dee6;border-radius:12px;background:linear-gradient(180deg,#fff 0%,#f8fafc 100%);box-shadow:0 6px 20px rgb(23 32 51 / 5%)}
+.subsidy-figure svg{display:block;width:100%;height:auto}
+.subsidy-figure text{font-family:Arial,"Noto Sans JP",sans-serif;fill:#172033}
+.graph-note{margin:0 1mm 3mm;color:#657180;font-size:8.5pt;line-height:1.7}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:2mm 0 3mm;font-size:8.5pt}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.swatch{width:12px;height:12px;border-radius:3px;display:inline-block}
+.area-table{width:100%;border-collapse:collapse;font-size:9pt;margin:3mm 0}
+.area-table th,.area-table td{border:1px solid #d7dee6;padding:7px;text-align:center}
+.area-table th{background:#f2f6f9}
+.formula-box{margin:3mm 0;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0}
+.formula-box strong{color:#244d70}
+@media print{.subsidy-figure,.formula-box,.area-table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="book">
+<article class="page cover-page">
+<header class="cover-header">
+<p class="cover-label">BUSINESS & ECONOMICS</p><div class="cover-line"></div>
+<h1>補助金と余剰</h1>
+<p class="cover-title">消費者余剰・生産者余剰・死荷重</p>
+<p class="cover-description">補助金は誰の利益を増やすのか。そして、社会全体では何が失われるのか。</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span></div>
+</header>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">01</span>補助金と市場</h1>
+<p class="lead">取引を促す政策は、価格・数量・余剰をどう変えるか</p>
+</header>
+<section class="article-section">
+<h2>補助金とは</h2>
+<p>　補助金は、政府などが特定の財・サービスの生産者や消費者に対して金銭的な支援を行い、経済活動を促す政策です。ここでは、財1単位を取引するごとに一定額を生産者へ支給する「生産者補助金」を考えます。</p>
+<p>　生産者は、消費者から受け取る販売価格に補助金を加えた金額を受け取ります。そのため、同じ数量を供給する場合に必要な消費者向けの販売価格が下がり、供給曲線は補助金額分だけ下方へ移動します。</p>
+<h2>補助金導入前の市場均衡</h2>
+<p>　需要曲線と供給曲線の交点で、需要量と供給量が一致します。この点が補助金導入前の市場均衡です。均衡価格を消費者が支払う価格、生産者が受け取る価格として、両者は同じです。</p>
+<div class="subsidy-figure">
+<svg viewBox="0 0 760 470" role="img" aria-label="補助金導入前の需要曲線と供給曲線の交点">
+<defs><marker id="arr1" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#687386" stroke-width="1.2"/></marker></defs>
+<path d="M80 70 V410 H700" fill="none" stroke="#687386" stroke-width="1.7" marker-end="url(#arr1)"/>
+<path d="M80 100 L620 370" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M80 370 L620 100" fill="none" stroke="#e39a42" stroke-width="4"/>
+<path d="M80 235 H320" stroke="#687386" stroke-dasharray="5 5" stroke-width="1.5"/>
+<path d="M320 235 V410" stroke="#687386" stroke-dasharray="5 5" stroke-width="1.5"/>
+<circle cx="320" cy="235" r="6" fill="#172033"/>
+<text x="335" y="225" font-size="16" font-weight="bold">均衡 E₀</text>
+<text x="335" y="252" font-size="14">価格 P₀・数量 Q₀</text>
+<text x="510" y="85" font-size="17" fill="#2563eb">需要曲線 D</text>
+<text x="510" y="400" font-size="17" fill="#b87520">供給曲線 S₀</text>
+<text x="30" y="80" font-size="14">価格</text><text x="680" y="440" font-size="14">数量</text>
+<text x="58" y="241" font-size="13">P₀</text><text x="307" y="435" font-size="13">Q₀</text>
+</svg>
+</div>
+<p class="graph-note">概念図。縦軸は価格、横軸は取引数量です。需要曲線は右下がり、供給曲線は右上がりで示しています。</p>
+<h2>余剰とは</h2>
+<p>　消費者余剰は、消費者が支払ってもよいと考える価格（需要価格）と、実際に支払う価格との差から生じる利益です。生産者余剰は、実際に受け取る価格と、供給に必要な最低価格（供給価格）との差から生じる利益です。</p>
+<p>　需要曲線より下、価格線より上の領域が消費者余剰、価格線より上、供給曲線より下の領域が生産者余剰です。</p>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">02</span>補助金による市場の変化</h1>
+<p class="lead">消費者価格は下がり、生産者の受取価格は上がる</p>
+</header>
+<section class="article-section">
+<h2>供給曲線が下方へ移動する</h2>
+<p>　生産者に1単位当たり s の補助金を支給すると、生産者は消費者から受け取る価格に s を加えた金額を受け取ります。したがって、生産者が従来と同じ数量を供給するために必要な消費者価格は、補助金額分だけ低くなります。</p>
+<p>　その結果、供給曲線は S₀ から S₁ へ下方（右方）に移動します。新しい均衡では取引数量が増加し、消費者が支払う価格は低下します。一方、生産者が受け取る補助金込みの価格は上昇します。</p>
+<div class="subsidy-figure">
+<svg viewBox="0 0 760 510" role="img" aria-label="補助金により供給曲線が下方移動し、消費者価格が下がり生産者受取価格が上がる図">
+<path d="M80 65 V440 H700" fill="none" stroke="#687386" stroke-width="1.7"/>
+<path d="M80 100 L620 370" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M80 370 L620 100" fill="none" stroke="#e39a42" stroke-width="3.5"/>
+<path d="M80 430 L620 160" fill="none" stroke="#16a6a1" stroke-width="4"/>
+<path d="M80 235 H320 M320 235 V440" stroke="#687386" stroke-dasharray="5 5" stroke-width="1.4"/>
+<path d="M80 280 H380 M380 280 V440" stroke="#16a6a1" stroke-dasharray="5 5" stroke-width="1.4"/>
+<path d="M80 190 H380" stroke="#e39a42" stroke-dasharray="5 5" stroke-width="1.4"/>
+<path d="M380 190 V280" stroke="#172033" stroke-width="2"/>
+<circle cx="320" cy="235" r="5.5" fill="#172033"/><circle cx="380" cy="280" r="5.5" fill="#16a6a1"/>
+<text x="330" y="220" font-size="14" font-weight="bold">E₀</text><text x="390" y="300" font-size="14" font-weight="bold">E₁</text>
+<text x="92" y="181" font-size="14" fill="#b87520">生産者受取価格 Pₚ</text>
+<text x="92" y="273" font-size="14" fill="#168c88">消費者価格 P꜀</text>
+<text x="390" y="238" font-size="14">補助金 s</text>
+<text x="535" y="82" font-size="16" fill="#2563eb">需要 D</text>
+<text x="535" y="116" font-size="16" fill="#b87520">供給 S₀</text>
+<text x="535" y="180" font-size="16" fill="#168c88">補助金後 S₁</text>
+<text x="28" y="80" font-size="14">価格</text><text x="680" y="470" font-size="14">数量</text>
+<text x="58" y="286" font-size="13">P꜀</text><text x="58" y="196" font-size="13">Pₚ</text>
+<text x="306" y="462" font-size="13">Q₀</text><text x="367" y="462" font-size="13">Q₁</text>
+</svg>
+</div>
+<p class="graph-note">概念図。補助金後は消費者価格 P꜀ と生産者受取価格 Pₚ が分かれ、その差が1単位当たりの補助金 s です。取引数量は Q₀ から Q₁ に増加します。</p>
+<h2>誰が得をするのか</h2>
+<ul>
+<li>消費者：購入価格が下がるため、消費者余剰が増加する。</li>
+<li>生産者：補助金込みの受取価格が上がるため、生産者余剰が増加する。</li>
+<li>政府：補助金の支出が発生する。支出額は「1単位当たり補助金×補助金後の取引数量」。</li>
+</ul>
+<div class="formula-box"><strong>政府の補助金支出</strong><p>補助金支出 ＝ s × Q₁</p></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">03</span>余剰はどう変化するか</h1>
+<p class="lead">消費者余剰・生産者余剰・政府支出を同じ図で捉える</p>
+</header>
+<section class="article-section">
+<h2>補助金後の余剰の領域</h2>
+<p>　補助金後は、消費者が支払う価格 P꜀ と生産者が受け取る価格 Pₚ が異なります。消費者余剰は需要曲線と消費者価格線の間、生産者余剰は生産者受取価格線と元の供給曲線の間に生じます。</p>
+<div class="subsidy-figure">
+<svg viewBox="0 0 760 520" role="img" aria-label="補助金後の消費者余剰、生産者余剰、政府支出を色分けした需要供給グラフ">
+<defs><pattern id="csHatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#2563eb" stroke-opacity=".18" stroke-width="1"/></pattern></defs>
+<path d="M80 65 V440 H700" fill="none" stroke="#687386" stroke-width="1.7"/>
+<path d="M80 100 L620 370" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M80 370 L620 100" fill="none" stroke="#e39a42" stroke-width="3.5"/>
+<path d="M80 430 L620 160" fill="none" stroke="#16a6a1" stroke-width="3.5"/>
+<!-- Consumer surplus -->
+<path d="M80 100 L380 250 L80 250 Z" fill="#6aa7f5" fill-opacity=".42"/>
+<!-- Producer surplus -->
+<path d="M80 370 L80 220 L380 220 Z" fill="#f0b35e" fill-opacity=".52"/>
+<!-- Government expenditure -->
+<rect x="80" y="220" width="300" height="30" fill="#8b78d6" fill-opacity=".38" stroke="#7562bd" stroke-width="1.5"/>
+<!-- DWL -->
+<path d="M320 220 L380 250 L380 190 Z" fill="#e76b6b" fill-opacity=".65" stroke="#c84f4f" stroke-width="1.5"/>
+<path d="M80 250 H380 M380 190 V440" stroke="#687386" stroke-dasharray="5 5" stroke-width="1.2"/>
+<text x="178" y="185" font-size="17" font-weight="bold" fill="#245fba">消費者余剰</text>
+<text x="170" y="330" font-size="17" font-weight="bold" fill="#a86b1c">生産者余剰</text>
+<text x="165" y="242" font-size="13" font-weight="bold" fill="#5947a4">政府支出</text>
+<text x="400" y="205" font-size="14" font-weight="bold" fill="#c84f4f">死荷重</text>
+<text x="535" y="82" font-size="15" fill="#2563eb">需要 D</text>
+<text x="535" y="116" font-size="15" fill="#b87520">供給 S₀</text>
+<text x="535" y="180" font-size="15" fill="#168c88">供給 S₁</text>
+<text x="28" y="80" font-size="14">価格</text><text x="680" y="470" font-size="14">数量</text>
+<text x="58" y="255" font-size="12">P꜀</text><text x="58" y="225" font-size="12">Pₚ</text>
+<text x="307" y="462" font-size="12">Q₀</text><text x="367" y="462" font-size="12">Q₁</text>
+</svg>
+</div>
+<p class="graph-note">模式図。各領域の位置関係を示すための概念図です。消費者余剰・生産者余剰は補助金後の価格を基準に示し、政府支出は価格差×取引数量の長方形で示しています。死荷重は元の需要曲線と供給曲線に挟まれた追加取引分の損失です。</p>
+<h2>消費者余剰と生産者余剰</h2>
+<p>　消費者価格が低下すると、既存の購入者は同じ財をより安く購入でき、新たな購入者も市場に参加します。このため、消費者余剰は増加します。</p>
+<p>　生産者は補助金を含めた受取価格が上昇し、販売数量も増えるため、生産者余剰も増加します。</p>
+<h2>政府支出</h2>
+<p>　政府支出は、補助金の単価 s に補助金後の取引数量 Q₁ を掛けた長方形の面積です。補助金によって消費者・生産者の余剰が増えても、その財源となる政府支出を無視して社会全体の利益を判断することはできません。</p>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">04</span>死荷重はどこか</h1>
+<p class="lead">補助金によって増えた取引の中に、社会全体の損失が生じる</p>
+</header>
+<section class="article-section">
+<h2>本来の均衡を超えた取引</h2>
+<p>　補助金がない場合、市場では需要曲線と供給曲線が交わる Q₀ まで取引されます。Q₀ を超える数量では、追加で生産するために必要な限界費用（供給曲線）が、消費者がその財に感じる限界的な価値（需要曲線）を上回ります。</p>
+<p>　つまり、Q₀ を超える取引は、消費者が得る価値よりも生産に必要な社会的費用の方が大きい取引です。補助金によって取引数量が Q₁ まで増えると、この差に当たる損失が発生します。</p>
+<h2>死荷重の位置</h2>
+<div class="subsidy-figure">
+<svg viewBox="0 0 760 470" role="img" aria-label="需要曲線と供給曲線の間でQ0からQ1に位置する死荷重の三角形">
+<path d="M80 60 V405 H700" fill="none" stroke="#687386" stroke-width="1.7"/>
+<path d="M80 90 L620 360" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M80 360 L620 90" fill="none" stroke="#e39a42" stroke-width="4"/>
+<path d="M320 210 L380 180 L380 240 Z" fill="#e76b6b" fill-opacity=".68" stroke="#c84f4f" stroke-width="2"/>
+<path d="M320 210 V405 M380 180 V405" stroke="#687386" stroke-dasharray="5 5" stroke-width="1.3"/>
+<circle cx="320" cy="210" r="5" fill="#172033"/>
+<text x="180" y="145" font-size="15" fill="#2563eb">需要曲線 D</text>
+<text x="180" y="330" font-size="15" fill="#b87520">供給曲線 S₀</text>
+<text x="400" y="202" font-size="16" font-weight="bold" fill="#c84f4f">死荷重</text>
+<text x="400" y="225" font-size="13">DとS₀の間の三角形</text>
+<text x="30" y="75" font-size="14">価格</text><text x="680" y="435" font-size="14">数量</text>
+<text x="306" y="428" font-size="13">Q₀</text><text x="367" y="428" font-size="13">Q₁</text>
+</svg>
+</div>
+<p class="graph-note">死荷重は、補助金によって追加された Q₀ から Q₁ の範囲で、需要曲線と補助金導入前の供給曲線に挟まれた三角形です。</p>
+<h2>なぜ社会全体の損失なのか</h2>
+<p>　追加取引の各単位について、消費者が得る価値は需要曲線で表され、生産に必要な限界費用は元の供給曲線で表されます。追加数量では限界費用が限界便益を上回るため、取引によって生まれる社会的余剰は負になります。</p>
+<p>　補助金は消費者と生産者の余剰を増やしますが、その増加分は政府支出によって賄われます。政府支出を差し引いた社会全体の余剰は、補助金がない場合と比べて死荷重分だけ減少します。</p>
+<div class="formula-box"><strong>死荷重（三角形の面積）</strong><p>死荷重 ＝ 1/2 ×（Q₁ − Q₀）×（補助金額 s）</p><p>※直線の需要曲線・供給曲線を仮定した場合。</p></div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">05</span>数値例で整理する</h1>
+<p class="lead">余剰の増加と政府支出を差し引くと、死荷重が残る</p>
+</header>
+<section class="article-section">
+<h2>直線の需要曲線・供給曲線を仮定</h2>
+<p>　仕組みを確認するため、需要曲線と供給曲線を次のように仮定します。価格や数量は説明用の仮想値です。</p>
+<div class="formula-box">
+<p>需要：P＝100 − Q</p>
+<p>供給：P＝20 ＋ Q</p>
+<p>1単位当たり補助金：s＝20</p>
+</div>
+<p>　補助金導入前は、需要価格と供給価格が一致する Q₀＝40、P₀＝60 で均衡します。補助金導入後は、消費者価格が P꜀＝50、生産者受取価格が Pₚ＝70 となり、取引数量は Q₁＝50 に増加します。</p>
+<h2>余剰の変化</h2>
+<table class="area-table">
+<thead><tr><th>項目</th><th>補助金前</th><th>補助金後</th></tr></thead>
+<tbody>
+<tr><td>消費者余剰</td><td>800</td><td>1,250</td></tr>
+<tr><td>生産者余剰</td><td>800</td><td>1,250</td></tr>
+<tr><td>政府支出</td><td>0</td><td>1,000</td></tr>
+<tr><td>社会的余剰</td><td>1,600</td><td>1,500</td></tr>
+</tbody>
+</table>
+<p>　補助金後、消費者余剰は450、生産者余剰も450増加します。しかし、政府支出は1,000です。したがって、社会的余剰は100減少します。</p>
+<div class="formula-box"><strong>死荷重の計算</strong><p>1/2 ×（50 − 40）× 20 ＝ 100</p><p>消費者余剰の増加450 ＋ 生産者余剰の増加450 − 政府支出1,000 ＝ −100</p></div>
+<h2>まとめ</h2>
+<ul>
+<li>生産者補助金により、供給曲線は下方（右方）へ移動する。</li>
+<li>消費者価格は低下し、生産者の補助金込みの受取価格は上昇する。</li>
+<li>消費者余剰と生産者余剰はともに増加する。</li>
+<li>政府支出は、補助金単価×補助金後の取引数量である。</li>
+<li>死荷重は、補助金によって増加した取引数量の範囲で、需要曲線と元の供給曲線に挟まれた三角形である。</li>
+</ul>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">06</span>参考資料・補足</h1>
+<p class="lead">図の読み方と分析上の前提</p>
+</header>
+<section class="article-section">
+<h2>図の読み方</h2>
+<ul>
+<li>需要曲線 D：消費者が各数量に対して支払ってもよいと考える価格。</li>
+<li>供給曲線 S₀：補助金がない場合に、生産者が各数量を供給するために必要な価格。</li>
+<li>補助金後の供給曲線 S₁：生産者補助金を考慮した、消費者が支払う価格ベースの供給曲線。</li>
+<li>消費者価格 P꜀：消費者が実際に支払う価格。</li>
+<li>生産者受取価格 Pₚ：消費者価格に補助金を加えた、生産者が受け取る価格。</li>
+</ul>
+<h2>分析上の前提</h2>
+<p>　本記事は、完全競争市場、外部性のない財、一定額の単位当たり生産者補助金、右下がりの直線需要曲線、右上がりの直線供給曲線を仮定した基本モデルです。税や補助金の財源調達に伴う追加的な歪み、行政コスト、外部効果、補助金の対象となる企業の選別などは考慮していません。</p>
+<p>　補助金の受益が消費者と生産者にどの程度分配されるかは、需要・供給の価格弾力性によって異なります。また、補助金によって外部便益が生じる場合などは、死荷重だけで政策の望ましさを判断できません。</p>
+<h2>参考資料</h2>
+<ul class="source-list">
+<li>Varian, Hal R., <i>Intermediate Microeconomics: A Modern Approach</i>, W. W. Norton.</li>
+<li>Mankiw, N. Gregory, <i>Principles of Economics</i>, Cengage Learning.</li>
+<li>経済学の標準的な部分均衡分析における、単位当たり生産者補助金と厚生分析。</li>
+</ul>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+</article>
+</main>
+</body>
+</html>
