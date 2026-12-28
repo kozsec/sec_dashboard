@@ -24,6 +24,713 @@
     "last_update": "2026/12/28"
   },
   {
+    "cve": "CVE-2026-123890",
+    "company": "Broadcom",
+    "product": null,
+    "title": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.74637,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/11/20",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere?e=48754805"
+    ]
+  },
+  {
+    "cve": "CVE-2026-76466",
+    "company": "Cisco",
+    "product": null,
+    "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.18933,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/11/20",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.f6.ru/media-center/press-releases/cisco-cve-2026-76466/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-40217",
+    "company": "BerriAI",
+    "product": null,
+    "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.96992,
+    "cvss": 8.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/11/18",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-20320",
+    "company": "Cisco",
+    "product": null,
+    "title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.02067,
+    "cvss": 7.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "published": "2026/11/10",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign"
+    ]
+  },
+  {
+    "cve": "CVE-2026-123158",
+    "company": "OpenBSD",
+    "product": null,
+    "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.91529,
+    "cvss": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/11/09",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/leonjza/sshhole-lab",
+      "https://github.com/predkambrij/sshhole-repro"
+    ]
+  },
+  {
+    "cve": "CVE-2026-67279",
+    "company": "MikroTik",
+    "product": null,
+    "title": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.36657,
+    "cvss": 6.9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/09/25",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://npratley.net/reversing-mikrotiks-silent-patch-the-routeros-7-23-4-fix-they-wouldnt-explain/"
+    ]
+  },
+  {
+    "cve": "CVE-2025-25249",
+    "company": "Fortinet",
+    "product": null,
+    "title": "Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.0408,
+    "cvss": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/09/09",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://socradar.io/blog/cve-2025-25249-pivotc2-fortigate-rat/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-85046",
+    "company": "Google",
+    "product": null,
+    "title": "Google Chromium V8 Type Confusion Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.65394,
+    "cvss": 8.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "published": "2026/09/04",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/Serotav/Writeups/blob/77556c57999805fa7815a114da51d91cf24fbea9/v8/When_Sorting_Leads_To_Confusion.md",
+      "https://serotav.github.io/Writeups/v8/when-sorting-leads-to-confusion/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-72530",
+    "company": "TrueConf",
+    "product": "Server",
+    "title": "TrueConf Server Code Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.30989,
+    "cvss": 9.5,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/08/20",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://securelist.com/tr/head-mare-targets-trueconf-server-with-phantomcore/120988/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-72529",
+    "company": "TrueConf",
+    "product": "Server",
+    "title": "TrueConf Server Missing Authentication for Critical Function Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.20712,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/08/20",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://securelist.com/tr/head-mare-targets-trueconf-server-with-phantomcore/120988/"
+    ]
+  },
+  {
+    "cve": "CVE-2025-62593",
+    "company": "Ray-Project",
+    "product": "Ray",
+    "title": "Ray-Project Ray Code Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.58462,
+    "cvss": 9.4,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/08/17",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v"
+    ]
+  },
+  {
+    "cve": "CVE-2026-56291",
+    "company": "Balbooa",
+    "product": "Forms",
+    "title": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.93205,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:Red",
+    "published": "2026/07/10",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://mysites.guru/blog/balbooa-forms-unauthenticated-file-upload-flaw/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-48939",
+    "company": "iCagenda",
+    "product": "iCagenda",
+    "title": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.91809,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:Red",
+    "published": "2026/07/10",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/Polosss/By-Poloss..-..CVE-2026-48939"
+    ]
+  },
+  {
+    "cve": "CVE-2026-55255",
+    "company": "Langflow",
+    "product": "Langflow",
+    "title": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.73795,
+    "cvss": 8.4,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L",
+    "published": "2026/07/07",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-qrpv-q767-xqq2"
+    ]
+  },
+  {
+    "cve": "CVE-2026-34910",
+    "company": "Ubiquiti",
+    "product": "UniFi OS",
+    "title": "Ubiquiti UniFi OS Improper Input Validation Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.90727,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/06/23",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-34909",
+    "company": "Ubiquiti",
+    "product": "UniFi OS",
+    "title": "Ubiquiti UniFi OS Path Traversal Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.8987,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/06/23",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
+    ]
+  },
+  {
+    "cve": "CVE-2022-0492",
+    "company": "Linux",
+    "product": "Kernel",
+    "title": "Linux Kernel Improper Authentication Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.05727,
+    "cvss": 7.8,
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/06/02",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "http://packetstormsecurity.com/files/176099/Docker-cgroups-Container-Escape.html"
+    ]
+  },
+  {
+    "cve": "CVE-2025-34291",
+    "company": "Langflow",
+    "product": "Langflow",
+    "title": "Langflow Origin Validation Error Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.944,
+    "cvss": 9.4,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/05/21",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform"
+    ]
+  },
+  {
+    "cve": "CVE-2026-48027",
+    "company": "Nx",
+    "product": "Nx Console",
+    "title": "Nx Console Embedded Malicious Code Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.02183,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/05/27",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.stepsecurity.io/blog/nx-console-vs-code-extension-compromised"
+    ]
+  },
+  {
+    "cve": "CVE-2026-49869",
+    "company": "Kestra",
+    "product": null,
+    "title": "Kestra OSS OS Command Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.50346,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/09/02",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/kestra-io/kestra/security/advisories/GHSA-5vc5-wxxq-3fjx"
+    ]
+  },
+  {
+    "cve": "CVE-2025-4123",
+    "company": "Grafana",
+    "product": null,
+    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.9881,
+    "cvss": 7.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+    "published": "2026/12/16",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.exploit-db.com/exploits/52491"
+    ]
+  },
+  {
+    "cve": "CVE-2024-3157",
+    "company": "Google",
+    "product": null,
+    "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.01891,
+    "cvss": 9.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "published": "2026/12/16",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://issues.chromium.org/issues/331237485"
+    ]
+  },
+  {
+    "cve": "CVE-2021-3199",
+    "company": "ONLYOFFICE",
+    "product": null,
+    "title": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.88539,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/10/08",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/moehw/poc_exploits/tree/master/CVE-2021-3199/poc_uploadImageFile.py",
+      "https://github.com/nola-milkin/poc_exploits/blob/master/CVE-2021-3199/poc_uploadImageFile.py"
+    ]
+  },
+  {
+    "cve": "CVE-2026-140097",
+    "company": "Vite",
+    "product": null,
+    "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.59478,
+    "cvss": 9.1,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/12/11",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+    ]
+  },
+  {
+    "cve": "CVE-2015-5477",
+    "company": "ISC",
+    "product": null,
+    "title": " ISC BIND Data Processing Errors Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.99584,
+    "cvss": 7.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "published": "2026/10/08",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.exploit-db.com/exploits/37721/"
+    ]
+  },
+  {
+    "cve": "CVE-2023-22894",
+    "company": "Strapi",
+    "product": null,
+    "title": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.03753,
+    "cvss": 4.9,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+    "published": "2026/10/08",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://strapi.io/blog/security-disclosure-of-vulnerabilities-cve",
+      "https://www.ghostccamm.com/blog/multi_strapi_vulns/"
+    ]
+  },
+  {
+    "cve": "CVE-2015-3306",
+    "company": "ProFTPD",
+    "product": null,
+    "title": "ProFTPD Improper Access Control Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.99497,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/10/08",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "http://packetstormsecurity.com/files/131567/ProFTPd-CPFR-CPTO-Proof-Of-Concept.html",
+      "http://packetstormsecurity.com/files/132218/ProFTPD-1.3.5-Mod_Copy-Command-Execution.html",
+      "http://packetstormsecurity.com/files/162777/ProFTPd-1.3.5-Remote-Command-Execution.html",
+      "https://www.exploit-db.com/exploits/36742/",
+      "https://www.exploit-db.com/exploits/36803/"
+    ]
+  },
+  {
+    "cve": "CVE-2021-23758",
+    "company": "Ajax.NET Professional",
+    "product": null,
+    "title": "Ajax.NET Professional Deserialization of Untrusted Data Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.82578,
+    "cvss": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/08/26",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "http://packetstormsecurity.com/files/175677/AjaxPro-Deserialization-Remote-Code-Execution.html",
+      "https://blog.talosintelligence.com/uat-10147-chinese-speaking-adversary-integrates-agentic-ai-into-post-compromise-operations/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-60004",
+    "company": "Gitea",
+    "product": null,
+    "title": "Gitea Code Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.99047,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/08/25",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/0xBlackash/CVE-2026-60004",
+      "https://github.com/go-gitea/gitea/security/advisories/GHSA-rcr6-4jqh-j84m"
+    ]
+  },
+  {
+    "cve": "CVE-2026-34908",
+    "company": "Ubiquiti",
+    "product": "UniFi OS",
+    "title": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.88899,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/06/23",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-8398",
+    "company": "Daemon",
+    "product": "Daemon Tools Lite",
+    "title": "Daemon Tools Lite Embedded Malicious Code Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.01482,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/05/27",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://securelist.com/tr/daemon-tools-backdoor/119654/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-8037",
+    "company": "Progress",
+    "product": "LoadMaster",
+    "title": "Progress LoadMaster Command Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.99794,
+    "cvss": 9.6,
+    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/08/07",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-39808",
+    "company": "Fortinet",
+    "product": "FortiSandbox",
+    "title": "Fortinet FortiSandbox OS Command Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.93725,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/07/16",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/samu-delucas/CVE-2026-39808"
+    ]
+  },
+  {
+    "cve": "CVE-2026-64849",
+    "company": "MLflow",
+    "product": "MLflow",
+    "title": "MLflow Server-Side Request Forgery Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.47371,
+    "cvss": 8.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+    "published": "2026/08/19",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/mlflow/mlflow/issues/24179",
+      "https://github.com/mlflow/mlflow/security/advisories/GHSA-7gwp-5pfp-969j"
+    ]
+  },
+  {
+    "cve": "CVE-2026-45321",
+    "company": "TanStack",
+    "product": "TanStack",
+    "title": "TanStack Unspecified Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.03335,
+    "cvss": 9.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "published": "2026/05/27",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://tanstack.com/blog/npm-supply-chain-compromise-postmortem",
+      "https://www.stepsecurity.io/blog/mini-shai-hulud-is-back-a-self-spreading-supply-chain-attack-hits-the-npm-ecosystem"
+    ]
+  },
+  {
+    "cve": "CVE-2026-7273",
+    "company": "Zyxel",
+    "product": null,
+    "title": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.0148,
+    "cvss": 8.8,
+    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/09/21",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.greynoise.io/blog/open-season-on-kapibala-attacker-steals-government-records-wordpress-exploitation"
+    ]
+  },
+  {
+    "cve": "CVE-2026-86060",
+    "company": "MikroTik",
+    "product": null,
+    "title": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.88696,
+    "cvss": 9.2,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/09/10",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://npratley.net/reversing-mikrotiks-silent-patch-the-routeros-7-23-4-fix-they-wouldnt-explain/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-67277",
+    "company": "MikroTik",
+    "product": null,
+    "title": "MikroTik RouterOS Missing Authentication for Critical Function Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.02455,
+    "cvss": 8.8,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/09/10",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://npratley.net/reversing-mikrotiks-silent-patch-the-routeros-7-23-4-fix-they-wouldnt-explain/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-20079",
+    "company": "Cisco",
+    "product": null,
+    "title": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.88658,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "published": "2026/09/09",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "http://seclists.org/fulldisclosure/2026/Aug/80",
+      "https://blog.talosintelligence.com/fmc-ongoing-exploitation/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-48710",
+    "company": "Kludex",
+    "product": null,
+    "title": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.74037,
+    "cvss": 6.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "published": "2026/09/02",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://www.secwest.net/starlette",
+      "https://www.wiz.io/blog/ai-infrastructure-honeypot",
+      "https://www.x41-dsec.de/lab/advisories/x41-2026-002-starlette"
+    ]
+  },
+  {
+    "cve": "CVE-2026-9586",
+    "company": "Sangoma",
+    "product": null,
+    "title": "Sangoma Switchvox SQL Injection Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.43607,
+    "cvss": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "published": "2026/09/02",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://horizon3.ai/attack-research/disclosures/cve-2026-9586-sangoma-switchvox-rce/#"
+    ]
+  },
+  {
+    "cve": "CVE-2022-0995",
+    "company": "Linux",
+    "product": null,
+    "title": "Linux Kernel Out-of-Bounds Write Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.08859,
+    "cvss": 7.8,
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/08/26",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "http://packetstormsecurity.com/files/166770/Linux-watch_queue-Filter-Out-Of-Bounds-Write.html",
+      "http://packetstormsecurity.com/files/166815/Watch-Queue-Out-Of-Bounds-Write.html"
+    ]
+  },
+  {
+    "cve": "CVE-2026-55040",
+    "company": "Microsoft",
+    "product": "SharePoint",
+    "title": "Microsoft SharePoint Weak Authentication Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.69536,
+    "cvss": 9.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "published": "2026/08/18",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://github.com/sfewer-r7/CVE-2026-55040",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-55040"
+    ]
+  },
+  {
+    "cve": "CVE-2026-56290",
+    "company": "Joomlack",
+    "product": "Page Builder",
+    "title": "Joomlack Page Builder Improper Access Control Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.85179,
+    "cvss": 10.0,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:Red",
+    "published": "2026/07/07",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://mysites.guru/blog/pagebuilderck-unauthenticated-file-upload-rce/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-20230",
+    "company": "Cisco",
+    "product": "Unified Communications Manager",
+    "title": "Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.88528,
+    "cvss": 8.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+    "published": "2026/06/25",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://denizhalil.com/2026/06/12/cve-2026-20230-cisco-unified-cm-ssrf/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-20253",
+    "company": "Splunk",
+    "product": "Enterprise",
+    "title": "Splunk Enterprise Missing Authentication for Critical Function Vulnerability",
+    "kev": "あり",
+    "epss_current": 0.96939,
+    "cvss": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "published": "2026/06/18",
+    "last_update": "2026/12/28",
+    "poc_urls": [
+      "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/"
+    ]
+  },
+  {
     "cve": "CVE-2023-45648",
     "company": "Apache",
     "product": null,
@@ -264,30 +971,6 @@
     "last_update": "2026/12/26"
   },
   {
-    "cve": "CVE-2026-123890",
-    "company": "Broadcom",
-    "product": null,
-    "title": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.74637,
-    "cvss": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/11/20",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-76466",
-    "company": "Cisco",
-    "product": null,
-    "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.18933,
-    "cvss": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/11/20",
-    "last_update": "2026/12/26"
-  },
-  {
     "cve": "CVE-2024-10441",
     "company": "Synology",
     "product": null,
@@ -296,18 +979,6 @@
     "epss_current": 0.0327,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/11/18",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-40217",
-    "company": "BerriAI",
-    "product": null,
-    "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.96992,
-    "cvss": 8.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/18",
     "last_update": "2026/12/26"
   },
@@ -360,18 +1031,6 @@
     "last_update": "2026/12/26"
   },
   {
-    "cve": "CVE-2026-20320",
-    "company": "Cisco",
-    "product": null,
-    "title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.02067,
-    "cvss": 7.5,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-    "published": "2026/11/10",
-    "last_update": "2026/12/26"
-  },
-  {
     "cve": "CVE-2026-111560",
     "company": "Barracuda Networks",
     "product": null,
@@ -416,18 +1075,6 @@
     "epss_current": 0.2177,
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/11/09",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-123158",
-    "company": "OpenBSD",
-    "product": null,
-    "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.91529,
-    "cvss": 8.1,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/11/09",
     "last_update": "2026/12/26"
   },
@@ -576,18 +1223,6 @@
     "last_update": "2026/12/26"
   },
   {
-    "cve": "CVE-2026-67279",
-    "company": "MikroTik",
-    "product": null,
-    "title": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.36657,
-    "cvss": 6.9,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/09/25",
-    "last_update": "2026/12/26"
-  },
-  {
     "cve": "CVE-2026-5430",
     "company": "WSO2",
     "product": null,
@@ -648,18 +1283,6 @@
     "last_update": "2026/12/26"
   },
   {
-    "cve": "CVE-2025-25249",
-    "company": "Fortinet",
-    "product": null,
-    "title": "Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.0408,
-    "cvss": 8.1,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/09/09",
-    "last_update": "2026/12/26"
-  },
-  {
     "cve": "CVE-2026-75650",
     "company": "Adobe",
     "product": null,
@@ -693,18 +1316,6 @@
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/08",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-85046",
-    "company": "Google",
-    "product": null,
-    "title": "Google Chromium V8 Type Confusion Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.65394,
-    "cvss": 8.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "published": "2026/09/04",
     "last_update": "2026/12/26"
   },
   {
@@ -780,30 +1391,6 @@
     "last_update": "2026/12/26"
   },
   {
-    "cve": "CVE-2026-72530",
-    "company": "TrueConf",
-    "product": "Server",
-    "title": "TrueConf Server Code Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.30989,
-    "cvss": 9.5,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/08/20",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-72529",
-    "company": "TrueConf",
-    "product": "Server",
-    "title": "TrueConf Server Missing Authentication for Critical Function Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.20712,
-    "cvss": 9.3,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/08/20",
-    "last_update": "2026/12/26"
-  },
-  {
     "cve": "CVE-2026-59310",
     "company": "Broadcom",
     "product": "VMware vCenter",
@@ -813,18 +1400,6 @@
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/08/18",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2025-62593",
-    "company": "Ray-Project",
-    "product": "Ray",
-    "title": "Ray-Project Ray Code Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.58462,
-    "cvss": 9.4,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/08/17",
     "last_update": "2026/12/26"
   },
   {
@@ -948,42 +1523,6 @@
     "last_update": "2026/12/26"
   },
   {
-    "cve": "CVE-2026-56291",
-    "company": "Balbooa",
-    "product": "Forms",
-    "title": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.93205,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:Red",
-    "published": "2026/07/10",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-48939",
-    "company": "iCagenda",
-    "product": "iCagenda",
-    "title": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.91809,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:Red",
-    "published": "2026/07/10",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-55255",
-    "company": "Langflow",
-    "product": "Langflow",
-    "title": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.73795,
-    "cvss": 8.4,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L",
-    "published": "2026/07/07",
-    "last_update": "2026/12/26"
-  },
-  {
     "cve": "CVE-2026-48282",
     "company": "Adobe",
     "product": "ColdFusion",
@@ -1004,30 +1543,6 @@
     "epss_current": 0.20659,
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/06/23",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-34910",
-    "company": "Ubiquiti",
-    "product": "UniFi OS",
-    "title": "Ubiquiti UniFi OS Improper Input Validation Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.90727,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "published": "2026/06/23",
-    "last_update": "2026/12/26"
-  },
-  {
-    "cve": "CVE-2026-34909",
-    "company": "Ubiquiti",
-    "product": "UniFi OS",
-    "title": "Ubiquiti UniFi OS Path Traversal Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.8987,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/06/23",
     "last_update": "2026/12/26"
   },
@@ -1176,30 +1691,6 @@
     "last_update": "2026/12/25"
   },
   {
-    "cve": "CVE-2022-0492",
-    "company": "Linux",
-    "product": "Kernel",
-    "title": "Linux Kernel Improper Authentication Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.05727,
-    "cvss": 7.8,
-    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/06/02",
-    "last_update": "2026/12/25"
-  },
-  {
-    "cve": "CVE-2025-34291",
-    "company": "Langflow",
-    "product": "Langflow",
-    "title": "Langflow Origin Validation Error Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.944,
-    "cvss": 9.4,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/05/21",
-    "last_update": "2026/12/25"
-  },
-  {
     "cve": "CVE-2026-0770",
     "company": "Langflow",
     "product": "Langflow",
@@ -1209,18 +1700,6 @@
     "cvss": 9.8,
     "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/07/21",
-    "last_update": "2026/12/24"
-  },
-  {
-    "cve": "CVE-2026-48027",
-    "company": "Nx",
-    "product": "Nx Console",
-    "title": "Nx Console Embedded Malicious Code Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.02183,
-    "cvss": 9.3,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/05/27",
     "last_update": "2026/12/24"
   },
   {
@@ -1332,18 +1811,6 @@
     "last_update": "2026/12/22"
   },
   {
-    "cve": "CVE-2026-49869",
-    "company": "Kestra",
-    "product": null,
-    "title": "Kestra OSS OS Command Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.50346,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "published": "2026/09/02",
-    "last_update": "2026/12/21"
-  },
-  {
     "cve": "CVE-2026-21962",
     "company": "Oracle",
     "product": null,
@@ -1364,18 +1831,6 @@
     "epss_current": 0.10487,
     "cvss": 9.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "published": "2026/12/16",
-    "last_update": "2026/12/20"
-  },
-  {
-    "cve": "CVE-2025-4123",
-    "company": "Grafana",
-    "product": null,
-    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.9881,
-    "cvss": 7.6,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
     "published": "2026/12/16",
     "last_update": "2026/12/20"
   },
@@ -1402,18 +1857,6 @@
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/10/28",
     "last_update": "2026/12/20"
-  },
-  {
-    "cve": "CVE-2024-3157",
-    "company": "Google",
-    "product": null,
-    "title": "Google Chromium Out-of-Bounds Write Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.01891,
-    "cvss": 9.6,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-    "published": "2026/12/16",
-    "last_update": "2026/12/19"
   },
   {
     "cve": "CVE-2026-145705",
@@ -1509,18 +1952,6 @@
     "cvss": 6.9,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/10/20",
-    "last_update": "2026/12/19"
-  },
-  {
-    "cve": "CVE-2021-3199",
-    "company": "ONLYOFFICE",
-    "product": null,
-    "title": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.88539,
-    "cvss": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/10/08",
     "last_update": "2026/12/19"
   },
   {
@@ -1692,18 +2123,6 @@
     "last_update": "2026/12/17"
   },
   {
-    "cve": "CVE-2026-140097",
-    "company": "Vite",
-    "product": null,
-    "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.59478,
-    "cvss": 9.1,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/12/11",
-    "last_update": "2026/12/17"
-  },
-  {
     "cve": "CVE-2026-87887",
     "company": "Acronis",
     "product": null,
@@ -1848,42 +2267,6 @@
     "last_update": "2026/12/16"
   },
   {
-    "cve": "CVE-2015-5477",
-    "company": "ISC",
-    "product": null,
-    "title": " ISC BIND Data Processing Errors Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.99584,
-    "cvss": 7.5,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-    "published": "2026/10/08",
-    "last_update": "2026/12/16"
-  },
-  {
-    "cve": "CVE-2023-22894",
-    "company": "Strapi",
-    "product": null,
-    "title": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.03753,
-    "cvss": 4.9,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
-    "published": "2026/10/08",
-    "last_update": "2026/12/16"
-  },
-  {
-    "cve": "CVE-2015-3306",
-    "company": "ProFTPD",
-    "product": null,
-    "title": "ProFTPD Improper Access Control Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.99497,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "published": "2026/10/08",
-    "last_update": "2026/12/16"
-  },
-  {
     "cve": "CVE-2026-76504",
     "company": "Cisco",
     "product": null,
@@ -2016,30 +2399,6 @@
     "last_update": "2026/12/16"
   },
   {
-    "cve": "CVE-2021-23758",
-    "company": "Ajax.NET Professional",
-    "product": null,
-    "title": "Ajax.NET Professional Deserialization of Untrusted Data Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.82578,
-    "cvss": 8.1,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/08/26",
-    "last_update": "2026/12/16"
-  },
-  {
-    "cve": "CVE-2026-60004",
-    "company": "Gitea",
-    "product": null,
-    "title": "Gitea Code Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.99047,
-    "cvss": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/08/25",
-    "last_update": "2026/12/16"
-  },
-  {
     "cve": "CVE-2026-65400",
     "company": "Apple",
     "product": "macOS",
@@ -2085,18 +2444,6 @@
     "cvss": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:U/V:C/RE:X/U:Red",
     "published": "2026/06/25",
-    "last_update": "2026/12/16"
-  },
-  {
-    "cve": "CVE-2026-34908",
-    "company": "Ubiquiti",
-    "product": "UniFi OS",
-    "title": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.88899,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "published": "2026/06/23",
     "last_update": "2026/12/16"
   },
   {
@@ -2160,18 +2507,6 @@
     "last_update": "2026/12/13"
   },
   {
-    "cve": "CVE-2026-8398",
-    "company": "Daemon",
-    "product": "Daemon Tools Lite",
-    "title": "Daemon Tools Lite Embedded Malicious Code Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.01482,
-    "cvss": 9.3,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/05/27",
-    "last_update": "2026/12/13"
-  },
-  {
     "cve": "CVE-2025-61624",
     "company": "Fortinet",
     "product": null,
@@ -2196,30 +2531,6 @@
     "last_update": "2026/12/11"
   },
   {
-    "cve": "CVE-2026-8037",
-    "company": "Progress",
-    "product": "LoadMaster",
-    "title": "Progress LoadMaster Command Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.99794,
-    "cvss": 9.6,
-    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "published": "2026/08/07",
-    "last_update": "2026/12/11"
-  },
-  {
-    "cve": "CVE-2026-39808",
-    "company": "Fortinet",
-    "product": "FortiSandbox",
-    "title": "Fortinet FortiSandbox OS Command Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.93725,
-    "cvss": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/07/16",
-    "last_update": "2026/12/11"
-  },
-  {
     "cve": "CVE-2026-15409",
     "company": "SonicWall",
     "product": "SMA1000 Appliances",
@@ -2230,30 +2541,6 @@
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/07/14",
     "last_update": "2026/12/11"
-  },
-  {
-    "cve": "CVE-2026-64849",
-    "company": "MLflow",
-    "product": "MLflow",
-    "title": "MLflow Server-Side Request Forgery Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.47371,
-    "cvss": 8.6,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
-    "published": "2026/08/19",
-    "last_update": "2026/12/09"
-  },
-  {
-    "cve": "CVE-2026-45321",
-    "company": "TanStack",
-    "product": "TanStack",
-    "title": "TanStack Unspecified Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.03335,
-    "cvss": 9.6,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-    "published": "2026/05/27",
-    "last_update": "2026/12/09"
   },
   {
     "cve": "CVE-2025-39682",
@@ -2496,18 +2783,6 @@
     "last_update": "2026/12/02"
   },
   {
-    "cve": "CVE-2026-7273",
-    "company": "Zyxel",
-    "product": null,
-    "title": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.0148,
-    "cvss": 8.8,
-    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/09/21",
-    "last_update": "2026/12/02"
-  },
-  {
     "cve": "CVE-2026-58704",
     "company": "Google",
     "product": null,
@@ -2517,30 +2792,6 @@
     "cvss": 8.8,
     "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/16",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-86060",
-    "company": "MikroTik",
-    "product": null,
-    "title": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.88696,
-    "cvss": 9.2,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/09/10",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-67277",
-    "company": "MikroTik",
-    "product": null,
-    "title": "MikroTik RouterOS Missing Authentication for Critical Function Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.02455,
-    "cvss": 8.8,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/09/10",
     "last_update": "2026/12/02"
   },
   {
@@ -2556,18 +2807,6 @@
     "last_update": "2026/12/02"
   },
   {
-    "cve": "CVE-2026-20079",
-    "company": "Cisco",
-    "product": null,
-    "title": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.88658,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "published": "2026/09/09",
-    "last_update": "2026/12/02"
-  },
-  {
     "cve": "CVE-2026-81963",
     "company": "Microsoft",
     "product": null,
@@ -2577,42 +2816,6 @@
     "cvss": 7.8,
     "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "published": "2026/09/08",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-48710",
-    "company": "Kludex",
-    "product": null,
-    "title": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.74037,
-    "cvss": 6.5,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-    "published": "2026/09/02",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-9586",
-    "company": "Sangoma",
-    "product": null,
-    "title": "Sangoma Switchvox SQL Injection Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.43607,
-    "cvss": 9.3,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "published": "2026/09/02",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2022-0995",
-    "company": "Linux",
-    "product": null,
-    "title": "Linux Kernel Out-of-Bounds Write Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.08859,
-    "cvss": 7.8,
-    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/08/26",
     "last_update": "2026/12/02"
   },
   {
@@ -2637,18 +2840,6 @@
     "cvss": 10.0,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "published": "2026/08/21",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-55040",
-    "company": "Microsoft",
-    "product": "SharePoint",
-    "title": "Microsoft SharePoint Weak Authentication Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.69536,
-    "cvss": 9.1,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "published": "2026/08/18",
     "last_update": "2026/12/02"
   },
   {
@@ -2724,18 +2915,6 @@
     "last_update": "2026/12/02"
   },
   {
-    "cve": "CVE-2026-56290",
-    "company": "Joomlack",
-    "product": "Page Builder",
-    "title": "Joomlack Page Builder Improper Access Control Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.85179,
-    "cvss": 10.0,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:Red",
-    "published": "2026/07/07",
-    "last_update": "2026/12/02"
-  },
-  {
     "cve": "CVE-2026-48558",
     "company": "SimpleHelp ",
     "product": "SimpleHelp",
@@ -2745,30 +2924,6 @@
     "cvss": 9.5,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "published": "2026/06/29",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-20230",
-    "company": "Cisco",
-    "product": "Unified Communications Manager",
-    "title": "Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.88528,
-    "cvss": 8.6,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
-    "published": "2026/06/25",
-    "last_update": "2026/12/02"
-  },
-  {
-    "cve": "CVE-2026-20253",
-    "company": "Splunk",
-    "product": "Enterprise",
-    "title": "Splunk Enterprise Missing Authentication for Critical Function Vulnerability",
-    "kev": "あり",
-    "epss_current": 0.96939,
-    "cvss": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "published": "2026/06/18",
     "last_update": "2026/12/02"
   },
   {
