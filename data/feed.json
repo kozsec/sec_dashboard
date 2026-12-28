@@ -1,0 +1,3547 @@
+[
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-29",
+    "time": "00:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Abuse with RMMs: The Needle in a Haystack",
+    "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "17:40",
+    "organization": "ファベル",
+    "identifier": "220A",
+    "title": "【速報】不正アクセスによる情報漏えいに関するお知らせとお詫び",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504609.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "16:15",
+    "organization": "インテリックスＨＤ",
+    "identifier": "463A",
+    "title": "不正アクセスによるシステム障害発生のお知らせ（第１報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504583.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "16:00",
+    "organization": "ＰＩ",
+    "identifier": "4290",
+    "title": "当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第３報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504462.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "15:30",
+    "organization": "Ｇ－ミンカブ",
+    "identifier": "4436",
+    "title": "当社システムへの不正アクセスによる個人情報等の漏洩に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504603.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-28",
+    "time": "15:30",
+    "organization": "Ｇ－ＢＡＳＥ",
+    "identifier": "4477",
+    "title": "当社連結子会社のEストアーにおける不正アクセスの発生及びサービス一時停止に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261228504571.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "organization": "Ｇ－ウォンテッドリー",
+    "identifier": "3991",
+    "title": "当社サービスへの不正アクセスに関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503529.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "organization": "Ｇ－ＦＩＸＥＲ",
+    "identifier": "5129",
+    "title": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225504065.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "17:10",
+    "organization": "幼児活動研究会",
+    "identifier": "2152",
+    "title": "当社顧客向けWebサイトへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225504099.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "16:30",
+    "organization": "Ｇ－ベーシック",
+    "identifier": "519A",
+    "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225504052.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "16:00",
+    "organization": "フジッコ",
+    "identifier": "2908",
+    "title": "当社通信販売サイトへの不正アクセスによる個人情報の漏えいに関するお知らせとお詫び",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503636.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "16:00",
+    "organization": "アイフリーク",
+    "identifier": "3845",
+    "title": "中長期成長戦略に基づくサイバーセキュリティ事業への進出に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503609.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:30",
+    "organization": "秀英",
+    "identifier": "4678",
+    "title": "業務委託先における不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:30",
+    "organization": "池上通",
+    "identifier": "6771",
+    "title": "当社に対するサイバー攻撃に関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501541.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:00",
+    "organization": "システムサポートＨＤ",
+    "identifier": "4396",
+    "title": "（開示事項の経過）当社連結子会社における不正アクセスの発生および情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503435.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:00",
+    "organization": "オープンＧ",
+    "identifier": "6572",
+    "title": "当社連結子会社のクラウド環境への不正アクセスに関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503484.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "15:00",
+    "organization": "はせがわ",
+    "identifier": "8230",
+    "title": "当社委託先のメール配信サービスへの不正アクセスによる個人情報漏えいに関するお知らせ（確報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503569.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "14:00",
+    "organization": "ＡＳＪ",
+    "identifier": "2351",
+    "title": "独立行政法人情報処理推進機構（IPA）による「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」の評価機関の指定に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503346.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "12:00",
+    "organization": "アルファ",
+    "identifier": "4760",
+    "title": "「キャンペーンシステム」への不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503499.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-25",
+    "time": "11:30",
+    "organization": "セカンドリテイリング",
+    "identifier": "2681",
+    "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "報道発表資料",
+    "title": "サイバーセキュリティ戦略本部第８回会合を開催",
+    "url": "https://www.cyber.go.jp/council/cs/index.html#csn08"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-25",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月25日 情報処理技術者試験（ITパスポート試験を除く）及び情報処理安全確保支援士試験に係る受験者マイページ・バウチャー購入者画面のメンテナンスのお知らせ",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261225.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "19:48",
+    "organization": "ＯＤＫ",
+    "identifier": "3839",
+    "title": "当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "18:00",
+    "organization": "Ｇ－ベーシック",
+    "identifier": "519A",
+    "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-24",
+    "time": "16:40",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "16:31",
+    "organization": "ＧＭＯ",
+    "identifier": "9449",
+    "title": "連結子会社（GMOサイバーセキュリティbyイエラエ株式会社）の上場承認及び当社所有株式の一部売出しに伴う子会社等の異動に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502603.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "16:15",
+    "organization": "Ｇ－ＦＩＸＥＲ",
+    "identifier": "5129",
+    "title": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第1報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "Ｊフロント",
+    "identifier": "3086",
+    "title": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502754.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "Ｊフロント",
+    "identifier": "3086",
+    "title": "株式会社パルコデジタルマーケティングのシステムへの不正アクセスによるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ(第二報)",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502760.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "栄研化",
+    "identifier": "4549",
+    "title": "EQCS-Netへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502681.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "Ｊｏｓｈｉｎ",
+    "identifier": "8173",
+    "title": "不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261222500557.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "日産証券グループ",
+    "identifier": "8705",
+    "title": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502419.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "organization": "松屋フーズＨＤ",
+    "identifier": "9887",
+    "title": "松屋公式アプリの管理システムに対する第三者からの不正アクセスによる個人情報漏えいに関するお知らせ（第２報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261224502492.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-24",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-24",
+    "time": "07:22",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月24日 ITパスポート試験専用サイト終了のお知らせ",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261224.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-24",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "試験情報 2026年12月24日 ITパスポート試験、情報マネジメント試験及び基本情報技術者試験の申込受付サイトの開設について",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261224-2.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-23",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "17:30",
+    "organization": "Ｇ－海帆",
+    "identifier": "3133",
+    "title": "（開示事項の経過）ネクスト・セキュリティ株式会社との販売代理店契約の締結に向けた基本合意書の締結に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501909.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "organization": "Ｇ－ＣＣＴ",
+    "identifier": "4371",
+    "title": "不正アクセスの発生および情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501825.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "16:30",
+    "organization": "Ｇ－シンカ",
+    "identifier": "149A",
+    "title": "（開示事項の経過）弊社社内業務システムへの不正アクセスに関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501678.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "15:30",
+    "organization": "カーブスＨＤ",
+    "identifier": "7085",
+    "title": "（第２報）発生原因・被害者への対応・再発防止策・経営責任の明確化について（業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221500342.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "14:15",
+    "organization": "ＮＣＳ＆Ａ",
+    "identifier": "9709",
+    "title": "宿泊予約サービスへの不正アクセスに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-23",
+    "time": "13:00",
+    "organization": "Ｇ－バリューゴルフ",
+    "identifier": "3931",
+    "title": "当社サービスへの不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261223501374.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-23",
+    "time": "12:35",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-23",
+    "time": "11:43",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Google Chromeに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のSonicWall製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#4"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#5"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: GroupSessionに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#6"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Hinemosに認証不備の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#7"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#8"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Drupal coreに不適切な権限チェックの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#9"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#10"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#11"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#12"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のOracle製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#13"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: GitLabにEvalインジェクションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#14"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のApple製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#15"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#16"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#17"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#18"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#19"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#20"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: PHPにおける複数の脆弱性（CVE-2026-151113など）について",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#21"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#22"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-23",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+    "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Quantum",
+    "product": "CatDV",
+    "identifier": "CVE-2026-156442",
+    "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-156442&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Quantum",
+    "product": "CatDV",
+    "identifier": "CVE-2026-156441",
+    "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-156441&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Six Apart",
+    "product": "Movable Type",
+    "identifier": "CVE-2026-125615",
+    "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-125615&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "Six Apart",
+    "product": "Movable Type",
+    "identifier": "CVE-2026-144980",
+    "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-144980&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "試験情報 2026年12月23日 CBT方式で実施するITパスポート試験、情報マネジメント試験及び基本情報技術者試験における申込受付開始予定日を掲載しました",
+    "url": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月23日 令和8年度後期試験（応用情報技術者試験、高度試験、情報処理安全確保支援士試験）の申込受付ページを公開しました",
+    "url": "https://www.ipa.go.jp/shiken/2026/r08kou_exam.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-23",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月23日 令和8年度後期試験（特別措置試験）の案内書を掲載しました",
+    "url": "https://www.ipa.go.jp/shiken/2026/annai_pd_08k_toku.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-22",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-22",
+    "time": "17:00",
+    "organization": "システムサポートＨＤ",
+    "identifier": "4396",
+    "title": "当社連結子会社における不正アクセスの発生および情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261222501031.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-22",
+    "time": "11:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-22",
+    "time": "10:55",
+    "organization": "ゼンショーＨＤ",
+    "identifier": "7550",
+    "title": "当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599592.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-22",
+    "time": "07:15",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-22",
+    "time": "01:48",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "identifier": "CVE-2026-138442",
+    "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-138442&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "Apple",
+    "product": "iOS and iPadOS",
+    "identifier": "CVE-2026-145459",
+    "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145459&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月22日 ITパスポート試験（令和8年11月実施）の合格者受験番号一覧を掲載しました",
+    "url": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pass.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "試験情報 2026年12月22日 情報マネジメント試験・基本情報技術者試験（令和8年11月実施）の合格者受験番号一覧を掲載しました",
+    "url": "https://www.ipa.go.jp/shiken/mousikomi/cbt_sg_fe.html#cbt04"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "報道発表資料",
+    "title": "サイバー対処能力強化に関する有識者会議（第1回）について",
+    "url": "https://www.cyber.go.jp/council/cskyouka/index.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-22",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月22日 情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について公表しました",
+    "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "16:30",
+    "organization": "Ｇ－ベーシック",
+    "identifier": "519A",
+    "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および  個人情報の漏えいに関するお知らせ（第一報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221500200.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "13:00",
+    "organization": "Ｇ－インフォネットＧ",
+    "identifier": "4444",
+    "title": "当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第4報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221599803.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "12:00",
+    "organization": "スターツ出版",
+    "identifier": "7849",
+    "title": "当社サービス「オズモール」への不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261221599941.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-21",
+    "time": "12:00",
+    "organization": "ＡＯＫＩ　ＨＤ",
+    "identifier": "8214",
+    "title": "不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261217598739.pdf"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-21",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "報道発表資料",
+    "title": "中小企業のサイバーセキュリティ能力強化に関するG7サイバーセキュリティ・ワーキンググループ共同声明が公表されました",
+    "url": "https://www.cyber.go.jp/news/press_g7statement_smescybersecurity.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-19",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Accelerating the transition to stronger cryptography",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-19",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-19",
+    "time": "00:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-18",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "organization": "Ｇ－勤次郎",
+    "identifier": "4013",
+    "title": "当社運営サービスへの不正アクセスおよび一部サービスの停止に関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599571.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "organization": "コレックＨＤ",
+    "identifier": "6578",
+    "title": "当社グループサーバーへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599673.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "18:30",
+    "organization": "Ｇ－ペイクラウドＨＤ",
+    "identifier": "4015",
+    "title": "当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ（最終報：調査結果及び再発防止策について）",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599649.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "18:20",
+    "organization": "大崎電",
+    "identifier": "6644",
+    "title": "不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599553.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "17:30",
+    "organization": "Ｇ－ビザスク",
+    "identifier": "4490",
+    "title": "当社グループサービスへの不正アクセスに関するお知らせ（第三報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599602.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "16:30",
+    "organization": "エムスリー",
+    "identifier": "2413",
+    "title": "当社連結子会社における不正アクセスの発生および個人情報の漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599466.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "16:20",
+    "organization": "ＦＣＥ",
+    "identifier": "9564",
+    "title": "FCEプロンプトゲートのOEM提供元への不正アクセスによる個人情報（氏名・メールアドレス）漏えいのおそれに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599517.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "16:00",
+    "organization": "ソディック",
+    "identifier": "6143",
+    "title": "「ソディックサプライWeb注文システム」への不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599492.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-18",
+    "time": "15:31",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260041.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "14:00",
+    "organization": "明光ネット",
+    "identifier": "4668",
+    "title": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599331.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "13:00",
+    "organization": "Ｐ－フローバル",
+    "identifier": "7132",
+    "title": "当社が利用する外部サービスへの不正アクセスによるお客様情報の漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261218599246.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-18",
+    "time": "08:30",
+    "organization": "Ｇ－ビザスク",
+    "identifier": "4490",
+    "title": "当社グループサービスへの不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261217598881.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-18",
+    "time": "06:07",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "How Project Hyenas found a missing reference in ksmbd",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Acronis",
+    "product": "Acronis Backup",
+    "identifier": "CVE-2026-152070",
+    "title": "Acronis Backup Improper Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152070&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Acronis",
+    "product": "Acronis Backup",
+    "identifier": "CVE-2026-152079",
+    "title": "Acronis Backup OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152079&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146888",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146888&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146879",
+    "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146879&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "identifier": "CVE-2026-146868",
+    "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146868&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146859",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146859&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-146857",
+    "title": "Mitel MiCollab SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-146857&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-155117",
+    "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-155117&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-155111",
+    "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-155111&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "Mitel",
+    "product": "MiCollab",
+    "identifier": "CVE-2026-155112",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-155112&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月18日 「情報セキュリティサービス基準適合サービスリスト」にサービスを追加しました",
+    "url": "https://www.ipa.go.jp/security/service_list.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-18",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月18日 【2027年1月23日開催】ITスキルから始める量子コンピューティングセミナーのご案内",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/event/quantum-seminar-20270123.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Crebri Technologies ERP",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "OFFIS DCMTK",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Oxford Instruments Imaris Viewer",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Inductive Automation Ignition",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Lantronix Inc. EDS5000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "DPS Telecom NetGuardian832-G5",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Tenda Technology Co. HG15",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Tycon Systems TPDIN-SC48-20",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Netis Systems MW5360",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "LPD-MAX LPD-503",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-17",
+    "time": "15:50",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-17",
+    "time": "09:00",
+    "organization": "Ｇ－ビザスク",
+    "identifier": "4490",
+    "title": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-17",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Future of OAuth Threats",
+    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "identifier": "CVE-2026-151754",
+    "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "Drupal",
+    "product": "Core",
+    "identifier": "CVE-2026-154269",
+    "title": "Drupal Core Missing Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-154269&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "Ping Identity",
+    "product": "PingAM",
+    "identifier": "CVE-2026-133146",
+    "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-133146&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "注意喚起",
+    "title": "2026年度 年末年始におけるセキュリティ対策について （IPAと同時公表）",
+    "url": "https://www.cyber.go.jp/pdf/press/261217_nenmatsunenshi.pdf"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月17日 2026年度 年末年始におけるセキュリティ対策についてを公開しました",
+    "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月17日 「集団的防御プラットフォーム（サプライチェーン観測網）実証事業」を公開しました",
+    "url": "https://www.ipa.go.jp/security/sme/collective-defense-platform/index.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-17",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月17日 ITパスポート試験専用サイトのシステムメンテナンス等のお知らせ",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20261217.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-16",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-16",
+    "time": "19:30",
+    "organization": "日本ラッド",
+    "identifier": "4736",
+    "title": "当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告",
+    "url": "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-16",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Supporting the UK through the migration to post-quantum cryptography",
+    "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Sambaに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: MongoDBに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Unboundに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Google Chromeに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のSAP製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-16",
+    "time": "09:09",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-16",
+    "time": "04:15",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-16",
+    "time": "00:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+    "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Apple",
+    "product": "Multiple Products",
+    "identifier": "CVE-2022-32793",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-32793&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Apple",
+    "product": "Multiple Products",
+    "identifier": "CVE-2022-26771",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-26771&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Google",
+    "product": "Chromium",
+    "identifier": "CVE-2024-3157",
+    "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-3157&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "SAP",
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "identifier": "CVE-2026-120017",
+    "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-120017&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Vercel",
+    "product": "Next.js",
+    "identifier": "CVE-2025-29927",
+    "title": "Vercel Next.js Improper Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-29927&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Claris",
+    "product": "FileMaker Server",
+    "identifier": "CVE-2026-86934",
+    "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86934&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Veeam",
+    "product": "Service Provider Console",
+    "identifier": "CVE-2026-58072",
+    "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58072&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Veeam",
+    "product": "Service Provider Console",
+    "identifier": "CVE-2026-58073",
+    "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58073&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "F5",
+    "product": "BIG-IP",
+    "identifier": "CVE-2026-41225",
+    "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-41225&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Adobe",
+    "product": "Experience Manager",
+    "identifier": "CVE-2025-54249",
+    "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54249&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Liferay",
+    "product": "Portal and DXP",
+    "identifier": "CVE-2025-4576",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-4576&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Grafana",
+    "product": "Grafana",
+    "identifier": "CVE-2025-4123",
+    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-4123&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Liferay",
+    "product": "Portal and DXP",
+    "identifier": "CVE-2025-4388",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-4388&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "ADOdb",
+    "product": "ADOdb",
+    "identifier": "CVE-2025-46337",
+    "title": "ADOdb SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-46337&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Apache",
+    "product": "HTTP Server",
+    "identifier": "CVE-2024-38474",
+    "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-38474&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Liferay",
+    "product": "Portal and DXP",
+    "identifier": "CVE-2024-25608",
+    "title": "Liferay Portal and DXP Open Redirect Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-25608&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Argo Project",
+    "product": "Argo CD",
+    "identifier": "CVE-2024-37152",
+    "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-37152&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Apache",
+    "product": "Tomcat",
+    "identifier": "CVE-2023-45648",
+    "title": "Apache Tomcat Improper Input Validation Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-45648&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Zyxel",
+    "product": "Multiple Firewalls",
+    "identifier": "CVE-2022-0342",
+    "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-0342&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Fortinet",
+    "product": "FortiWeb",
+    "identifier": "CVE-2026-142383",
+    "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142383&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "identifier": "CVE-2026-131524",
+    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-131524&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "Microsoft",
+    "product": "Windows",
+    "identifier": "CVE-2026-145705",
+    "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145705&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月16日 令和8年度後期試験（応用情報技術者試験、高度試験、情報処理安全確保支援士試験）におけるバウチャーチケットの購入申込期間を掲載しました",
+    "url": "https://www.ipa.go.jp/shiken/2026/r08kou_voucher.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月16日 令和8年度後期 特別措置試験の申込受付期間を公表しました",
+    "url": "https://www.ipa.go.jp/shiken/2026/r08kouki_tokubetsusochi.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-16",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月16日 【情報処理安全確保支援士】株式会社福井テレビ開発 吉村 明泰様 インタビューを掲載しました",
+    "url": "https://www.ipa.go.jp/jinzai/riss/interview/riss/riss-interview19.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Polarion",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens COMOS",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Schneider Electric PowerLogic Engineering Suite",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Schneider Electric Google Brotli Decoder",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens SCALANCE LPE9403 and LPE9423",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens debsbom",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Tecnomatix Plant Simulation",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Building X Access for Android/iOS",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Advance Care IP Nurse Call System",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Private Mendix Platform",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens SIMATIC S7-1500",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens SICAM FCM Configurator",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Malcolm",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Mitsubishi Electric GX Works3",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-15",
+    "time": "15:30",
+    "organization": "クロスプラス",
+    "identifier": "3320",
+    "title": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-15",
+    "time": "15:30",
+    "organization": "ＳＥ　Ｈ＆Ｉ",
+    "identifier": "9478",
+    "title": "当社連結子会社運営サイトへの不正アクセス発生及びサービス一時停止に関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261215597009.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-15",
+    "time": "13:43",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-15",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+    "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-15",
+    "time": "03:45",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-15",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月15日 2027年度上期 未踏アドバンスト事業の公募を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/advanced/2027first/koubo.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-14",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+    "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "17:10",
+    "organization": "Ｇ－勤次郎",
+    "identifier": "4013",
+    "title": "当社運営サービスへの不正アクセスおよび一部サービスの停止に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261214596159.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "16:50",
+    "organization": "ＯＤＫ",
+    "identifier": "3839",
+    "title": "（開示事項の経過）当社が提供するシステムへの不正アクセス及びお客様情報の漏えいに関するお知らせ（第２報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261214596095.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "16:10",
+    "organization": "Ｇ－リベロ",
+    "identifier": "9245",
+    "title": "当社サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261214596253.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "15:30",
+    "organization": "スターツ出版",
+    "identifier": "7849",
+    "title": "当社サービス「オズモール」への不正アクセスに関するお知らせ（第一報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261214596050.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "14:00",
+    "organization": "Ｐ－フローバル",
+    "identifier": "7132",
+    "title": "（開示事項の経過）当社お客様専用サイト「らくねっと」のサービス再開及び不正アクセスに関する調査状況について",
+    "url": "https://www.release.tdnet.info/inbs/140120261214595770.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "09:00",
+    "organization": "Ａｏｂａ‐ＢＢＴ",
+    "identifier": "2464",
+    "title": "当社システムへの不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261212595638.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-14",
+    "time": "08:50",
+    "organization": "Ｇ－雨風太陽",
+    "identifier": "5616",
+    "title": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第３報）及び第２報の一部訂正について",
+    "url": "https://www.release.tdnet.info/inbs/140120261214595693.pdf"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-14",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月14日 令和8年度後期試験 高度試験及び情報処理安全確保支援士試験における申込受付開始日の変更について",
+    "url": "https://www.ipa.go.jp/shiken/2026/r08kouki_henkou.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "12:20",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "06:40",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "03:38",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-12",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-11",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "19:25",
+    "organization": "Ｇ－雨風太陽",
+    "identifier": "5616",
+    "title": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第２報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595614.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "17:45",
+    "organization": "サンネクスタグループ",
+    "identifier": "8945",
+    "title": "当社連結子会社のサービスに対する不正アクセスの検知に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595609.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "17:40",
+    "organization": "まぐまぐ",
+    "identifier": "4059",
+    "title": "当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595597.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "17:30",
+    "organization": "テアトル",
+    "identifier": "9633",
+    "title": "当社が利用する外部サーバーへの不正アクセスおよび個人情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595595.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "16:15",
+    "organization": "楽天銀行",
+    "identifier": "5838",
+    "title": "連結子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関するお客さまへの対応について",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595517.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "16:00",
+    "organization": "Ａｏｂａ‐ＢＢＴ",
+    "identifier": "2464",
+    "title": "当社システムへの不正アクセスに関するお知らせ（第一報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595524.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "15:30",
+    "organization": "ユニリタ",
+    "identifier": "3800",
+    "title": "不正アクセスによる情報漏えいに関する調査結果および再発防止策のお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594757.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "15:30",
+    "organization": "ゴルドウイン",
+    "identifier": "8111",
+    "title": "当社ECシステムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594681.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "15:00",
+    "organization": "東邦ＨＤ",
+    "identifier": "8129",
+    "title": "当社子会社（エンタッチ株式会社）における不正アクセスおよび情報漏洩に関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595462.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-11",
+    "time": "14:00",
+    "organization": "Ｇ－雨風太陽",
+    "identifier": "5616",
+    "title": "当社サービスへの不正アクセスに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-11",
+    "time": "05:37",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+    "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "Vite",
+    "product": "Vite",
+    "identifier": "CVE-2026-140097",
+    "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-140097&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月11日 「AIセキュリティ短信 2026年12月号」を公開しました",
+    "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "試験情報",
+    "title": "2026年12月11日 令和8年度前期試験の合格発表スケジュールを掲載しました",
+    "url": "https://www.ipa.go.jp/shiken/2026/r08zenki_schedule.html"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "IR 8605 (Draft)",
+    "title": "Control Overlays for Securing SI Systems: Overview and Methodology",
+    "url": "https://csrc.nist.gov/pubs/ir/8605/ipd"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-11",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "Draft",
+    "title": "Control Overlays for Securing SI Systems: Controls for Securing Predictive SI Systems",
+    "url": "https://csrc.nist.gov/pubs/ir/8605/a/ipd"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Systerel S2OPC",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Sunhillo Sureline",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Dynon SkyView HDX EFIS",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Sungrow Logger1000A",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-10",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "organization": "学究社",
+    "identifier": "9769",
+    "title": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594821.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "16:00",
+    "organization": "日産証券グループ",
+    "identifier": "8705",
+    "title": "個人情報の漏洩に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593631.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-10",
+    "time": "15:50",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260036.html"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "東建コーポ",
+    "identifier": "1766",
+    "title": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "Ｇ－モイ",
+    "identifier": "5031",
+    "title": "当社サーバーへの不正アクセスに関するお知らせ（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594405.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "Ｇ－モイ",
+    "identifier": "5031",
+    "title": "当社サーバーへの不正アクセスに伴う特別損失の計上及び業績予想の修正並びに役員報酬の減額に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594439.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-10",
+    "time": "15:30",
+    "organization": "Ｇ－エブリー",
+    "identifier": "607A",
+    "title": "不正アクセスによる個人情報等の漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261210594569.pdf"
+  },
+  {
+    "source": "セキュリティベンダー",
+    "date": "2026-12-10",
+    "time": "09:00",
+    "organization": "トレンドマイクロ",
+    "identifier": null,
+    "title": "2026年12月 セキュリティアップデート解説：Microsoft社は1,329件、Adobe社は116件の脆弱性に対応",
+    "url": "https://www.trendmicro.com/ja_jp/research/26/l/the-december-2026-security-update-review.html"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-10",
+    "time": "02:40",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+    "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-09",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "18:15",
+    "organization": "オロ",
+    "identifier": "3983",
+    "title": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ（第2報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261209594077.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "17:30",
+    "organization": "まぐまぐ",
+    "identifier": "4059",
+    "title": "当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "16:00",
+    "organization": "カーブスＨＤ",
+    "identifier": "7085",
+    "title": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-09",
+    "time": "15:30",
+    "organization": "日産証券グループ",
+    "identifier": "8705",
+    "title": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "12:11",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260038.html"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "12:11",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260037.html"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-09",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: OpenSSLに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#5"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Android 17 QPR2に複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#6"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のHPE製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#9"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-09",
+    "time": "04:31",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Meta Platforms",
+    "product": "WhatsApp",
+    "identifier": "CVE-2026-23871",
+    "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-23871&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Linux",
+    "product": "Kernel",
+    "identifier": "CVE-2026-52910",
+    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-52910&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Microsoft",
+    "product": ".NET Framework",
+    "identifier": "CVE-2026-142748",
+    "title": "Microsoft .NET Framework Code Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142748&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "F5",
+    "product": "BIG-IP APM",
+    "identifier": "CVE-2026-145717",
+    "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "F5",
+    "product": "AI Guardrails and Red Team",
+    "identifier": "CVE-2026-144435",
+    "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-144435&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "Cisco",
+    "product": "Secure Email Gateway",
+    "identifier": "CVE-2026-131530",
+    "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-131530&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "人材育成 2026年12月9日 「・キャンプ2027ワークショップ（冬）」の募集を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/security-camp/workshop.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "人材育成 2026年12月9日 「・キャンプ2027フォーラム」の募集を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/security-camp/forum.html"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-09",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "SP 800 (Draft)",
+    "title": "Recommendation for Block Cipher Modes of Operation: Methods and Techniques",
+    "url": "https://csrc.nist.gov/pubs/sp/800/38/a/r1/ipd"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Mendix OIDC Provider",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Malcolm",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Hitachi Energy RTU500 series CMU",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Desigo CC, Siveillance Control",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CEFALY Connected",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Industrial Edge Management Pro/Virtual",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Schneider Electric Oracle Java SE and OpenJDK",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Mendix Runtime",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Siemens Industrial Edge",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-08",
+    "time": "16:00",
+    "organization": "Ｇ－チャットプラス",
+    "identifier": "598A",
+    "title": "当社サービスに対する不正アクセスに関するお知らせ（第二報）当社サービスの安全性確認及び不正アクセスに関する調査結果のご報告",
+    "url": "https://www.release.tdnet.info/inbs/140120261207592809.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-08",
+    "time": "15:30",
+    "organization": "ヤマイチ",
+    "identifier": "2984",
+    "title": "当社が利用するサーバーへの不正アクセス及び個人情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261208593257.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-08",
+    "time": "15:30",
+    "organization": "Ｊフロント",
+    "identifier": "3086",
+    "title": "株式会社パルコデジタルマーケティングのシステムへの不正アクセスによるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261208593210.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-08",
+    "time": "12:00",
+    "organization": "パルグループＨＤ",
+    "identifier": "2726",
+    "title": "当社連結子会社のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261208593063.pdf"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-08",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+    "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-08",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+    "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-08",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "CSWP 40 (Final)",
+    "title": "NIST Privacy Framework 1.1",
+    "url": "https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-07",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-07",
+    "time": "16:40",
+    "organization": "ユニリタ",
+    "identifier": "3800",
+    "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261207592745.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-07",
+    "time": "15:40",
+    "organization": "オロ",
+    "identifier": "3983",
+    "title": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "Microsoft",
+    "product": "Exchange Server",
+    "identifier": "CVE-2026-145693",
+    "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145693&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "NCO",
+    "date": "2026-12-07",
+    "time": null,
+    "organization": "国家サイバー統括室",
+    "identifier": "新着情報",
+    "title": "「官民ハイレベルダイアログ」の開催について",
+    "url": "https://www.cyber.go.jp/news/cyber_dialogue2026.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-04",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "19:33",
+    "organization": "クルーズ",
+    "identifier": "2138",
+    "title": "不正アクセスによる個人情報漏洩に関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592040.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "organization": "Ｇ－ペイクラウドＨＤ",
+    "identifier": "4015",
+    "title": "当社連結子会社が提供する「アララメッセージ」への不正アクセスに関する調査結果および再発防止策について",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592173.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "organization": "楽天銀行",
+    "identifier": "5838",
+    "title": "当社子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関する経緯と今後の対応について",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592091.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "16:00",
+    "organization": "Ｇ－ミンカブ",
+    "identifier": "4436",
+    "title": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩に関するお知らせ（第２報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592127.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "15:30",
+    "organization": "Ｇ－ヌーラボ",
+    "identifier": "5033",
+    "title": "当社サービス「Cacoo」における不正アクセスに関する調査の結果について（第四報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261204591707.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-04",
+    "time": "15:30",
+    "organization": "バリューＨＲ",
+    "identifier": "6078",
+    "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-04",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-04",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "What’s new in Microsoft Security: December 2026",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "Microsoft",
+    "product": "Azure API Management (APIM)",
+    "identifier": "CVE-2026-139934",
+    "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139934&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "Ping Identity",
+    "product": "PingIDM",
+    "identifier": "CVE-2026-80325",
+    "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-80325&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-04",
+    "time": null,
+    "organization": "Ping Identity",
+    "product": "PingIDM",
+    "identifier": "CVE-2026-80326",
+    "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-80326&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-03",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-03",
+    "time": "17:30",
+    "organization": "Ｇ－ｔｒｉｐｌａ",
+    "identifier": "5136",
+    "title": "連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261203591509.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-03",
+    "time": "15:30",
+    "organization": "Ｇ－イード",
+    "identifier": "6038",
+    "title": "当社提供サービス「marble ASP」への不正アクセスによる 個人情報流出の可能性に関するお知らせとお詫び",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590768.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-03",
+    "time": "15:00",
+    "organization": "オープンＧ",
+    "identifier": "6572",
+    "title": "当社連結子会社のクラウド環境への不正アクセスに関するお知らせ（第二報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261203591308.pdf"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-03",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Cryptographic agility: part of your PQC migration",
+    "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-03",
+    "time": "11:34",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-03",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Perspectives on the Cryptographic Threat Horizon",
+    "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-03",
+    "time": "00:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-03",
+    "time": null,
+    "organization": "Acronis",
+    "product": "Acronis Backup",
+    "identifier": "CVE-2026-87887",
+    "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-87887&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-02",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Defense Critical Infrastructure Community Coordination Guide",
+    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "16:30",
+    "organization": "ユニリタ",
+    "identifier": "3800",
+    "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "15:15",
+    "organization": "ＡＯＫＩ　ＨＤ",
+    "identifier": "8214",
+    "title": "業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590494.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "15:00",
+    "organization": "安楽亭",
+    "identifier": "7562",
+    "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-12-02",
+    "time": "14:00",
+    "organization": "Ｇ－シンカ",
+    "identifier": "149A",
+    "title": "（開示事項の経過）弊社社内業務システムへの不正アクセスに関するお知らせ（続報：「カイクラ」への影響に関する調査結果）",
+    "url": "https://www.release.tdnet.info/inbs/140120261202590618.pdf"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-02",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "Outsourced IT? Make Cyber Essentials easier",
+    "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-02",
+    "time": "12:00",
+    "organization": "NCSC",
+    "identifier": null,
+    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: GeoServerに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: OpenSSLに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のVMware製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のASUS製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のAdobe製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のElastic製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: 複数のHPE製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14"
+  },
+  {
+    "source": "公的機関",
+    "date": "2026-12-02",
+    "time": "09:07",
+    "organization": "JPCERT/CC",
+    "identifier": null,
+    "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "08:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+    "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "07:34",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "06:45",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Black October and This Moment in Cybersecurity",
+    "url": "https://unit42.paloaltonetworks.com/black-october/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "06:45",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+    "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-02",
+    "time": "02:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
+  },
+  {
+    "source": "海外",
+    "date": "2026-12-02",
+    "time": null,
+    "organization": "NIST",
+    "identifier": "IR 8546 (Draft)",
+    "title": "Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile",
+    "url": "https://csrc.nist.gov/pubs/ir/8546/2pd"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Nextgen Healthcare Mirth Connect",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "OFFIS DCMTK (DICOM Toolkit)",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "WAGO OS Linux",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-01",
+    "time": "07:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+    "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-01",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月1日 2027年度未踏ターゲット事業(量子コンピューティング技術を活用したソフトウェア開発分野)の公募を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/target/2027-quantum/koubo.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-01",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "人材育成",
+    "title": "2026年12月1日 2027年度未踏ターゲット事業(リザバーコンピューティング技術を活用したソフトウェア開発分野)の公募を開始しました",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/target/2027-reservoir/koubo.html"
+  },
+  {
+    "source": "IPA",
+    "date": "2026-12-01",
+    "time": null,
+    "organization": "IPA",
+    "identifier": "セキュリティ",
+    "title": "2026年12月1日 制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）の募集を開始しました",
+    "url": "https://www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-11-30",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-11-30",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-11-30",
+    "time": "18:50",
+    "organization": "Ｇ－インフォネットＧ",
+    "identifier": "4444",
+    "title": "当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第3報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261130588907.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-11-30",
+    "time": "16:00",
+    "organization": "Ｇ－インフキュリオン",
+    "identifier": "438A",
+    "title": "「Wallet Station」への不正アクセスに関する緊急点検の完了および本システムの提供再開について（第５報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261130588406.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-11-30",
+    "time": "15:30",
+    "organization": "トレファク",
+    "identifier": "3093",
+    "title": "当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（最終報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261130588555.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-11-30",
+    "time": "15:30",
+    "organization": "池上通",
+    "identifier": "6771",
+    "title": "当社に対するサイバー攻撃に関するお知らせ(第4報）",
+    "url": "https://www.release.tdnet.info/inbs/140120261130588308.pdf"
+  },
+  {
+    "source": "適時開示",
+    "date": "2026-11-30",
+    "time": "10:30",
+    "organization": "Ｊフロント",
+    "identifier": "3086",
+    "title": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+    "url": "https://www.release.tdnet.info/inbs/140120261130588278.pdf"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-11-30",
+    "time": "03:15",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+  }
+]
