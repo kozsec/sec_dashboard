@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>需要の価格弾力性 | Business & Economics</title>
+<link rel="stylesheet" href="../../css/post.css">
+<link rel="stylesheet" href="../../css/style.css">
+<style>
+.formula{margin:4mm 0;padding:5mm;background:#f2f6f9;border-left:4px solid #244d70;border-radius:0 8px 8px 0;text-align:center;font-size:13pt;font-weight:700;color:#244d70;line-height:1.8}
+.data-note{margin:3mm 0;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.8}
+.compare-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0}
+.compare-table th,.compare-table td{border:1px solid #d7dee6;padding:7px 8px;vertical-align:top;line-height:1.65}
+.compare-table th{background:#f2f6f9;text-align:center}
+.compare-table td:first-child{font-weight:700}
+.key-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4mm 0}
+.key-card{padding:3mm;border:1px solid #d7dee6;border-radius:9px;background:#fff;text-align:center}
+.key-number{font-size:18pt;font-weight:700;color:#244d70}
+.key-label{font-size:8pt;color:#687386}
+.flow-stack{display:grid;gap:7px;margin:4mm 0}
+.flow-step{padding:3mm;border:1px solid #cbd5e1;border-radius:9px;background:#fff;text-align:center;font-size:9pt;line-height:1.65}
+.source-list li{overflow-wrap:anywhere;margin-bottom:2mm}
+@media(max-width:600px){.key-grid{grid-template-columns:1fr}.compare-table{font-size:8pt}.compare-table th,.compare-table td{padding:5px}}
+@media print{.data-note,.compare-table,.key-card,.flow-step,.formula{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="book">
+<article class="page cover-page">
+<header class="cover-header">
+<p class="cover-label">BUSINESS & ECONOMICS</p><div class="cover-line"></div>
+<h1>需要の価格弾力性</h1>
+<p class="cover-title">価格の変化に、需要量はどれだけ反応するか</p>
+<p class="cover-description">価格と需要量の変化率を比較し、価格への反応の強さを測る。計算方法から売上高との関係、弾力性を左右する要因まで整理する。</p>
+<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span></div>
+</header>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">01</span>需要の価格弾力性とは</h1>
+<p class="lead">価格が変化したとき、需要量がどの程度変化するかを示す指標</p>
+</header>
+<section class="article-section">
+<h2>価格への反応の大きさ</h2>
+<p>　<strong>需要の価格弾力性</strong>（price elasticity of demand）とは、ある財・サービスの価格が変化したとき、需要量がどの程度変化するかを測る指標である。価格の変化率に対する需要量の変化率の割合で表す。</p>
+<p>　例えば、ある商品の価格が10％上昇したとき、需要量が20％減少する場合と、5％しか減少しない場合とでは、消費者の価格への反応が異なる。前者は価格に敏感であり、後者は価格が変わっても需要量があまり変化しない。</p>
+<div class="formula">需要の価格弾力性 ＝ 需要量の変化率 ÷ 価格の変化率</div>
+<p>　需要曲線上では、通常、価格が上昇すると需要量は減少するため、計算結果はマイナスになる。経済学の説明や試験問題では、比較を容易にするため、マイナス符号を外した<strong>絶対値</strong>で示すことが多い。</p>
+<h2>弾力的・非弾力的</h2>
+<table class="compare-table">
+<thead><tr><th>区分</th><th>価格弾力性の絶対値</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td>弾力的</td><td>1より大きい</td><td>価格の変化率より、需要量の変化率の方が大きい</td></tr>
+<tr><td>単位弾力的</td><td>1</td><td>価格と需要量の変化率が等しい</td></tr>
+<tr><td>非弾力的</td><td>0より大きく1未満</td><td>価格の変化率より、需要量の変化率の方が小さい</td></tr>
+<tr><td>完全に非弾力的</td><td>0</td><td>価格が変化しても需要量が変化しない</td></tr>
+<tr><td>完全に弾力的</td><td>無限大</td><td>わずかな価格変化で需要量が大きく変化する極限的な状態</td></tr>
+</tbody>
+</table>
+<div class="data-note"><strong>判断のポイント：</strong>価格が10％上昇したとき、需要量が15％減少すれば弾力性は1.5で弾力的、需要量が4％減少すれば0.4で非弾力的である。</div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">02</span>価格弾力性の計算</h1>
+<p class="lead">変化率を求めてから、需要量の変化率を価格の変化率で割る</p>
+</header>
+<section class="article-section">
+<h2>基本的な計算例</h2>
+<p>　ある商品の価格が1,000円から1,100円に上昇し、需要量が100個から80個に減少したとする。最初の価格・需要量を基準に計算すると、価格の変化率は10％、需要量の変化率はマイナス20％である。</p>
+<div class="flow-stack">
+<div class="flow-step"><strong>① 価格の変化率</strong>（1,100円－1,000円）÷1,000円＝＋10％</div>
+<div class="flow-step"><strong>② 需要量の変化率</strong>（80個－100個）÷100個＝－20％</div>
+<div class="flow-step"><strong>③ 価格弾力性</strong>－20％÷10％＝－2（絶対値は2）</div>
+</div>
+<p>　価格弾力性の絶対値は2であり、1を上回るため弾力的である。価格が1％上昇すると、需要量は約2％減少する関係にあると解釈できる。ただし、これは観察した範囲での反応を表すものであり、あらゆる価格帯で同じ反応になるとは限らない。</p>
+<h2>中点法（平均値を基準にする方法）</h2>
+<p>　上記のように変化前の値を基準にすると、価格が1,000円から1,100円に変化した場合と、1,100円から1,000円に戻った場合とで、変化率が異なる。2点間の弾力性を方向にかかわらず同じ値で求めるために、中点法を用いることがある。</p>
+<div class="formula">弾力性 ＝ {（Q₂－Q₁）÷（Q₁＋Q₂）/2} ÷ {（P₂－P₁）÷（P₁＋P₂）/2}</div>
+<p>　中点法では、需要量と価格のそれぞれについて、変化量を2点の平均値で割る。先ほどの例では、需要量の変化率は－20÷90＝約－22.2％、価格の変化率は100÷1,050＝約9.52％となり、弾力性の絶対値は約2.33となる。</p>
+<div class="data-note">計算問題では、変化前の値を基準にするのか、中点法を使うのか、問題文の指示を確認する。異なる計算方法の数値を混同しないことが重要である。</div>
+<h2>傾きと弾力性は同じではない</h2>
+<p>　需要曲線の傾きは、価格が1単位変化したときに需要量が何単位変化するかを示す。一方、価格弾力性は価格と需要量それぞれの<strong>変化率</strong>を比較する指標である。そのため、傾きが同じ需要曲線でも、価格と需要量の水準が異なれば弾力性は異なる。</p>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">03</span>価格弾力性と売上高</h1>
+<p class="lead">値下げ・値上げによって売上高がどう変化するか</p>
+</header>
+<section class="article-section">
+<h2>売上高との関係</h2>
+<p>　企業の売上高は、販売価格に販売数量を乗じて求める。価格を変更した場合、販売数量も変化するため、売上高が増えるか減るかは需要の価格弾力性によって異なる。</p>
+<div class="formula">売上高 ＝ 価格 × 販売数量</div>
+<table class="compare-table">
+<thead><tr><th>需要の状態</th><th>値下げした場合</th><th>値上げした場合</th></tr></thead>
+<tbody>
+<tr><td>弾力的（1超）</td><td>売上高は増加</td><td>売上高は減少</td></tr>
+<tr><td>単位弾力的（1）</td><td>売上高は変化しない（近似的）</td><td>売上高は変化しない（近似的）</td></tr>
+<tr><td>非弾力的（1未満）</td><td>売上高は減少</td><td>売上高は増加</td></tr>
+</tbody>
+</table>
+<h2>具体例で考える</h2>
+<p>　価格1,000円、販売数量100個の商品を考える。売上高は10万円である。</p>
+<table class="compare-table">
+<thead><tr><th>ケース</th><th>価格</th><th>販売数量</th><th>売上高</th></tr></thead>
+<tbody>
+<tr><td>変更前</td><td>1,000円</td><td>100個</td><td>100,000円</td></tr>
+<tr><td>弾力的な需要で値下げ</td><td>900円</td><td>120個</td><td>108,000円</td></tr>
+<tr><td>非弾力的な需要で値下げ</td><td>900円</td><td>105個</td><td>94,500円</td></tr>
+</tbody>
+</table>
+<p>　弾力的な需要では、値下げによる販売数量の増加が価格低下の影響を上回り、売上高が増加する。非弾力的な需要では、販売数量の増加が小さく、価格低下の影響を補えないため、売上高は減少する。</p>
+<h2>企業の価格戦略への活用</h2>
+<p>　企業が値上げを検討するとき、需要が非弾力的であれば、販売数量の減少が比較的小さいため、売上高が増える可能性がある。反対に、需要が弾力的な商品では、値上げによって顧客が他社製品へ切り替えたり、購入を控えたりするため、売上高が減少する可能性がある。</p>
+<div class="data-note"><strong>注意：</strong>売上高の増減と利益の増減は同じではない。利益を判断するには、原材料費、人件費、販売費などの費用や、販売数量の変化に伴う限界費用も考慮する必要がある。</div>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">04</span>価格弾力性を左右する要因</h1>
+<p class="lead">代替品の有無、必需性、支出割合、時間の経過など</p>
+</header>
+<section class="article-section">
+<h2>① 代替財の有無</h2>
+<p>　代替できる商品が多いほど、ある商品の価格が上昇したときに、消費者は別の商品へ切り替えやすい。そのため、需要の価格弾力性は大きくなりやすい。反対に、代替品が少ない商品は、価格が上昇しても購入を続けざるを得ず、需要は非弾力的になりやすい。</p>
+<h2>② 必需品か、ぜいたく品か</h2>
+<p>　生活に欠かせない必需品は、価格が上昇しても購入量を大きく減らしにくいため、需要は非弾力的になりやすい。なくても生活に大きな支障がないぜいたく品は、価格が上昇すると購入を控えやすく、需要は弾力的になりやすい。ただし、必需品・ぜいたく品の区分だけで弾力性が決まるわけではない。</p>
+<h2>③ 家計支出に占める割合</h2>
+<p>　家計の支出に占める割合が大きい商品は、価格上昇が家計に与える影響も大きくなるため、購入量や購入先を見直しやすい。支出割合が小さい商品は、価格が多少上昇しても購入行動を変えにくい傾向がある。</p>
+<h2>④ 調整できる時間</h2>
+<p>　価格が上昇しても、短期的には消費者が代替品を探したり、生活習慣を変えたりできない場合がある。しかし、時間が経過すると、代替品への切替えや使用量の削減などの対応が可能になる。そのため、一般に長期の方が短期より需要の価格弾力性は大きくなりやすい。</p>
+<h2>⑤ 市場の定義の細かさ</h2>
+<p>　「飲料全体」のように広く市場を捉えると、代替品の範囲が限られる。一方、「特定ブランドの炭酸飲料」のように狭く捉えると、他ブランドや別の飲料に切り替えやすくなる。一般に、市場を狭く定義するほど代替品が多くなり、需要は弾力的になりやすい。</p>
+<table class="compare-table">
+<thead><tr><th>要因</th><th>弾力性が大きくなりやすい</th><th>小さくなりやすい</th></tr></thead>
+<tbody>
+<tr><td>代替品</td><td>代替品が多い</td><td>代替品が少ない</td></tr>
+<tr><td>性質</td><td>ぜいたく品</td><td>必需品</td></tr>
+<tr><td>支出割合</td><td>家計支出に占める割合が大きい</td><td>家計支出に占める割合が小さい</td></tr>
+<tr><td>時間</td><td>長期</td><td>短期</td></tr>
+<tr><td>市場の範囲</td><td>狭い市場</td><td>広い市場</td></tr>
+</tbody>
+</table>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+</article>
+
+<article class="page">
+<header class="page-header">
+<h1><span class="chapter-number">05</span>需要曲線上の弾力性とまとめ</h1>
+<p class="lead">直線の需要曲線でも、位置によって価格弾力性は異なる</p>
+</header>
+<section class="article-section">
+<h2>直線の需要曲線上でも一定ではない</h2>
+<p>　需要曲線が直線であっても、価格弾力性は曲線上のすべての点で同じではない。一般に、価格が高く需要量が少ない上部では弾力的になり、価格が低く需要量が多い下部では非弾力的になる。中点では単位弾力的となる。</p>
+<p>　これは、弾力性が傾きだけでなく、価格と需要量の水準にも左右されるためである。直線の需要曲線では傾きは一定でも、価格・需要量の比率が位置によって変わる。</p>
+<h2>関連する弾力性との違い</h2>
+<table class="compare-table">
+<thead><tr><th>指標</th><th>何に対する需要量の反応か</th></tr></thead>
+<tbody>
+<tr><td>需要の価格弾力性</td><td>その財自身の価格</td></tr>
+<tr><td>需要の所得弾力性</td><td>消費者の所得</td></tr>
+<tr><td>需要の交差価格弾力性</td><td>他の財の価格</td></tr>
+</tbody>
+</table>
+<h2>まとめ</h2>
+<ul>
+<li>需要の価格弾力性は、価格の変化率に対する需要量の変化率の割合</li>
+<li>絶対値が1を超えれば弾力的、1未満なら非弾力的、1なら単位弾力的</li>
+<li>弾力的な需要では値下げにより売上高が増えやすく、非弾力的な需要では値上げにより売上高が増えやすい</li>
+<li>代替品の多さ、必需性、支出割合、調整できる時間などが弾力性に影響</li>
+<li>需要曲線の傾きと価格弾力性は異なる概念であり、直線の需要曲線上でも弾力性は変化する</li>
+</ul>
+<h2>参考資料</h2>
+<ul class="source-list">
+<li>N. Gregory Mankiw, <i>Principles of Economics</i>, 8th Edition, Chapter 5 “Elasticity and Its Application”.<br><a href="https://ieoeconomics.org.cn/wp-content/uploads/2024/11/N.-Gregory-Mankiw-Principles-of-Economics-South-Western-College-Pub-2017.pdf" target="_blank" rel="noopener">Principles of Economics（PDF）</a></li>
+<li>Cambridge International, <i>Cambridge AS and A Level Economics Workbook Answers</i>.<br><a href="https://www.cambridge.org/mx/files/2515/1663/7897/Cambridge_International_AS_and_A_Level_Economics_Workbook_Answers.pdf" target="_blank" rel="noopener">Economics Workbook Answers（PDF）</a></li>
+</ul>
+</section>
+<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+</article>
+</main>
+</body>
+</html>
