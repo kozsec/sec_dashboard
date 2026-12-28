@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172033">
+  <title>Article | koz</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    main { width: min(960px, calc(100% - 40px)); margin: 48px auto 100px; }
+    .article-heading { margin-bottom: 28px; }
+    .article-heading .eyebrow { color: #687386; font-size: 12px; letter-spacing: .16em; font-weight: 700; }
+    .article-heading h1 { margin: 8px 0 0; font-size: clamp(28px, 5vw, 40px); }
+    .article-list { display: grid; gap: 12px; }
+    .article-item { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 22px; background: #fff; border: 1px solid #e6eaf0; border-radius: 14px; transition: border-color .15s, transform .15s; }
+    .article-item:hover { border-color: #9aa8bb; transform: translateY(-2px); }
+    .article-item h2 { margin: 0; font-size: 17px; font-weight: 650; }
+    .article-item .type { color: #687386; font-size: 11px; letter-spacing: .08em; white-space: nowrap; }
+    .article-item .arrow { color: #687386; font-size: 20px; }
+    @media (max-width: 560px) { main { margin-top: 30px; } .article-item { padding: 17px; } .article-item h2 { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="article-heading">
+      <div class="eyebrow">KOZ / KNOWLEDGE</div>
+      <h1>Article</h1>
+    </header>
+    <section class="article-list" aria-label="公開記事">
+      <a class="article-item" href="./BOD26-04/">
+        <div><div class="type">SECURITY</div><h2>BOD26-04</h2></div><span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="article-item" href="./PII_define/">
+        <div><div class="type">SECURITY</div><h2>個人情報の分類</h2></div><span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="article-item" href="./nmap/">
+        <div><div class="type">SECURITY</div><h2>Nmap</h2></div><span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="article-item" href="./5s/">
+        <div><div class="type">BUSINESS</div><h2>5S</h2></div><span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+  <div id="bottom-nav"></div>
+  <script src="../js/menu.js"></script>
+</body>
+</html>
