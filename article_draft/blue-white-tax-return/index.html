@@ -1,242 +1,667 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>白色申告・青色申告 | Business & Economics</title>
-<link rel="stylesheet" href="../../css/post.css">
-<link rel="stylesheet" href="../../css/style.css">
-<style>
-.data-note{margin:3mm 0;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.8}
-.compare-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0}
-.compare-table th,.compare-table td{border:1px solid #d7dee6;padding:7px 8px;vertical-align:top;line-height:1.65}
-.compare-table th{background:#f2f6f9;text-align:center}
-.compare-table td:first-child{font-weight:700;white-space:nowrap}
-.flow-stack{display:grid;gap:7px;margin:4mm 0}
-.flow-step{padding:3mm;border:1px solid #cbd5e1;border-radius:9px;background:#fff;text-align:center;font-size:9pt;line-height:1.65}
-.flow-step strong{display:block;color:#244d70;margin-bottom:1mm}
-.flow-arrow{text-align:center;color:#2563eb;font-weight:700}
-.key-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4mm 0}
-.key-card{padding:3mm;border:1px solid #d7dee6;border-radius:9px;background:#fff;text-align:center}
-.key-number{font-size:19pt;font-weight:700;color:#244d70}
-.key-label{font-size:8pt;color:#687386}
-.source-list li{overflow-wrap:anywhere;margin-bottom:2mm}
-@media(max-width:600px){.key-grid{grid-template-columns:1fr}.compare-table{font-size:8pt}.compare-table th,.compare-table td{padding:5px}}
-@media print{.data-note,.compare-table,.key-card,.flow-step{break-inside:avoid}}
-</style>
+  <head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>白色申告・青色申告 | Business Post</title><link rel="stylesheet" href="../../css/post.css"><link rel="stylesheet" href="../../css/style.css">
+  <style>
+     .data-note{margin:3mm 0;padding:3mm 4mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;font-size:9pt;line-height:1.8} .compare-table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:3mm 0} .compare-table th,.compare-table td{border:1px solid #d7dee6;padding:7px 8px;vertical-align:top;line-height:1.65} .compare-table th{background:#f2f6f9;text-align:center} .compare-table td:first-child{font-weight:700;white-space:nowrap} .flow-stack{display:grid;gap:7px;margin:4mm 0} .flow-step{padding:3mm;border:1px solid #cbd5e1;border-radius:9px;background:#fff;text-align:center;font-size:9pt;line-height:1.65} .flow-step strong{display:block;color:#244d70;margin-bottom:1mm} .flow-arrow{text-align:center;color:#2563eb;font-weight:700} .key-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4mm 0} .key-card{padding:3mm;border:1px solid #d7dee6;border-radius:9px;background:#fff;text-align:center} .key-number{font-size:19pt;font-weight:700;color:#244d70} .key-label{font-size:8pt;color:#687386} .source-list li{overflow-wrap:anywhere;margin-bottom:2mm} @media(max-width:600px){.key-grid{grid-template-columns:1fr}.compare-table{font-size:8pt}.compare-table th,.compare-table td{padding:5px}} @media print{.data-note,.compare-table,.key-card,.flow-step{break-inside:avoid}}
+  </style>
 </head>
 <body>
-<main class="book">
-<article class="page cover-page">
-<header class="cover-header">
-<p class="cover-label">BUSINESS & ECONOMICS</p><div class="cover-line"></div>
-<h1>白色申告・青色申告</h1>
-<p class="cover-title">個人事業主の確定申告と記帳制度</p>
-<p class="cover-description">申告方法の違い、青色申告の特典、帳簿の要件、そして令和9年分からの制度改正を整理する。</p>
-<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span></div>
-</header>
+  <main class="book">
+    <article class="page cover-page">
+      <header class="cover-header">
+        <p class="cover-label">
+          BUSINESS POST
+        </p>
+        <div class="cover-line">
+        </div>
+        <h1>
+          白色申告・青色申告
+        </h1>
+        <p class="cover-title">
+          個人事業主の確定申告と記帳制度
+        </p>
+        <p class="cover-description">
+          申告方法の違い、青色申告の特典、帳簿の要件、そして令和9年分からの制度改正を整理する。
+        </p>
+        <div class="cover-bottom">
+          <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
+    </div>
+  </header>
 </article>
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">01</span>白色申告と青色申告</h1>
-<p class="lead">確定申告の方法ではなく、所得計算・記帳に関する制度の違い</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">01</span>白色申告と青色申告
+  </h1>
+  <p class="lead">
+    確定申告の方法ではなく、所得計算・記帳に関する制度の違い
+  </p>
 </header>
 <section class="article-section">
-<h2>個人事業主の確定申告</h2>
-<p>　個人事業主などが事業所得、不動産所得、山林所得を申告する場合、白色申告または青色申告を選択できます。どちらも1年間の収入や必要経費を集計し、所得金額と税額を計算して申告する点は同じです。</p>
-<p>　青色申告は、一定の帳簿を備え、取引を記録して申告することを条件に、税務上の特典を受けられる制度です。青色申告を利用するには、原則として事前に税務署へ申請し、承認を受ける必要があります。</p>
-<h2>白色申告</h2>
-<p>　青色申告の承認を受けずに行う申告です。青色申告特別控除などの青色申告特有の特典はありません。一方、白色申告であっても、収入や必要経費を記帳し、帳簿や書類を保存する義務があります。</p>
-<h2>青色申告</h2>
-<p>　所定の期限までに「所得税の青色申告承認申請書」を提出し、承認を受けて行う申告です。記帳方法に応じて青色申告特別控除を受けられるほか、青色事業専従者給与、純損失の繰越控除などの特典があります。</p>
-<div class="data-note"><strong>重要：</strong>「白色申告は帳簿が不要」という理解は誤りです。白色申告者にも記帳と帳簿書類の保存が求められます。青色申告との大きな違いは、記帳水準に応じた特典が設けられていることです。</div>
-<h2>対象となる所得</h2>
-<p>　青色申告を選択できるのは、不動産所得、事業所得、山林所得がある人です。給与所得や雑所得だけを申告する人が、青色申告特別控除を受けられるわけではありません。</p>
-</section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
-</article>
-
-<article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">02</span>青色申告の主な特典</h1>
-<p class="lead">所得控除・必要経費・損失の繰越しなどの優遇</p>
-</header>
-<section class="article-section">
-<h2>① 青色申告特別控除</h2>
-<p>　青色申告者は、一定の要件を満たすことで、事業所得または不動産所得などから一定額を差し引くことができます。令和8年分までは、最高65万円、55万円、10万円の3段階です。</p>
-<div class="key-grid">
-<div class="key-card"><div class="key-number">65万円</div><div class="key-label">複式簿記＋期限内e-Tax等</div></div>
-<div class="key-card"><div class="key-number">55万円</div><div class="key-label">複式簿記＋期限内申告</div></div>
-<div class="key-card"><div class="key-number">10万円</div><div class="key-label">上記の要件に該当しない場合</div></div>
+  <h2>
+    個人事業主の確定申告
+  </h2>
+  <p>
+    　個人事業主などが事業所得、不動産所得、山林所得を申告する場合、白色申告または青色申告を選択できます。どちらも1年間の収入や必要経費を集計し、所得金額と税額を計算して申告する点は同じです。
+  </p>
+  <p>
+    　青色申告は、一定の帳簿を備え、取引を記録して申告することを条件に、税務上の特典を受けられる制度です。青色申告を利用するには、原則として事前に税務署へ申請し、承認を受ける必要があります。
+  </p>
+  <h2>
+    白色申告
+  </h2>
+  <p>
+    　青色申告の承認を受けずに行う申告です。青色申告特別控除などの青色申告特有の特典はありません。一方、白色申告であっても、収入や必要経費を記帳し、帳簿や書類を保存する義務があります。
+  </p>
+  <h2>
+    青色申告
+  </h2>
+  <p>
+    　所定の期限までに「所得税の青色申告承認申請書」を提出し、承認を受けて行う申告です。記帳方法に応じて青色申告特別控除を受けられるほか、青色事業専従者給与、純損失の繰越控除などの特典があります。
+  </p>
+  <div class="data-note">
+    <strong>重要：</strong>「白色申告は帳簿が不要」という理解は誤りです。白色申告者にも記帳と帳簿書類の保存が求められます。青色申告との大きな違いは、記帳水準に応じた特典が設けられていることです。
 </div>
-<p>　55万円控除には、原則として複式簿記による記帳、貸借対照表・損益計算書の作成と添付、期限内申告が必要です。さらに、期限内にe-Taxで申告するか、一定の要件を満たす電子帳簿保存を行うと、65万円控除の対象になります。</p>
-<h2>② 青色事業専従者給与</h2>
-<p>　生計を一にする配偶者や親族が事業に専ら従事している場合、一定の要件を満たせば、実際に支払った給与のうち労務の対価として相当な金額を必要経費に算入できます。事前に届出書を提出し、届出に記載した方法・金額の範囲内で支給することなどが必要です。</p>
-<h2>③ 純損失の繰越控除</h2>
-<p>　事業で赤字（純損失）が生じた場合、一定の要件の下で、その損失を翌年以後3年間にわたって繰り越し、翌年以後の所得から差し引くことができます。青色申告では、損失が生じた年の翌年以後の所得と相殺できるため、年によって利益が大きく変動する事業で重要な制度です。</p>
-<h2>④ その他の特典</h2>
-<ul>
-<li>前年も青色申告をしている場合、一定の要件の下で純損失を前年に繰り戻して所得税の還付を受ける制度</li>
-<li>一定の要件を満たす貸倒引当金の繰入れ</li>
-<li>少額減価償却資産の特例など、別途要件を満たす場合の税制上の措置</li>
-</ul>
-<div class="data-note">青色申告の特典は、すべての青色申告者が無条件で受けられるわけではありません。所得の種類、事業規模、記帳方法、届出や申告期限など、それぞれに要件があります。</div>
+<h2>
+  対象となる所得
+</h2>
+<p>
+  　青色申告を選択できるのは、不動産所得、事業所得、山林所得がある人です。給与所得や雑所得だけを申告する人が、青色申告特別控除を受けられるわけではありません。
+</p>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>01</span>
+</footer>
 </article>
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">03</span>記帳と申請の要件</h1>
-<p class="lead">青色申告は事前の申請と日々の記帳が必要</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">02</span>青色申告の主な特典
+  </h1>
+  <p class="lead">
+    所得控除・必要経費・損失の繰越しなどの優遇
+  </p>
 </header>
 <section class="article-section">
-<h2>青色申告承認申請書の提出期限</h2>
-<p>　原則として、青色申告をしようとする年の3月15日までに、納税地の所轄税務署長へ提出します。その年の1月16日以後に新たに事業を開始した場合は、事業開始日から2か月以内です。</p>
-<div class="flow-stack">
-<div class="flow-step"><strong>青色申告を利用したい</strong>対象となる所得（事業・不動産・山林所得）がある</div>
-<div class="flow-arrow">↓</div>
-<div class="flow-step"><strong>青色申告承認申請書を提出</strong>原則3月15日まで／1月16日以後の新規開業は開始日から2か月以内</div>
-<div class="flow-arrow">↓</div>
-<div class="flow-step"><strong>帳簿を作成・保存</strong>取引を記録し、帳簿や証憑書類を保存</div>
-<div class="flow-arrow">↓</div>
-<div class="flow-step"><strong>青色申告決算書を作成して確定申告</strong>控除額に応じた記帳・申告要件を満たす</div>
+  <h2>
+    ① 青色申告特別控除
+  </h2>
+  <p>
+    　青色申告者は、一定の要件を満たすことで、事業所得または不動産所得などから一定額を差し引くことができます。令和8年分までは、最高65万円、55万円、10万円の3段階です。
+  </p>
+  <div class="key-grid">
+    <div class="key-card">
+      <div class="key-number">
+        65万円
+      </div>
+      <div class="key-label">
+        複式簿記＋期限内e-Tax等
+      </div>
+    </div>
+    <div class="key-card">
+      <div class="key-number">
+        55万円
+      </div>
+      <div class="key-label">
+        複式簿記＋期限内申告
+      </div>
+    </div>
+    <div class="key-card">
+      <div class="key-number">
+        10万円
+      </div>
+      <div class="key-label">
+        上記の要件に該当しない場合
+      </div>
+    </div>
+  </div>
+  <p>
+    　55万円控除には、原則として複式簿記による記帳、貸借対照表・損益計算書の作成と添付、期限内申告が必要です。さらに、期限内にe-Taxで申告するか、一定の要件を満たす電子帳簿保存を行うと、65万円控除の対象になります。
+  </p>
+  <h2>
+    ② 青色事業専従者給与
+  </h2>
+  <p>
+    　生計を一にする配偶者や親族が事業に専ら従事している場合、一定の要件を満たせば、実際に支払った給与のうち労務の対価として相当な金額を必要経費に算入できます。事前に届出書を提出し、届出に記載した方法・金額の範囲内で支給することなどが必要です。
+  </p>
+  <h2>
+    ③ 純損失の繰越控除
+  </h2>
+  <p>
+    　事業で赤字（純損失）が生じた場合、一定の要件の下で、その損失を翌年以後3年間にわたって繰り越し、翌年以後の所得から差し引くことができます。青色申告では、損失が生じた年の翌年以後の所得と相殺できるため、年によって利益が大きく変動する事業で重要な制度です。
+  </p>
+  <h2>
+    ④ その他の特典
+  </h2>
+  <ul>
+    <li>
+      前年も青色申告をしている場合、一定の要件の下で純損失を前年に繰り戻して所得税の還付を受ける制度
+    </li>
+    <li>
+      一定の要件を満たす貸倒引当金の繰入れ
+    </li>
+    <li>
+      少額減価償却資産の特例など、別途要件を満たす場合の税制上の措置
+    </li>
+  </ul>
+  <div class="data-note">
+    青色申告の特典は、すべての青色申告者が無条件で受けられるわけではありません。所得の種類、事業規模、記帳方法、届出や申告期限など、それぞれに要件があります。
+  </div>
+</section>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>02</span>
+</footer>
+</article>
+<article class="page">
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">03</span>記帳と申請の要件
+  </h1>
+  <p class="lead">
+    青色申告は事前の申請と日々の記帳が必要
+  </p>
+</header>
+<section class="article-section">
+  <h2>
+    青色申告承認申請書の提出期限
+  </h2>
+  <p>
+    　原則として、青色申告をしようとする年の3月15日までに、納税地の所轄税務署長へ提出します。その年の1月16日以後に新たに事業を開始した場合は、事業開始日から2か月以内です。
+  </p>
+  <div class="flow-stack">
+    <div class="flow-step">
+      <strong>青色申告を利用したい</strong>対象となる所得（事業・不動産・山林所得）がある
+  </div>
+  <div class="flow-arrow">
+    ↓
+  </div>
+  <div class="flow-step">
+    <strong>青色申告承認申請書を提出</strong>原則3月15日まで／1月16日以後の新規開業は開始日から2か月以内
 </div>
-<h2>記帳方法</h2>
-<p>　青色申告では、複式簿記による記帳が原則ですが、現金出納帳、売掛帳、買掛帳、経費帳、固定資産台帳などを用いた簡易な記帳も認められています。どの記帳方法を採用するかによって、受けられる青色申告特別控除額が異なります。</p>
-<h2>帳簿・書類の保存</h2>
-<p>　青色申告では、仕訳帳や総勘定元帳などの帳簿、決算関係書類、領収書や請求書などを保存します。帳簿は原則7年間、書類の種類によっては5年間の保存が必要です。白色申告者にも帳簿・書類の保存義務があります。</p>
-<h2>白色申告との比較</h2>
+<div class="flow-arrow">
+  ↓
+</div>
+<div class="flow-step">
+  <strong>帳簿を作成・保存</strong>取引を記録し、帳簿や証憑書類を保存
+</div>
+<div class="flow-arrow">
+  ↓
+</div>
+<div class="flow-step">
+  <strong>青色申告決算書を作成して確定申告</strong>控除額に応じた記帳・申告要件を満たす
+</div>
+</div>
+<h2>
+  記帳方法
+</h2>
+<p>
+  　青色申告では、複式簿記による記帳が原則ですが、現金出納帳、売掛帳、買掛帳、経費帳、固定資産台帳などを用いた簡易な記帳も認められています。どの記帳方法を採用するかによって、受けられる青色申告特別控除額が異なります。
+</p>
+<h2>
+  帳簿・書類の保存
+</h2>
+<p>
+  　青色申告では、仕訳帳や総勘定元帳などの帳簿、決算関係書類、領収書や請求書などを保存します。帳簿は原則7年間、書類の種類によっては5年間の保存が必要です。白色申告者にも帳簿・書類の保存義務があります。
+</p>
+<h2>
+  白色申告との比較
+</h2>
 <table class="compare-table">
-<thead><tr><th>項目</th><th>白色申告</th><th>青色申告</th></tr></thead>
-<tbody>
-<tr><td>事前申請</td><td>不要</td><td>青色申告承認申請書が必要</td></tr>
-<tr><td>記帳</td><td>必要（簡易な方法）</td><td>必要（控除額に応じた水準）</td></tr>
-<tr><td>青色申告特別控除</td><td>なし</td><td>要件に応じて適用</td></tr>
-<tr><td>家族への給与</td><td>事業専従者控除</td><td>青色事業専従者給与</td></tr>
-<tr><td>赤字の繰越し</td><td>原則不可</td><td>一定の要件で3年間</td></tr>
-</tbody>
+  <thead>
+    <tr>
+      <th>
+        項目
+      </th>
+      <th>
+        白色申告
+      </th>
+      <th>
+        青色申告
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        事前申請
+      </td>
+      <td>
+        不要
+      </td>
+      <td>
+        青色申告承認申請書が必要
+      </td>
+    </tr>
+    <tr>
+      <td>
+        記帳
+      </td>
+      <td>
+        必要（簡易な方法）
+      </td>
+      <td>
+        必要（控除額に応じた水準）
+      </td>
+    </tr>
+    <tr>
+      <td>
+        青色申告特別控除
+      </td>
+      <td>
+        なし
+      </td>
+      <td>
+        要件に応じて適用
+      </td>
+    </tr>
+    <tr>
+      <td>
+        家族への給与
+      </td>
+      <td>
+        事業専従者控除
+      </td>
+      <td>
+        青色事業専従者給与
+      </td>
+    </tr>
+    <tr>
+      <td>
+        赤字の繰越し
+      </td>
+      <td>
+        原則不可
+      </td>
+      <td>
+        一定の要件で3年間
+      </td>
+    </tr>
+  </tbody>
 </table>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>03</span>
+</footer>
 </article>
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">04</span>家族従業員の取扱い</h1>
-<p class="lead">青色申告は実際の給与、白色申告は定められた控除額</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">04</span>家族従業員の取扱い
+  </h1>
+  <p class="lead">
+    青色申告は実際の給与、白色申告は定められた控除額
+  </p>
 </header>
 <section class="article-section">
-<h2>青色事業専従者給与</h2>
-<p>　青色申告者が、生計を一にする配偶者や親族（その年の12月31日現在で15歳未満の人を除く）に事業に専ら従事してもらい、給与を支払う場合、届出などの要件を満たせば、その給与のうち相当な金額を必要経費に算入できます。</p>
-<p>　給与額は自由に決められるわけではありません。仕事の内容、従事期間、労務の対価としての相当性などが問われ、過大な部分は必要経費になりません。また、事前に「青色事業専従者給与に関する届出書」を提出する必要があります。</p>
-<h2>白色申告の事業専従者控除</h2>
-<p>　白色申告では、家族に実際に支払った給与をそのまま必要経費にすることは原則できません。ただし、一定の要件を満たす事業専従者がいる場合、次の金額を必要経費とみなす特例があります。</p>
-<ul>
-<li>配偶者：最高86万円</li>
-<li>配偶者以外の親族：1人につき最高50万円</li>
+  <h2>
+    青色事業専従者給与
+  </h2>
+  <p>
+    　青色申告者が、生計を一にする配偶者や親族（その年の12月31日現在で15歳未満の人を除く）に事業に専ら従事してもらい、給与を支払う場合、届出などの要件を満たせば、その給与のうち相当な金額を必要経費に算入できます。
+  </p>
+  <p>
+    　給与額は自由に決められるわけではありません。仕事の内容、従事期間、労務の対価としての相当性などが問われ、過大な部分は必要経費になりません。また、事前に「青色事業専従者給与に関する届出書」を提出する必要があります。
+  </p>
+  <h2>
+    白色申告の事業専従者控除
+  </h2>
+  <p>
+    　白色申告では、家族に実際に支払った給与をそのまま必要経費にすることは原則できません。ただし、一定の要件を満たす事業専従者がいる場合、次の金額を必要経費とみなす特例があります。
+  </p>
+  <ul>
+    <li>
+      配偶者：最高86万円
+    </li>
+    <li>
+      配偶者以外の親族：1人につき最高50万円
+    </li>
+  </ul>
+  <p>
+    　ただし、実際の控除額は上記の上限額と、専従者控除前の事業所得等を「専従者の数＋1」で割った金額のうち、低い方です。
+  </p>
+  <h2>
+    両者の違い
+  </h2>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>
+          項目
+        </th>
+        <th>
+          青色申告
+        </th>
+        <th>
+          白色申告
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          取扱い
+        </td>
+        <td>
+          実際に支払った給与を必要経費に算入
+        </td>
+        <td>
+          定められた額を事業専従者控除として算入
+        </td>
+      </tr>
+      <tr>
+        <td>
+          金額
+        </td>
+        <td>
+          労務の対価として相当な範囲
+        </td>
+        <td>
+          配偶者86万円、その他50万円が上限
+        </td>
+      </tr>
+      <tr>
+        <td>
+          届出
+        </td>
+        <td>
+          事前の届出が必要
+        </td>
+        <td>
+          確定申告書に必要事項を記載
+        </td>
+      </tr>
+      <tr>
+        <td>
+          従事期間
+        </td>
+        <td>
+          原則として従事可能期間の2分の1超
+        </td>
+        <td>
+          その年を通じて6か月超
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="data-note">
+    青色事業専従者や白色事業専従者として給与・控除の対象になった親族は、原則として事業主の同一生計配偶者や扶養親族にはなれません。
+  </div>
+</section>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>04</span>
+</footer>
+</article>
+<article class="page">
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">05</span>令和9年分からの制度改正
+  </h1>
+  <p class="lead">
+    青色申告特別控除は最大75万円へ。電子申告が重要に
+  </p>
+</header>
+<section class="article-section">
+  <h2>
+    令和8年分までと令和9年分以後
+  </h2>
+  <p>
+    　令和8年度税制改正により、令和9年分（2027年分）の所得税から青色申告特別控除の要件と控除額が見直されます。令和8年分（2026年分）の申告までは従来の制度です。
+  </p>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>
+          控除額
+        </th>
+        <th>
+          令和8年分まで
+        </th>
+        <th>
+          令和9年分以後
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          最高75万円
+        </td>
+        <td>
+          なし
+        </td>
+        <td>
+          複式簿記・期限内e-Taxに加え、優良な電子帳簿またはデジタルシームレス保存など所定の要件を満たす
+        </td>
+      </tr>
+      <tr>
+        <td>
+          最高65万円
+        </td>
+        <td>
+          複式簿記・期限内申告に加え、e-Taxまたは一定の電子帳簿保存
+        </td>
+        <td>
+          複式簿記・期限内e-Tax
+        </td>
+      </tr>
+      <tr>
+        <td>
+          最高55万円
+        </td>
+        <td>
+          複式簿記・期限内申告（紙提出も可）
+        </td>
+        <td>
+          原則としてこの区分は廃止
+        </td>
+      </tr>
+      <tr>
+        <td>
+          最高10万円
+        </td>
+        <td>
+          55万円・65万円の要件に該当しない青色申告者
+        </td>
+        <td>
+          簡易な記帳など。適用対象に収入金額等の条件が加わる
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>
+    特に注意したい変更
+  </h2>
+  <p>
+    　令和8年分までは、複式簿記で記帳し、期限内に紙で申告した場合でも、最高55万円の控除を受けられました。しかし令和9年分以後は、複式簿記による控除を受けるために電子申告が必要となり、紙で申告を続ける場合は、原則として最高10万円の区分になります。
+  </p>
+  <p>
+    　また、最高75万円の控除を受けるには、期限内のe-Taxに加え、優良な電子帳簿保存または請求書データ等との自動連携を含むデジタルシームレス保存など、追加要件を満たす必要があります。
+  </p>
+  <h2>
+    10万円控除にも条件が加わる
+  </h2>
+  <p>
+    　令和9年分以後は、簡易な記帳による10万円控除についても、事業所得・不動産所得に係る前々年の収入金額が1,000万円以下であることなど、対象を限定する条件が設けられます。すべての青色申告者が、記帳方法を簡易にするだけで10万円控除を受けられるわけではありません。
+  </p>
+  <div class="data-note">
+    <strong>適用時期に注意：</strong>令和9年分の所得に対する確定申告は、令和10年（2028年）に行います。令和8年分の確定申告（2027年に行う申告）に、令和9年分からの新制度を適用するわけではありません。
+</div>
+<h2>
+  まとめ
+</h2>
+<p>
+  　白色申告と青色申告の違いは、単に申告書の色や手続きの簡単さではありません。青色申告は記帳や申請などの要件を満たすことで、所得控除、家族への給与の必要経費算入、赤字の繰越しなどの特典を受けられる制度です。令和9年分からは電子申告と電子帳簿保存の重要性がさらに高まります。
+</p>
+</section>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>05</span>
+</footer>
+</article>
+<article class="page">
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">06</span>法人の青色申告・白色申告
+  </h1>
+  <p class="lead">
+    法人税では「費用」と「損金」を区別し、欠損金の繰越控除や申告期限を理解する
+  </p>
+</header>
+<section class="article-section">
+  <div class="data-note">
+    <strong>ここからは法人の制度：</strong>第1章から第5章までは、個人事業主の所得税における白色申告・青色申告を説明しています。この章では、株式会社などの法人に対する法人税の制度を扱います。同じ「青色申告」「白色申告」という言葉を使いますが、個人と法人では所得計算や申告手続きが異なります。
+</div>
+<h2>
+  法人にも青色申告と白色申告がある
+</h2>
+<p>
+  　法人税にも青色申告と白色申告があります。法人が青色申告を行うには、原則として所定の期限までに青色申告の承認申請書を提出し、税務署長の承認を受ける必要があります。青色申告には、帳簿書類の備付け・記録・保存などが求められます。
+</p>
+<p>
+  　法人の青色申告で重要な特典の一つが、欠損金の繰越控除です。個人事業主の「純損失の繰越控除」と似ていますが、法人税では「欠損金」という用語を用い、繰越期間や適用要件も異なります。
+</p>
+<h2>
+  費用と損金の違い
+</h2>
+<p>
+  <strong>費用</strong>は企業会計における概念で、売上原価や販売費・一般管理費など、会計上の利益を計算する際に収益から差し引く項目です。一方、<strong>損金</strong>は法人税法上の概念で、法人税の課税所得を計算する際に益金から差し引く金額です。
+</p>
+<p>
+  　法人税の所得金額は、基本的に「益金の額－損金の額」で計算します。会計上の収益・費用と税務上の益金・損金は重なる部分が多いものの、必ずしも一致しません。会計上は費用に計上していても、税法上の要件を満たさなければ損金に算入できない場合があります。また、会計と税務で損金算入の時期が異なることもあります。
+</p>
+<p>
+  　このため、法人税の申告では、会計上の税引前当期純利益を基礎として、損金に算入されない費用などを加算し、益金に算入されない収益や税務上損金となる金額などを減算する「申告調整」を行い、課税所得を計算します。
+</p>
+<h2>
+  欠損金とは
+</h2>
+<p>
+  　欠損金とは、法人税の所得計算において、益金の額より損金の額が大きくなった場合の差額、つまり税務上の赤字です。会計上の当期純損失と同じとは限りません。費用と損金、収益と益金が一致しない場合があるためです。
+</p>
+<p>
+  　青色申告書を提出した事業年度に生じた欠損金は、一定の要件の下で、原則としてその事業年度開始日前10年以内に開始した事業年度の欠損金まで繰り越し、後の事業年度の所得金額から控除できます。欠損金が生じた事業年度に青色申告書で確定申告を行い、その後も連続して確定申告書を提出すること、帳簿書類を保存することなどが必要です。
+</p>
+<p>
+  　例えば、繰越欠損金が150万円あり、当期の繰越控除前の所得金額が100万円の場合、控除限度額などの要件を満たせば100万円を損金に算入し、当期の所得金額を0円にできます。控除しきれない50万円は、繰越期間内であれば翌期以後に繰り越します。なお、控除できる額には法人の規模などに応じた限度があります。
+</p>
+<h2>
+  法人税の確定申告期限
+</h2>
+<p>
+  　法人は、原則として<strong>各事業年度終了の日の翌日から2か月以内</strong>に、確定した決算に基づく法人税の確定申告書を、納税地の所轄税務署長に提出しなければなりません。例えば、3月31日決算の法人であれば、原則として5月31日が提出期限です。納付すべき法人税がある場合は、原則として申告期限までに納付します。
+</p>
+<p>
+  　欠損金が生じて納付すべき法人税額がない場合でも、法人税の確定申告書の提出は必要です。なお、定款の定めなど一定の要件を満たし、申請・承認を受けた場合には、申告期限が延長されることがあります。
+</p>
+<h2>
+  個人事業主と法人の違い
+</h2>
+<table class="compare-table">
+  <thead>
+    <tr>
+      <th>
+        項目
+      </th>
+      <th>
+        個人事業主（所得税）
+      </th>
+      <th>
+        法人（法人税）
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        赤字の呼び方
+      </td>
+      <td>
+        純損失
+      </td>
+      <td>
+        欠損金
+      </td>
+    </tr>
+    <tr>
+      <td>
+        青色申告の主な繰越し
+      </td>
+      <td>
+        純損失を原則3年間繰越し
+      </td>
+      <td>
+        欠損金を原則10年間繰越し
+      </td>
+    </tr>
+    <tr>
+      <td>
+        所得・課税所得の計算
+      </td>
+      <td>
+        総収入金額－必要経費など
+      </td>
+      <td>
+        益金－損金
+      </td>
+    </tr>
+    <tr>
+      <td>
+        確定申告期限
+      </td>
+      <td>
+        原則、翌年3月15日
+      </td>
+      <td>
+        原則、事業年度終了日の翌日から2か月以内
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div class="data-note">
+  個人事業主の青色申告で使う「純損失」と、法人税の「欠損金」は別の制度です。また、法人税の申告期限は個人の所得税の確定申告期限とは異なります。用語と期限を混同しないようにしましょう。
+</div>
+</section>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>06</span>
+</footer>
+</article>
+<article class="page">
+  <header class="page-header">
+    <h1>
+      参考資料
+    </h1>
+  </header>
+  <section class="article-section">
+    <h2>
+      参考資料
+    </h2>
+    <ul class="source-list">
+      <li>
+        国税庁「No.2070 青色申告制度」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm" target="_blank" rel="noopener">青色申告制度</a>
+    </li>
+    <li>
+      国税庁「No.2072 青色申告特別控除」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2072.htm" target="_blank" rel="noopener">青色申告特別控除</a>
+  </li>
+  <li>
+    国税庁「No.2075 青色事業専従者給与と事業専従者控除」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2075.htm" target="_blank" rel="noopener">専従者給与・控除</a>
+</li>
+<li>
+  国税庁「令和9年分の確定申告から適用 青色申告特別控除の適用判定フローチャート」<br><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026011-122.pdf" target="_blank" rel="noopener">令和9年分の判定フローチャート（PDF）</a>
+</li>
+<li>
+  財務省「令和8年度税制改正の大綱」<br><a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/08taikou_01.htm" target="_blank" rel="noopener">税制改正の大綱</a>
+</li>
+<li>
+  国税庁「No.5762 青色申告書を提出した事業年度の欠損金の繰越控除」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5762.htm" target="_blank" rel="noopener">法人の欠損金の繰越控除</a>
+</li>
+<li>
+  国税庁「令和8年版 法人税のあらまし」<br><a href="https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/01.pdf" target="_blank" rel="noopener">法人税の確定申告・提出期限</a>
+</li>
 </ul>
-<p>　ただし、実際の控除額は上記の上限額と、専従者控除前の事業所得等を「専従者の数＋1」で割った金額のうち、低い方です。</p>
-<h2>両者の違い</h2>
-<table class="compare-table">
-<thead><tr><th>項目</th><th>青色申告</th><th>白色申告</th></tr></thead>
-<tbody>
-<tr><td>取扱い</td><td>実際に支払った給与を必要経費に算入</td><td>定められた額を事業専従者控除として算入</td></tr>
-<tr><td>金額</td><td>労務の対価として相当な範囲</td><td>配偶者86万円、その他50万円が上限</td></tr>
-<tr><td>届出</td><td>事前の届出が必要</td><td>確定申告書に必要事項を記載</td></tr>
-<tr><td>従事期間</td><td>原則として従事可能期間の2分の1超</td><td>その年を通じて6か月超</td></tr>
-</tbody>
-</table>
-<div class="data-note">青色事業専従者や白色事業専従者として給与・控除の対象になった親族は、原則として事業主の同一生計配偶者や扶養親族にはなれません。</div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
-</article>
-
-<article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">05</span>令和9年分からの制度改正</h1>
-<p class="lead">青色申告特別控除は最大75万円へ。電子申告が重要に</p>
-</header>
-<section class="article-section">
-<h2>令和8年分までと令和9年分以後</h2>
-<p>　令和8年度税制改正により、令和9年分（2027年分）の所得税から青色申告特別控除の要件と控除額が見直されます。令和8年分（2026年分）の申告までは従来の制度です。</p>
-<table class="compare-table">
-<thead><tr><th>控除額</th><th>令和8年分まで</th><th>令和9年分以後</th></tr></thead>
-<tbody>
-<tr><td>最高75万円</td><td>なし</td><td>複式簿記・期限内e-Taxに加え、優良な電子帳簿またはデジタルシームレス保存など所定の要件を満たす</td></tr>
-<tr><td>最高65万円</td><td>複式簿記・期限内申告に加え、e-Taxまたは一定の電子帳簿保存</td><td>複式簿記・期限内e-Tax</td></tr>
-<tr><td>最高55万円</td><td>複式簿記・期限内申告（紙提出も可）</td><td>原則としてこの区分は廃止</td></tr>
-<tr><td>最高10万円</td><td>55万円・65万円の要件に該当しない青色申告者</td><td>簡易な記帳など。適用対象に収入金額等の条件が加わる</td></tr>
-</tbody>
-</table>
-<h2>特に注意したい変更</h2>
-<p>　令和8年分までは、複式簿記で記帳し、期限内に紙で申告した場合でも、最高55万円の控除を受けられました。しかし令和9年分以後は、複式簿記による控除を受けるために電子申告が必要となり、紙で申告を続ける場合は、原則として最高10万円の区分になります。</p>
-<p>　また、最高75万円の控除を受けるには、期限内のe-Taxに加え、優良な電子帳簿保存または請求書データ等との自動連携を含むデジタルシームレス保存など、追加要件を満たす必要があります。</p>
-<h2>10万円控除にも条件が加わる</h2>
-<p>　令和9年分以後は、簡易な記帳による10万円控除についても、事業所得・不動産所得に係る前々年の収入金額が1,000万円以下であることなど、対象を限定する条件が設けられます。すべての青色申告者が、記帳方法を簡易にするだけで10万円控除を受けられるわけではありません。</p>
-<div class="data-note"><strong>適用時期に注意：</strong>令和9年分の所得に対する確定申告は、令和10年（2028年）に行います。令和8年分の確定申告（2027年に行う申告）に、令和9年分からの新制度を適用するわけではありません。</div>
-<h2>まとめ</h2>
-<p>　白色申告と青色申告の違いは、単に申告書の色や手続きの簡単さではありません。青色申告は記帳や申請などの要件を満たすことで、所得控除、家族への給与の必要経費算入、赤字の繰越しなどの特典を受けられる制度です。令和9年分からは電子申告と電子帳簿保存の重要性がさらに高まります。</p>
-</section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
-</article>
-
-<article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">06</span>法人の青色申告・白色申告</h1>
-<p class="lead">法人税では「費用」と「損金」を区別し、欠損金の繰越控除や申告期限を理解する</p>
-</header>
-<section class="article-section">
-<div class="data-note"><strong>ここからは法人の制度：</strong>第1章から第5章までは、個人事業主の所得税における白色申告・青色申告を説明しています。この章では、株式会社などの法人に対する法人税の制度を扱います。同じ「青色申告」「白色申告」という言葉を使いますが、個人と法人では所得計算や申告手続きが異なります。</div>
-<h2>法人にも青色申告と白色申告がある</h2>
-<p>　法人税にも青色申告と白色申告があります。法人が青色申告を行うには、原則として所定の期限までに青色申告の承認申請書を提出し、税務署長の承認を受ける必要があります。青色申告には、帳簿書類の備付け・記録・保存などが求められます。</p>
-<p>　法人の青色申告で重要な特典の一つが、欠損金の繰越控除です。個人事業主の「純損失の繰越控除」と似ていますが、法人税では「欠損金」という用語を用い、繰越期間や適用要件も異なります。</p>
-<h2>費用と損金の違い</h2>
-<p>　<strong>費用</strong>は企業会計における概念で、売上原価や販売費・一般管理費など、会計上の利益を計算する際に収益から差し引く項目です。一方、<strong>損金</strong>は法人税法上の概念で、法人税の課税所得を計算する際に益金から差し引く金額です。</p>
-<p>　法人税の所得金額は、基本的に「益金の額－損金の額」で計算します。会計上の収益・費用と税務上の益金・損金は重なる部分が多いものの、必ずしも一致しません。会計上は費用に計上していても、税法上の要件を満たさなければ損金に算入できない場合があります。また、会計と税務で損金算入の時期が異なることもあります。</p>
-<p>　このため、法人税の申告では、会計上の税引前当期純利益を基礎として、損金に算入されない費用などを加算し、益金に算入されない収益や税務上損金となる金額などを減算する「申告調整」を行い、課税所得を計算します。</p>
-<h2>欠損金とは</h2>
-<p>　欠損金とは、法人税の所得計算において、益金の額より損金の額が大きくなった場合の差額、つまり税務上の赤字です。会計上の当期純損失と同じとは限りません。費用と損金、収益と益金が一致しない場合があるためです。</p>
-<p>　青色申告書を提出した事業年度に生じた欠損金は、一定の要件の下で、原則としてその事業年度開始日前10年以内に開始した事業年度の欠損金まで繰り越し、後の事業年度の所得金額から控除できます。欠損金が生じた事業年度に青色申告書で確定申告を行い、その後も連続して確定申告書を提出すること、帳簿書類を保存することなどが必要です。</p>
-<p>　例えば、繰越欠損金が150万円あり、当期の繰越控除前の所得金額が100万円の場合、控除限度額などの要件を満たせば100万円を損金に算入し、当期の所得金額を0円にできます。控除しきれない50万円は、繰越期間内であれば翌期以後に繰り越します。なお、控除できる額には法人の規模などに応じた限度があります。</p>
-<h2>法人税の確定申告期限</h2>
-<p>　法人は、原則として<strong>各事業年度終了の日の翌日から2か月以内</strong>に、確定した決算に基づく法人税の確定申告書を、納税地の所轄税務署長に提出しなければなりません。例えば、3月31日決算の法人であれば、原則として5月31日が提出期限です。納付すべき法人税がある場合は、原則として申告期限までに納付します。</p>
-<p>　欠損金が生じて納付すべき法人税額がない場合でも、法人税の確定申告書の提出は必要です。なお、定款の定めなど一定の要件を満たし、申請・承認を受けた場合には、申告期限が延長されることがあります。</p>
-<h2>個人事業主と法人の違い</h2>
-<table class="compare-table">
-<thead><tr><th>項目</th><th>個人事業主（所得税）</th><th>法人（法人税）</th></tr></thead>
-<tbody>
-<tr><td>赤字の呼び方</td><td>純損失</td><td>欠損金</td></tr>
-<tr><td>青色申告の主な繰越し</td><td>純損失を原則3年間繰越し</td><td>欠損金を原則10年間繰越し</td></tr>
-<tr><td>所得・課税所得の計算</td><td>総収入金額－必要経費など</td><td>益金－損金</td></tr>
-<tr><td>確定申告期限</td><td>原則、翌年3月15日</td><td>原則、事業年度終了日の翌日から2か月以内</td></tr>
-</tbody>
-</table>
-<div class="data-note">個人事業主の青色申告で使う「純損失」と、法人税の「欠損金」は別の制度です。また、法人税の申告期限は個人の所得税の確定申告期限とは異なります。用語と期限を混同しないようにしましょう。</div>
-</section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
-</article>
-
-
-<article class="page">
-<header class="page-header">
-<h1>参考資料</h1>
-</header>
-<section class="article-section">
-<h2>参考資料</h2>
-<ul class="source-list">
-<li>国税庁「No.2070 青色申告制度」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm" target="_blank" rel="noopener">青色申告制度</a></li>
-<li>国税庁「No.2072 青色申告特別控除」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2072.htm" target="_blank" rel="noopener">青色申告特別控除</a></li>
-<li>国税庁「No.2075 青色事業専従者給与と事業専従者控除」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2075.htm" target="_blank" rel="noopener">専従者給与・控除</a></li>
-<li>国税庁「令和9年分の確定申告から適用 青色申告特別控除の適用判定フローチャート」<br><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026011-122.pdf" target="_blank" rel="noopener">令和9年分の判定フローチャート（PDF）</a></li>
-<li>財務省「令和8年度税制改正の大綱」<br><a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/08taikou_01.htm" target="_blank" rel="noopener">税制改正の大綱</a></li>
-<li>国税庁「No.5762 青色申告書を提出した事業年度の欠損金の繰越控除」<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5762.htm" target="_blank" rel="noopener">法人の欠損金の繰越控除</a></li>
-<li>国税庁「令和8年版 法人税のあらまし」<br><a href="https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/01.pdf" target="_blank" rel="noopener">法人税の確定申告・提出期限</a></li>
-</ul>
-
-</section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>07</span>
+</footer>
 </article>
 </main>
 </body>

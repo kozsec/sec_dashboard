@@ -1,469 +1,792 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>在庫管理と発注方式 | Business Post</title>
-<link rel="stylesheet" href="../../css/post.css">
-<link rel="stylesheet" href="../../css/style.css">
-
-<link rel="stylesheet" href="../../css/chart.css">
-<style>
-.inventory-visual-page .inventory-visual-intro {
-    margin: 0 0 5mm;
-    color: #657180;
-    font-size: 10pt;
-}
-.inventory-visual-page .koz-chart {
-    height: 285px;
-    margin: 4mm 0 2mm;
-    border-color: #d7dee6;
-    box-shadow: 0 8px 24px rgb(23 32 51 / 6%);
-}
-.inventory-visual-page .koz-chart--compact {
-    height: 225px;
-}
-.inventory-visual-page .chart-caption {
-    margin: 2mm 1mm 5mm;
-    color: #657180;
-    font-size: 8.5pt;
-    line-height: 1.7;
-}
-.inventory-visual-page .visual-callout {
-    margin-top: 5mm;
-    padding: 4mm 5mm;
-    border-left: 4px solid #48e0dc;
-    border-radius: 0 8px 8px 0;
-    background: #f2f6f9;
-}
-.inventory-visual-page .visual-callout strong {
-    color: #244d70;
-}
-.bin-diagram {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 12px;
-    margin: 5mm 0 2mm;
-    padding: 5mm;
-    border: 1px solid #d7dee6;
-    border-radius: 12px;
-    background: #fff;
-}
-.bin-box {
-    min-height: 112px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-    padding: 12px 8px;
-    border: 2px solid #2563eb;
-    border-radius: 10px;
-    background: #f5f8ff;
-    text-align: center;
-}
-.bin-box.bin-empty {
-    border-color: #48bfc0;
-    background: #f0fbfb;
-}
-.bin-box strong {
-    color: #172033;
-    font-size: 12pt;
-}
-.bin-box span {
-    color: #657180;
-    font-size: 9pt;
-}
-.bin-arrow {
-    color: #2563eb;
-    font-size: 20pt;
-    font-weight: 700;
-}
-@media (max-width: 600px) {
-    .inventory-visual-page .koz-chart { height: 260px; }
-    .inventory-visual-page .koz-chart--compact { height: 210px; }
-    .bin-diagram { gap: 6px; padding: 8px; }
-    .bin-box { min-height: 100px; padding: 8px 4px; }
-    .bin-box strong { font-size: 10pt; }
-    .bin-box span { font-size: 8pt; }
-    .bin-arrow { font-size: 16pt; }
-}
-@media print {
-    .inventory-visual-page .koz-chart,
-    .bin-diagram,
-    .visual-callout { break-inside: avoid; }
-}
-</style>
+  <head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>在庫管理と発注方式 | Business Post</title><link rel="stylesheet" href="../../css/post.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/chart.css">
+  <style>
+     .inventory-visual-page .inventory-visual-intro { margin: 0 0 5mm; color: #657180; font-size: 10pt; } .inventory-visual-page .koz-chart { height: 285px; margin: 4mm 0 2mm; border-color: #d7dee6; box-shadow: 0 8px 24px rgb(23 32 51 / 6%); } .inventory-visual-page .koz-chart--compact { height: 225px; } .inventory-visual-page .chart-caption { margin: 2mm 1mm 5mm; color: #657180; font-size: 8.5pt; line-height: 1.7; } .inventory-visual-page .visual-callout { margin-top: 5mm; padding: 4mm 5mm; border-left: 4px solid #48e0dc; border-radius: 0 8px 8px 0; background: #f2f6f9; } .inventory-visual-page .visual-callout strong { color: #244d70; } .bin-diagram { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin: 5mm 0 2mm; padding: 5mm; border: 1px solid #d7dee6; border-radius: 12px; background: #fff; } .bin-box { min-height: 112px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; padding: 12px 8px; border: 2px solid #2563eb; border-radius: 10px; background: #f5f8ff; text-align: center; } .bin-box.bin-empty { border-color: #48bfc0; background: #f0fbfb; } .bin-box strong { color: #172033; font-size: 12pt; } .bin-box span { color: #657180; font-size: 9pt; } .bin-arrow { color: #2563eb; font-size: 20pt; font-weight: 700; } @media (max-width: 600px) { .inventory-visual-page .koz-chart { height: 260px; } .inventory-visual-page .koz-chart--compact { height: 210px; } .bin-diagram { gap: 6px; padding: 8px; } .bin-box { min-height: 100px; padding: 8px 4px; } .bin-box strong { font-size: 10pt; } .bin-box span { font-size: 8pt; } .bin-arrow { font-size: 16pt; } } @media print { .inventory-visual-page .koz-chart, .bin-diagram, .visual-callout { break-inside: avoid; } }
+  </style>
 </head>
 <body>
-<main class="book">
-<article class="page cover-page">
-<header class="cover-header">
-<p class="cover-label">BUSINESS POST</p>
-<div class="cover-line"></div>
-<h1>在庫管理と発注方式</h1>
-<p class="cover-title">発注点・補充点・安全在庫の関係</p>
-<p class="cover-description">有効在庫の考え方から、ダブルビン方式・発注点補充点方式までを整理する</p>
-<div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span></div>
-</header>
+  <main class="book">
+    <article class="page cover-page">
+      <header class="cover-header">
+        <p class="cover-label">
+          BUSINESS POST
+        </p>
+        <div class="cover-line">
+        </div>
+        <h1>
+          在庫管理と発注方式
+        </h1>
+        <p class="cover-title">
+          発注点・補充点・安全在庫の関係
+        </p>
+        <p class="cover-description">
+          有効在庫の考え方から、ダブルビン方式・発注点補充点方式までを整理する
+        </p>
+        <div class="cover-bottom">
+          <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/28</span>
+    </div>
+  </header>
 </article>
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">01</span>在庫管理と発注の基本</h1>
-<p class="lead">欠品を防ぎながら、過剰な在庫を持たないように補充する</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">01</span>在庫管理と発注の基本
+  </h1>
+  <p class="lead">
+    欠品を防ぎながら、過剰な在庫を持たないように補充する
+  </p>
 </header>
 <section class="article-section">
-<h2>在庫を持つ理由と管理の目的</h2>
-<p>　在庫は、需要が発生したときに商品や部品をすぐに供給できるようにするために保有します。一方、在庫を持ちすぎると、保管スペースや保管費用が必要になり、資金も在庫に拘束されます。反対に在庫が少なすぎると、注文や生産に間に合わず、販売機会の損失や生産停止につながります。</p>
-<p>　在庫管理では、需要量と調達にかかる時間を踏まえ、いつ、どれだけ発注するかを決めます。発注方式を理解するには、「発注のタイミングを決める基準」と「発注後に目指す在庫量」を区別することが重要です。</p>
-<h2>調達期間（リードタイム）</h2>
-<p>　調達期間とは、発注してから商品や材料が入荷するまでに必要な期間です。発注先での処理、製造、輸送、受入検査などが含まれる場合があります。調達期間中にも在庫は消費されるため、発注は在庫がゼロになってからでは遅く、入荷までの需要を見込んで行う必要があります。</p>
-<h2>在庫管理で区別する数量</h2>
-<ul>
-<li><strong>手持ち在庫：</strong>現在、倉庫や店舗などに実際に保管されている数量。</li>
-<li><strong>発注残：</strong>発注済みで、まだ入荷していない数量。</li>
-<li><strong>引当量：</strong>受注や生産指示などにより、特定の用途に使用することが決まっている数量。</li>
-<li><strong>有効在庫：</strong>手持ち在庫に発注残を加え、引当量を差し引いた、今後利用可能と見込まれる数量。</li>
+  <h2>
+    在庫を持つ理由と管理の目的
+  </h2>
+  <p>
+    　在庫は、需要が発生したときに商品や部品をすぐに供給できるようにするために保有します。一方、在庫を持ちすぎると、保管スペースや保管費用が必要になり、資金も在庫に拘束されます。反対に在庫が少なすぎると、注文や生産に間に合わず、販売機会の損失や生産停止につながります。
+  </p>
+  <p>
+    　在庫管理では、需要量と調達にかかる時間を踏まえ、いつ、どれだけ発注するかを決めます。発注方式を理解するには、「発注のタイミングを決める基準」と「発注後に目指す在庫量」を区別することが重要です。
+  </p>
+  <h2>
+    調達期間（リードタイム）
+  </h2>
+  <p>
+    　調達期間とは、発注してから商品や材料が入荷するまでに必要な期間です。発注先での処理、製造、輸送、受入検査などが含まれる場合があります。調達期間中にも在庫は消費されるため、発注は在庫がゼロになってからでは遅く、入荷までの需要を見込んで行う必要があります。
+  </p>
+  <h2>
+    在庫管理で区別する数量
+  </h2>
+  <ul>
+    <li>
+      <strong>手持ち在庫：</strong>現在、倉庫や店舗などに実際に保管されている数量。
+  </li>
+  <li>
+    <strong>発注残：</strong>発注済みで、まだ入荷していない数量。
+</li>
+<li>
+  <strong>引当量：</strong>受注や生産指示などにより、特定の用途に使用することが決まっている数量。
+</li>
+<li>
+  <strong>有効在庫：</strong>手持ち在庫に発注残を加え、引当量を差し引いた、今後利用可能と見込まれる数量。
+</li>
 </ul>
-<p>　有効在庫は、倉庫に現物として存在する数量とは異なります。手持ち在庫が少なくても、発注済みの入荷予定があれば有効在庫は増えます。逆に、手持ち在庫が多くても、その大部分が受注分として引き当てられていれば、自由に使える数量は少なくなります。</p>
-<div class="note-box"><h3>有効在庫の計算例</h3><p>手持ち在庫が80個、発注残が50個、引当量が30個の場合、</p><p><strong>有効在庫＝80＋50－30＝100個</strong></p><p>倉庫にある現物は80個ですが、入荷予定と引当分を考慮すると、今後利用できる在庫量は100個と判断します。</p></div>
+<p>
+  　有効在庫は、倉庫に現物として存在する数量とは異なります。手持ち在庫が少なくても、発注済みの入荷予定があれば有効在庫は増えます。逆に、手持ち在庫が多くても、その大部分が受注分として引き当てられていれば、自由に使える数量は少なくなります。
+</p>
+<div class="note-box">
+  <h3>
+    有効在庫の計算例
+  </h3>
+  <p>
+    手持ち在庫が80個、発注残が50個、引当量が30個の場合、
+  </p>
+  <p>
+    <strong>有効在庫＝80＋50－30＝100個</strong>
+</p>
+<p>
+  倉庫にある現物は80個ですが、入荷予定と引当分を考慮すると、今後利用できる在庫量は100個と判断します。
+</p>
+</div>
 <aside class="note-box">
-<h3>ポイント</h3>
-<ul>
-<li>在庫管理の目的は、欠品防止と在庫保有コストの抑制の両立</li>
-<li>調達期間中にも需要・消費が発生する</li>
-<li>有効在庫は手持ち在庫だけでなく、発注残と引当量も考慮する</li>
-<li>発注方式では、発注のタイミングと発注量を区別する</li>
-</ul>
+  <h3>
+    ポイント
+  </h3>
+  <ul>
+    <li>
+      在庫管理の目的は、欠品防止と在庫保有コストの抑制の両立
+    </li>
+    <li>
+      調達期間中にも需要・消費が発生する
+    </li>
+    <li>
+      有効在庫は手持ち在庫だけでなく、発注残と引当量も考慮する
+    </li>
+    <li>
+      発注方式では、発注のタイミングと発注量を区別する
+    </li>
+  </ul>
 </aside>
 </section>
 <section class="conversation">
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">有効在庫は、今ある在庫だけでなく、入荷予定と使用予定も反映した数量です。</div></div></div>
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">倉庫に80個あるなら、80個を在庫として見れば十分では？</div></div></div>
-<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">発注済みの50個と、すでに引き当てた30個も考慮しないと、実際に使える数量を誤って判断します。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/movi_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        Movi
+      </p>
+      <div class="bubble">
+        有効在庫は、今ある在庫だけでなく、入荷予定と使用予定も反映した数量です。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/ceo_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        社長
+      </p>
+      <div class="bubble">
+        倉庫に80個あるなら、80個を在庫として見れば十分では？
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-right">
+    <div class="chat-content">
+      <p class="character-name">
+        社員
+      </p>
+      <div class="bubble">
+        発注済みの50個と、すでに引き当てた30個も考慮しないと、実際に使える数量を誤って判断します。
+      </div>
+    </div>
+    <div class="avatar">
+      <img src="../../asset/employee_face1.png" alt="">
+    </div>
+  </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>01</span>
+</footer>
 </article>
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">02</span>発注点と安全在庫</h1>
-<p class="lead">入荷までの需要を満たし、需要変動や納期遅延に備える</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">02</span>発注点と安全在庫
+  </h1>
+  <p class="lead">
+    入荷までの需要を満たし、需要変動や納期遅延に備える
+  </p>
 </header>
 <section class="article-section">
-<h2>発注点</h2>
-<p>　発注点とは、在庫がその水準まで減少したときに発注を行う基準となる在庫量です。発注してから入荷するまでの調達期間中に消費する数量を見込んで設定します。</p>
-<p><strong>発注点＝調達期間中の平均需要量＋安全在庫</strong></p>
-<p>　例えば、1日平均20個を使用し、調達期間が5日、安全在庫を30個とする場合、調達期間中の需要量は100個です。したがって、発注点は130個となります。有効在庫が130個まで減少したら発注します。</p>
-<h2>安全在庫</h2>
-<p>　安全在庫とは、需要の増加や調達期間の延長など、予測と実績のずれに備えて通常必要な在庫とは別に確保する予備の在庫です。需要が平均どおりに推移し、納期も予定どおりであれば、調達期間中の需要量を確保すれば足ります。しかし、需要が予想を上回ったり、納期が遅れたりすると、入荷前に在庫が尽きる可能性があります。</p>
-<p>　安全在庫を多く設定すれば欠品リスクを抑えやすくなりますが、保管費用や在庫資金が増加します。需要のばらつき、調達期間のばらつき、欠品した場合の影響などを踏まえて設定します。</p>
-<h2>発注点と安全在庫の関係</h2>
-<p>　安全在庫は発注点そのものではなく、発注点を構成する要素です。発注点は、調達期間中に通常消費する数量に安全在庫を加えた水準です。発注点に達した時点で発注することで、調達期間中の需要を満たしながら、安全在庫をできるだけ取り崩さずに入荷を迎えることを目指します。</p>
+  <h2>
+    発注点
+  </h2>
+  <p>
+    　発注点とは、在庫がその水準まで減少したときに発注を行う基準となる在庫量です。発注してから入荷するまでの調達期間中に消費する数量を見込んで設定します。
+  </p>
+  <p>
+    <strong>発注点＝調達期間中の平均需要量＋安全在庫</strong>
+</p>
+<p>
+  　例えば、1日平均20個を使用し、調達期間が5日、安全在庫を30個とする場合、調達期間中の需要量は100個です。したがって、発注点は130個となります。有効在庫が130個まで減少したら発注します。
+</p>
+<h2>
+  安全在庫
+</h2>
+<p>
+  　安全在庫とは、需要の増加や調達期間の延長など、予測と実績のずれに備えて通常必要な在庫とは別に確保する予備の在庫です。需要が平均どおりに推移し、納期も予定どおりであれば、調達期間中の需要量を確保すれば足ります。しかし、需要が予想を上回ったり、納期が遅れたりすると、入荷前に在庫が尽きる可能性があります。
+</p>
+<p>
+  　安全在庫を多く設定すれば欠品リスクを抑えやすくなりますが、保管費用や在庫資金が増加します。需要のばらつき、調達期間のばらつき、欠品した場合の影響などを踏まえて設定します。
+</p>
+<h2>
+  発注点と安全在庫の関係
+</h2>
+<p>
+  　安全在庫は発注点そのものではなく、発注点を構成する要素です。発注点は、調達期間中に通常消費する数量に安全在庫を加えた水準です。発注点に達した時点で発注することで、調達期間中の需要を満たしながら、安全在庫をできるだけ取り崩さずに入荷を迎えることを目指します。
+</p>
 <div class="note-box">
-<h3>計算例</h3>
-<ul>
-<li>1日平均需要量：20個</li>
-<li>調達期間：5日</li>
-<li>安全在庫：30個</li>
-<li>調達期間中の需要量：20個×5日＝100個</li>
-<li><strong>発注点：100個＋30個＝130個</strong></li>
+  <h3>
+    計算例
+  </h3>
+  <ul>
+    <li>
+      1日平均需要量：20個
+    </li>
+    <li>
+      調達期間：5日
+    </li>
+    <li>
+      安全在庫：30個
+    </li>
+    <li>
+      調達期間中の需要量：20個×5日＝100個
+    </li>
+    <li>
+      <strong>発注点：100個＋30個＝130個</strong>
+  </li>
 </ul>
 </div>
 <aside class="note-box">
-<h3>ポイント</h3>
-<ul>
-<li>発注点は発注を開始する在庫水準</li>
-<li>調達期間中の需要量に安全在庫を加えて求める</li>
-<li>安全在庫は需要変動や納期遅延に備える予備在庫</li>
-<li>安全在庫を増やすと欠品リスクは下がる一方、在庫コストは増える</li>
-</ul>
+  <h3>
+    ポイント
+  </h3>
+  <ul>
+    <li>
+      発注点は発注を開始する在庫水準
+    </li>
+    <li>
+      調達期間中の需要量に安全在庫を加えて求める
+    </li>
+    <li>
+      安全在庫は需要変動や納期遅延に備える予備在庫
+    </li>
+    <li>
+      安全在庫を増やすと欠品リスクは下がる一方、在庫コストは増える
+    </li>
+  </ul>
 </aside>
 </section>
 <section class="conversation">
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">発注点は、入荷までに使う分と、予測が外れた場合に備える分を合わせた数量です。</div></div></div>
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">安全在庫を十分に増やせば、欠品の心配はなくなりますね。</div></div></div>
-<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">欠品リスクは下がりますが、保管費用や資金負担が増えます。必要な水準を見極めることが大切です。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/movi_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        Movi
+      </p>
+      <div class="bubble">
+        発注点は、入荷までに使う分と、予測が外れた場合に備える分を合わせた数量です。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/ceo_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        社長
+      </p>
+      <div class="bubble">
+        安全在庫を十分に増やせば、欠品の心配はなくなりますね。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-right">
+    <div class="chat-content">
+      <p class="character-name">
+        社員
+      </p>
+      <div class="bubble">
+        欠品リスクは下がりますが、保管費用や資金負担が増えます。必要な水準を見極めることが大切です。
+      </div>
+    </div>
+    <div class="avatar">
+      <img src="../../asset/employee_face1.png" alt="">
+    </div>
+  </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>02</span>
+</footer>
 </article>
-
-
 <article class="page inventory-visual-page">
-<header class="page-header">
-<h1><span class="chapter-number">02</span>発注点と安全在庫をグラフで見る</h1>
-<p class="lead">在庫が発注点に達してから、商品が入荷するまでの動きを追う</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">02</span>発注点と安全在庫をグラフで見る
+  </h1>
+  <p class="lead">
+    在庫が発注点に達してから、商品が入荷するまでの動きを追う
+  </p>
 </header>
 <section class="article-section">
-<p class="inventory-visual-intro">1日平均20個を使用し、調達期間を5日、安全在庫を30個とした例です。発注点は「20個×5日＋30個＝130個」です。</p>
-<div class="koz-chart"><canvas id="inventoryReorderChart" role="img" aria-label="在庫量の推移と発注点、安全在庫を示す折れ線グラフ"></canvas></div>
-<p class="chart-caption">在庫が130個に達した時点で発注します。その後、調達期間中も1日20個ずつ消費し、入荷直前には安全在庫の30個になります。入荷によって在庫が回復します。</p>
+  <p class="inventory-visual-intro">
+    1日平均20個を使用し、調達期間を5日、安全在庫を30個とした例です。発注点は「20個×5日＋30個＝130個」です。
+  </p>
+  <div class="koz-chart">
+    <canvas id="inventoryReorderChart" role="img" aria-label="在庫量の推移と発注点、安全在庫を示す折れ線グラフ"></canvas>
+</div>
+<p class="chart-caption">
+  在庫が130個に達した時点で発注します。その後、調達期間中も1日20個ずつ消費し、入荷直前には安全在庫の30個になります。入荷によって在庫が回復します。
+</p>
 <div class="visual-callout">
-<strong>グラフの読み方</strong>
-<p>青い線が在庫量、シアンの破線が発注点130個、濃紺の破線が安全在庫30個です。発注点は発注の合図であり、安全在庫は調達期間中の需要変動などに備える予備です。</p>
+  <strong>グラフの読み方</strong>
+<p>
+  青い線が在庫量、シアンの破線が発注点130個、濃紺の破線が安全在庫30個です。発注点は発注の合図であり、安全在庫は調達期間中の需要変動などに備える予備です。
+</p>
 </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>03</span>
+</footer>
 </article>
-
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">03</span>発注点方式とダブルビン方式</h1>
-<p class="lead">在庫が基準まで減ったら、あらかじめ決めた数量を発注する</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">03</span>発注点方式とダブルビン方式
+  </h1>
+  <p class="lead">
+    在庫が基準まで減ったら、あらかじめ決めた数量を発注する
+  </p>
 </header>
 <section class="article-section">
-<h2>発注点方式（定量発注方式）</h2>
-<p>　発注点方式は、在庫があらかじめ定めた発注点まで減少したときに、一定量を発注する方式です。発注するタイミングは在庫の減り方によって変わりますが、1回当たりの発注量は原則として一定です。このため、定量発注方式とも呼ばれます。</p>
-<p>　発注点に達したかどうかを継続的に把握する必要がありますが、発注量を一定にできるため、発注業務や在庫管理を標準化しやすい特徴があります。需要が比較的安定し、在庫量を随時把握できる品目に適しています。</p>
-<h2>ダブルビン方式（二棚法）</h2>
-<p>　ダブルビン方式は、同じ品目の在庫を2つの容器や棚に分けて管理する簡便な方式です。通常は一方の容器から先に使用し、その容器が空になったら、もう一方の容器の在庫を使い始めると同時に、空になった容器の分を発注します。</p>
-<p>　使用を開始した二つ目の容器の在庫が、発注後の調達期間中に使用する在庫に相当します。したがって、二つ目の容器には、発注した品目が入荷するまでの需要を賄える数量を確保しておく必要があります。</p>
-<p>　ダブルビン方式では、容器が空になったことが発注の合図となるため、細かな在庫記録や常時の数量確認を簡略化できます。ネジ、ボルト、ナットなど、単価が安く、使用量が比較的安定した小物部品の管理に向いています。一方、需要が急増したり調達が遅れたりすると、二つ目の容器を使い切るおそれがあります。また、容器の容量設定が適切でないと、欠品や過剰在庫につながります。</p>
-<h2>発注点方式とダブルビン方式の関係</h2>
-<p>　ダブルビン方式は、発注点方式を現物の容器で簡便に運用する方法と捉えられます。二つ目の容器に切り替えるタイミングが発注点に相当し、発注量は空になった一つ目の容器の容量に相当します。発注点と発注量が同じ数量になる点が特徴です。</p>
-<aside class="note-box">
-<h3>ポイント</h3>
-<ul>
-<li>発注点方式は、発注点に達したら一定量を発注する</li>
-<li>発注間隔は消費量によって変化する</li>
-<li>ダブルビン方式は2つの容器を使い、片方が空になったら発注する</li>
-<li>ダブルビン方式は安価な小物部品など、簡便な管理に適する</li>
-</ul>
-</aside>
+  <h2>
+    発注点方式（定量発注方式）
+  </h2>
+  <p>
+    　発注点方式は、在庫があらかじめ定めた発注点まで減少したときに、一定量を発注する方式です。発注するタイミングは在庫の減り方によって変わりますが、1回当たりの発注量は原則として一定です。このため、定量発注方式とも呼ばれます。
+  </p>
+  <p>
+    　発注点に達したかどうかを継続的に把握する必要がありますが、発注量を一定にできるため、発注業務や在庫管理を標準化しやすい特徴があります。需要が比較的安定し、在庫量を随時把握できる品目に適しています。
+  </p>
+  <h2>
+    ダブルビン方式（二棚法）
+  </h2>
+  <p>
+    　ダブルビン方式は、同じ品目の在庫を2つの容器や棚に分けて管理する簡便な方式です。通常は一方の容器から先に使用し、その容器が空になったら、もう一方の容器の在庫を使い始めると同時に、空になった容器の分を発注します。
+  </p>
+  <p>
+    　使用を開始した二つ目の容器の在庫が、発注後の調達期間中に使用する在庫に相当します。したがって、二つ目の容器には、発注した品目が入荷するまでの需要を賄える数量を確保しておく必要があります。
+  </p>
+  <p>
+    　ダブルビン方式では、容器が空になったことが発注の合図となるため、細かな在庫記録や常時の数量確認を簡略化できます。ネジ、ボルト、ナットなど、単価が安く、使用量が比較的安定した小物部品の管理に向いています。一方、需要が急増したり調達が遅れたりすると、二つ目の容器を使い切るおそれがあります。また、容器の容量設定が適切でないと、欠品や過剰在庫につながります。
+  </p>
+  <h2>
+    発注点方式とダブルビン方式の関係
+  </h2>
+  <p>
+    　ダブルビン方式は、発注点方式を現物の容器で簡便に運用する方法と捉えられます。二つ目の容器に切り替えるタイミングが発注点に相当し、発注量は空になった一つ目の容器の容量に相当します。発注点と発注量が同じ数量になる点が特徴です。
+  </p>
+  <aside class="note-box">
+    <h3>
+      ポイント
+    </h3>
+    <ul>
+      <li>
+        発注点方式は、発注点に達したら一定量を発注する
+      </li>
+      <li>
+        発注間隔は消費量によって変化する
+      </li>
+      <li>
+        ダブルビン方式は2つの容器を使い、片方が空になったら発注する
+      </li>
+      <li>
+        ダブルビン方式は安価な小物部品など、簡便な管理に適する
+      </li>
+    </ul>
+  </aside>
 </section>
 <section class="conversation">
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">ダブルビン方式では、空になった容器が発注の合図になります。残った容器の在庫で入荷までつなぎます。</div></div></div>
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">容器を二つ用意すれば、どんな部品でも管理できそうですね。</div></div></div>
-<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">調達期間中に使い切らない容量が必要です。需要や納期が大きく変動する品目には向きません。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/movi_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        Movi
+      </p>
+      <div class="bubble">
+        ダブルビン方式では、空になった容器が発注の合図になります。残った容器の在庫で入荷までつなぎます。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/ceo_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        社長
+      </p>
+      <div class="bubble">
+        容器を二つ用意すれば、どんな部品でも管理できそうですね。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-right">
+    <div class="chat-content">
+      <p class="character-name">
+        社員
+      </p>
+      <div class="bubble">
+        調達期間中に使い切らない容量が必要です。需要や納期が大きく変動する品目には向きません。
+      </div>
+    </div>
+    <div class="avatar">
+      <img src="../../asset/employee_face1.png" alt="">
+    </div>
+  </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>04</span>
+</footer>
 </article>
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">04</span>補充点と発注点補充点方式</h1>
-<p class="lead">発注するタイミングと、発注後に戻す目標在庫量を分けて考える</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">04</span>補充点と発注点補充点方式
+  </h1>
+  <p class="lead">
+    発注するタイミングと、発注後に戻す目標在庫量を分けて考える
+  </p>
 </header>
 <section class="article-section">
-<h2>補充点</h2>
-<p>　補充点とは、発注によって在庫を回復させる目標水準です。発注点が「いつ発注するか」を決める基準であるのに対し、補充点は「発注後にどの水準まで在庫を戻すか」を決める基準です。最大在庫量に相当する水準として設定されます。</p>
-<h2>発注点補充点方式</h2>
-<p>　発注点補充点方式は、有効在庫があらかじめ定めた発注点まで減少したときに、補充点と有効在庫との差を発注する方式です。発注点を下回ったら一定量を発注する発注点方式とは異なり、発注量はその時点の有効在庫によって変わります。</p>
-<p><strong>発注量＝補充点－有効在庫</strong></p>
-<p>　例えば、発注点を100個、補充点を300個とし、有効在庫が100個になった時点で発注する場合、発注量は200個です。有効在庫が80個まで減ってから発注する場合は、補充点との差である220個を発注します。</p>
-<h2>発注点方式との違い</h2>
-<p>　両方式は、発注のタイミングを在庫水準で判断する点では共通しています。違いは発注量です。発注点方式は毎回一定量を発注するのに対し、発注点補充点方式は補充点まで戻すため、発注の都度、発注量が変わります。</p>
+  <h2>
+    補充点
+  </h2>
+  <p>
+    　補充点とは、発注によって在庫を回復させる目標水準です。発注点が「いつ発注するか」を決める基準であるのに対し、補充点は「発注後にどの水準まで在庫を戻すか」を決める基準です。最大在庫量に相当する水準として設定されます。
+  </p>
+  <h2>
+    発注点補充点方式
+  </h2>
+  <p>
+    　発注点補充点方式は、有効在庫があらかじめ定めた発注点まで減少したときに、補充点と有効在庫との差を発注する方式です。発注点を下回ったら一定量を発注する発注点方式とは異なり、発注量はその時点の有効在庫によって変わります。
+  </p>
+  <p>
+    <strong>発注量＝補充点－有効在庫</strong>
+</p>
+<p>
+  　例えば、発注点を100個、補充点を300個とし、有効在庫が100個になった時点で発注する場合、発注量は200個です。有効在庫が80個まで減ってから発注する場合は、補充点との差である220個を発注します。
+</p>
+<h2>
+  発注点方式との違い
+</h2>
+<p>
+  　両方式は、発注のタイミングを在庫水準で判断する点では共通しています。違いは発注量です。発注点方式は毎回一定量を発注するのに対し、発注点補充点方式は補充点まで戻すため、発注の都度、発注量が変わります。
+</p>
 <div class="note-box">
-<h3>比較例</h3>
-<ul>
-<li>発注点：100個</li>
-<li>補充点：300個</li>
-<li>発注時の有効在庫：80個</li>
-<li>発注点方式：あらかじめ決めた一定量を発注</li>
-<li>発注点補充点方式：300個－80個＝<strong>220個を発注</strong></li>
+  <h3>
+    比較例
+  </h3>
+  <ul>
+    <li>
+      発注点：100個
+    </li>
+    <li>
+      補充点：300個
+    </li>
+    <li>
+      発注時の有効在庫：80個
+    </li>
+    <li>
+      発注点方式：あらかじめ決めた一定量を発注
+    </li>
+    <li>
+      発注点補充点方式：300個－80個＝<strong>220個を発注</strong>
+  </li>
 </ul>
 </div>
 <aside class="note-box">
-<h3>ポイント</h3>
-<ul>
-<li>補充点は、発注後に在庫を回復させる目標水準</li>
-<li>発注点は発注のタイミング、補充点は発注後の目標在庫量</li>
-<li>発注点補充点方式は有効在庫が発注点に達したら発注する</li>
-<li>発注量は補充点と有効在庫との差であり、毎回変化する</li>
-</ul>
+  <h3>
+    ポイント
+  </h3>
+  <ul>
+    <li>
+      補充点は、発注後に在庫を回復させる目標水準
+    </li>
+    <li>
+      発注点は発注のタイミング、補充点は発注後の目標在庫量
+    </li>
+    <li>
+      発注点補充点方式は有効在庫が発注点に達したら発注する
+    </li>
+    <li>
+      発注量は補充点と有効在庫との差であり、毎回変化する
+    </li>
+  </ul>
 </aside>
 </section>
 <section class="conversation">
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">発注点は発注の合図、補充点は戻す先です。発注点補充点方式では、その差を発注します。</div></div></div>
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">発注点が100個なら、毎回100個を発注すればよいのですね。</div></div></div>
-<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">100個は発注する基準です。補充点が300個で有効在庫が80個なら、220個を発注します。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/movi_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        Movi
+      </p>
+      <div class="bubble">
+        発注点は発注の合図、補充点は戻す先です。発注点補充点方式では、その差を発注します。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/ceo_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        社長
+      </p>
+      <div class="bubble">
+        発注点が100個なら、毎回100個を発注すればよいのですね。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-right">
+    <div class="chat-content">
+      <p class="character-name">
+        社員
+      </p>
+      <div class="bubble">
+        100個は発注する基準です。補充点が300個で有効在庫が80個なら、220個を発注します。
+      </div>
+    </div>
+    <div class="avatar">
+      <img src="../../asset/employee_face1.png" alt="">
+    </div>
+  </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>05</span>
+</footer>
 </article>
-
-
 <article class="page inventory-visual-page">
-<header class="page-header">
-<h1><span class="chapter-number">04</span>補充点と発注方式を図で見る</h1>
-<p class="lead">発注点補充点方式の発注量と、ダブルビン方式の在庫の動き</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">04</span>補充点と発注方式を図で見る
+  </h1>
+  <p class="lead">
+    発注点補充点方式の発注量と、ダブルビン方式の在庫の動き
+  </p>
 </header>
 <section class="article-section">
-<h2>発注点補充点方式：補充点まで戻す</h2>
-<p class="inventory-visual-intro">発注点100個、補充点300個、有効在庫80個の場合、差分の220個を発注します。</p>
-<div class="koz-chart koz-chart--compact"><canvas id="inventoryReplenishmentChart" role="img" aria-label="発注時の有効在庫80個と発注量220個、入荷後の合計300個を示す棒グラフ"></canvas></div>
-<p class="chart-caption">発注時点では有効在庫80個です。発注した220個が入荷すると、合計300個となり補充点に達します。</p>
-<h2>ダブルビン方式：2つの容器で管理する</h2>
+  <h2>
+    発注点補充点方式：補充点まで戻す
+  </h2>
+  <p class="inventory-visual-intro">
+    発注点100個、補充点300個、有効在庫80個の場合、差分の220個を発注します。
+  </p>
+  <div class="koz-chart koz-chart--compact">
+    <canvas id="inventoryReplenishmentChart" role="img" aria-label="発注時の有効在庫80個と発注量220個、入荷後の合計300個を示す棒グラフ"></canvas>
+</div>
+<p class="chart-caption">
+  発注時点では有効在庫80個です。発注した220個が入荷すると、合計300個となり補充点に達します。
+</p>
+<h2>
+  ダブルビン方式：2つの容器で管理する
+</h2>
 <div class="bin-diagram" role="img" aria-label="一方の容器が空になって発注中となり、もう一方の容器の在庫を使用する図">
-<div class="bin-box bin-empty"><strong>容器 A</strong><span>空になったため発注中</span></div>
-<div class="bin-arrow">←</div>
-<div class="bin-box"><strong>容器 B</strong><span>使用中・入荷までの在庫</span></div>
+  <div class="bin-box bin-empty">
+    <strong>容器 A</strong><span>空になったため発注中</span>
 </div>
-<p class="chart-caption">容器Aが空になったら、その分を発注して容器Bを使い始めます。容器Bの在庫で調達期間中の需要を賄えるよう、容量を設定します。</p>
+<div class="bin-arrow">
+  ←
+</div>
+<div class="bin-box">
+  <strong>容器 B</strong><span>使用中・入荷までの在庫</span>
+</div>
+</div>
+<p class="chart-caption">
+  容器Aが空になったら、その分を発注して容器Bを使い始めます。容器Bの在庫で調達期間中の需要を賄えるよう、容量を設定します。
+</p>
 <div class="visual-callout">
-<strong>2つの方式の違い</strong>
-<p>発注点補充点方式は有効在庫の不足分を数量で計算します。ダブルビン方式は容器の切り替えを発注の合図にする、現物を使った簡便な管理方法です。</p>
+  <strong>2つの方式の違い</strong>
+<p>
+  発注点補充点方式は有効在庫の不足分を数量で計算します。ダブルビン方式は容器の切り替えを発注の合図にする、現物を使った簡便な管理方法です。
+</p>
 </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>06</span>
+</footer>
 </article>
-
-
 <article class="page">
-<header class="page-header">
-<h1><span class="chapter-number">05</span>発注方式の比較と使い分け</h1>
-<p class="lead">在庫の確認方法と発注量の決め方で方式を整理する</p>
+  <header class="page-header">
+    <h1>
+      <span class="chapter-number">05</span>発注方式の比較と使い分け
+  </h1>
+  <p class="lead">
+    在庫の確認方法と発注量の決め方で方式を整理する
+  </p>
 </header>
 <section class="article-section">
-<h2>方式ごとの違い</h2>
-<table>
-<thead><tr><th>方式</th><th>発注のタイミング</th><th>発注量</th></tr></thead>
-<tbody>
-<tr><td>発注点方式（定量発注方式）</td><td>有効在庫が発注点に達したとき</td><td>一定量</td></tr>
-<tr><td>ダブルビン方式</td><td>一方の容器が空になったとき</td><td>空になった容器と同じ容量</td></tr>
-<tr><td>発注点補充点方式</td><td>有効在庫が発注点に達したとき</td><td>補充点までの不足量</td></tr>
-</tbody>
-</table>
-<h2>方式を選ぶときの考え方</h2>
-<p>　発注点方式は、在庫を継続的に把握でき、一定量ずつ発注する運用が適する品目に向いています。ダブルビン方式は、安価な小物部品など、個々の在庫を細かく記録する手間を抑えたい場合に適しています。発注点補充点方式は、発注時点の有効在庫に応じて補充量を調整し、目標水準まで在庫を戻したい場合に用います。</p>
-<p>　どの方式でも、発注点や補充点、容器の容量を一度決めたら終わりではありません。需要の変化、調達先の納期、欠品時の影響、保管スペースなどを確認し、実績に応じて見直す必要があります。</p>
-<h2>混同しやすい用語の整理</h2>
-<ul>
-<li><strong>有効在庫：</strong>手持ち在庫＋発注残－引当量。今後利用可能と見込まれる数量。</li>
-<li><strong>安全在庫：</strong>需要変動や納期遅延に備える予備在庫。</li>
-<li><strong>発注点：</strong>発注を開始する基準となる在庫水準。</li>
-<li><strong>補充点：</strong>発注によって在庫を回復させる目標水準。</li>
-<li><strong>発注点方式：</strong>発注点に達したら、一定量を発注する方式。</li>
-<li><strong>発注点補充点方式：</strong>発注点に達したら、補充点と有効在庫との差を発注する方式。</li>
-<li><strong>ダブルビン方式：</strong>2つの容器を使い、一方が空になったら他方を使いながら空の容器分を発注する方式。</li>
+  <h2>
+    方式ごとの違い
+  </h2>
+  <table>
+    <thead>
+      <tr>
+        <th>
+          方式
+        </th>
+        <th>
+          発注のタイミング
+        </th>
+        <th>
+          発注量
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          発注点方式（定量発注方式）
+        </td>
+        <td>
+          有効在庫が発注点に達したとき
+        </td>
+        <td>
+          一定量
+        </td>
+      </tr>
+      <tr>
+        <td>
+          ダブルビン方式
+        </td>
+        <td>
+          一方の容器が空になったとき
+        </td>
+        <td>
+          空になった容器と同じ容量
+        </td>
+      </tr>
+      <tr>
+        <td>
+          発注点補充点方式
+        </td>
+        <td>
+          有効在庫が発注点に達したとき
+        </td>
+        <td>
+          補充点までの不足量
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>
+    方式を選ぶときの考え方
+  </h2>
+  <p>
+    　発注点方式は、在庫を継続的に把握でき、一定量ずつ発注する運用が適する品目に向いています。ダブルビン方式は、安価な小物部品など、個々の在庫を細かく記録する手間を抑えたい場合に適しています。発注点補充点方式は、発注時点の有効在庫に応じて補充量を調整し、目標水準まで在庫を戻したい場合に用います。
+  </p>
+  <p>
+    　どの方式でも、発注点や補充点、容器の容量を一度決めたら終わりではありません。需要の変化、調達先の納期、欠品時の影響、保管スペースなどを確認し、実績に応じて見直す必要があります。
+  </p>
+  <h2>
+    混同しやすい用語の整理
+  </h2>
+  <ul>
+    <li>
+      <strong>有効在庫：</strong>手持ち在庫＋発注残－引当量。今後利用可能と見込まれる数量。
+  </li>
+  <li>
+    <strong>安全在庫：</strong>需要変動や納期遅延に備える予備在庫。
+</li>
+<li>
+  <strong>発注点：</strong>発注を開始する基準となる在庫水準。
+</li>
+<li>
+  <strong>補充点：</strong>発注によって在庫を回復させる目標水準。
+</li>
+<li>
+  <strong>発注点方式：</strong>発注点に達したら、一定量を発注する方式。
+</li>
+<li>
+  <strong>発注点補充点方式：</strong>発注点に達したら、補充点と有効在庫との差を発注する方式。
+</li>
+<li>
+  <strong>ダブルビン方式：</strong>2つの容器を使い、一方が空になったら他方を使いながら空の容器分を発注する方式。
+</li>
 </ul>
 </section>
 <section class="conversation">
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div><div class="chat-content"><p class="character-name">Movi</p><div class="bubble">方式の違いは、いつ発注するか、発注後にどこまで戻すか、何個発注するかで整理できます。</div></div></div>
-<div class="chat-row chat-left"><div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div><div class="chat-content"><p class="character-name">社長</p><div class="bubble">発注点と補充点を混同していたようだ。これで発注書の数字も間違えずに済みそうだね。</div></div></div>
-<div class="chat-row chat-right"><div class="chat-content"><p class="character-name">社員</p><div class="bubble">発注点は「いつ」、補充点は「どこまで」です。この2つを区別すれば整理できます。</div></div><div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div></div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/movi_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        Movi
+      </p>
+      <div class="bubble">
+        方式の違いは、いつ発注するか、発注後にどこまで戻すか、何個発注するかで整理できます。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-left">
+    <div class="avatar">
+      <img src="../../asset/ceo_face1.png" alt="">
+    </div>
+    <div class="chat-content">
+      <p class="character-name">
+        社長
+      </p>
+      <div class="bubble">
+        発注点と補充点を混同していたようだ。これで発注書の数字も間違えずに済みそうだね。
+      </div>
+    </div>
+  </div>
+  <div class="chat-row chat-right">
+    <div class="chat-content">
+      <p class="character-name">
+        社員
+      </p>
+      <div class="bubble">
+        発注点は「いつ」、補充点は「どこまで」です。この2つを区別すれば整理できます。
+      </div>
+    </div>
+    <div class="avatar">
+      <img src="../../asset/employee_face1.png" alt="">
+    </div>
+  </div>
 </section>
-<footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>07</span></footer>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>07</span>
+</footer>
 </article>
-
-<article class="page"><header class="page-header"><h1>参考資料</h1></header><section class="article-section"><h2>参考資料</h2>
-<ul>
-<li><a href="https://kikakurui.com/z8/Z8141-2001-01.html" target="_blank" rel="noopener">JIS Z 8141「生産管理用語」</a></li>
-<li><a href="https://www.tetras.uitec.jeed.go.jp/files/kankoubutu/i-016-08.pdf" target="_blank" rel="noopener">職業能力開発総合大学校「生産管理」関連資料（定量発注方式・ダブルビン法）</a></li>
-<li><a href="https://waseda-pub.co.jp/n/nb55747bcf8f4" target="_blank" rel="noopener">早稲田出版「特訓1次過去問題集・商品補充と物流」</a></li>
-<li><a href="https://www.uchida.co.jp/system/report/inventory_management_ordering_operations.html" target="_blank" rel="noopener">内田洋行「在庫管理における発注業務」</a></li>
+<article class="page">
+  <header class="page-header">
+    <h1>
+      参考資料
+    </h1>
+  </header>
+  <section class="article-section">
+    <h2>
+      参考資料
+    </h2>
+    <ul>
+      <li>
+        <a href="https://kikakurui.com/z8/Z8141-2001-01.html" target="_blank" rel="noopener">JIS Z 8141「生産管理用語」</a>
+    </li>
+    <li>
+      <a href="https://www.tetras.uitec.jeed.go.jp/files/kankoubutu/i-016-08.pdf" target="_blank" rel="noopener">職業能力開発総合大学校「生産管理」関連資料（定量発注方式・ダブルビン法）</a>
+  </li>
+  <li>
+    <a href="https://waseda-pub.co.jp/n/nb55747bcf8f4" target="_blank" rel="noopener">早稲田出版「特訓1次過去問題集・商品補充と物流」</a>
+</li>
+<li>
+  <a href="https://www.uchida.co.jp/system/report/inventory_management_ordering_operations.html" target="_blank" rel="noopener">内田洋行「在庫管理における発注業務」</a>
+</li>
 </ul>
-<p>　なお、発注方式の名称や分類は、教材・規格・実務で説明の粒度が異なる場合があります。本記事では、発注点方式（定量発注）と発注点補充点方式（s,S方式）を区別して説明しています。</p>
+<p>
+  　なお、発注方式の名称や分類は、教材・規格・実務で説明の粒度が異なる場合があります。本記事では、発注点方式（定量発注）と発注点補充点方式（s,S方式）を区別して説明しています。
+</p>
 <aside class="note-box">
-<h3>まとめ</h3>
-<ul>
-<li>有効在庫は手持ち在庫・発注残・引当量を反映した数量</li>
-<li>発注点は発注の合図、安全在庫は変動に備える予備</li>
-<li>補充点は在庫を戻す目標水準</li>
-<li>発注点方式は一定量、発注点補充点方式は不足量を発注</li>
-<li>ダブルビン方式は2つの容器を使った簡便な発注点管理</li>
-</ul>
+  <h3>
+    まとめ
+  </h3>
+  <ul>
+    <li>
+      有効在庫は手持ち在庫・発注残・引当量を反映した数量
+    </li>
+    <li>
+      発注点は発注の合図、安全在庫は変動に備える予備
+    </li>
+    <li>
+      補充点は在庫を戻す目標水準
+    </li>
+    <li>
+      発注点方式は一定量、発注点補充点方式は不足量を発注
+    </li>
+    <li>
+      ダブルビン方式は2つの容器を使った簡便な発注点管理
+    </li>
+  </ul>
 </aside>
-</section><footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>08</span></footer></article>
+</section>
+<footer class="page-footer">
+  <span>BUSINESS POST BY KOZ</span><span>08</span>
+</footer>
+</article>
 </main>
-<script src="../../js/menu.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-<script src="../../js/chart.js"></script>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const palette = window.KozChart.palette;
-
-    window.KozChart.create(document.getElementById("inventoryReorderChart"), {
-        type: "line",
-        data: {
-            labels: ["開始", "1日", "2日", "3日", "4日", "発注", "6日", "7日", "8日", "9日", "入荷直前", "入荷後"],
-            datasets: [
-                {
-                    label: "在庫量",
-                    data: [230, 210, 190, 170, 150, 130, 110, 90, 70, 50, 30, 230],
-                    borderColor: palette.blue,
-                    backgroundColor: "rgba(37, 99, 235, 0.10)",
-                    borderWidth: 3,
-                    pointRadius: 3,
-                    pointHoverRadius: 5,
-                    tension: 0.18,
-                    fill: true
-                },
-                {
-                    label: "発注点 130個",
-                    data: Array(12).fill(130),
-                    borderColor: palette.cyan,
-                    borderWidth: 2,
-                    borderDash: [7, 5],
-                    pointRadius: 0,
-                    fill: false
-                },
-                {
-                    label: "安全在庫 30個",
-                    data: Array(12).fill(30),
-                    borderColor: palette.navy,
-                    borderWidth: 1.5,
-                    borderDash: [3, 5],
-                    pointRadius: 0,
-                    fill: false
-                }
-            ]
-        },
-        options: {
-            scales: {
-                y: {
-                    min: 0,
-                    max: 260,
-                    ticks: { color: palette.muted, stepSize: 50 },
-                    grid: { color: palette.grid },
-                    title: { display: true, text: "在庫量（個）", color: palette.muted }
-                }
-            }
-        }
-    });
-
-    window.KozChart.create(document.getElementById("inventoryReplenishmentChart"), {
-        type: "bar",
-        data: {
-            labels: ["発注時", "入荷後"],
-            datasets: [
-                {
-                    label: "有効在庫",
-                    data: [80, 80],
-                    backgroundColor: palette.blue,
-                    borderRadius: 5
-                },
-                {
-                    label: "発注量（入荷分）",
-                    data: [0, 220],
-                    backgroundColor: palette.cyan,
-                    borderRadius: 5
-                }
-            ]
-        },
-        options: {
-            scales: {
-                x: {
-                    stacked: true,
-                    ticks: { color: palette.muted },
-                    grid: { display: false }
-                },
-                y: {
-                    stacked: true,
-                    beginAtZero: true,
-                    max: 350,
-                    ticks: { color: palette.muted, stepSize: 50 },
-                    grid: { color: palette.grid },
-                    title: { display: true, text: "数量（個）", color: palette.muted }
-                }
-            }
-        }
-    });
-});
+<script src="../../js/menu.js">
 </script>
-
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
+</script>
+<script src="../../js/chart.js">
+</script>
+<script>
+   document.addEventListener("DOMContentLoaded", function () { const palette = window.KozChart.palette;  window.KozChart.create(document.getElementById("inventoryReorderChart"), { type: "line", data: { labels: ["開始", "1日", "2日", "3日", "4日", "発注", "6日", "7日", "8日", "9日", "入荷直前", "入荷後"], datasets: [ { label: "在庫量", data: [230, 210, 190, 170, 150, 130, 110, 90, 70, 50, 30, 230], borderColor: palette.blue, backgroundColor: "rgba(37, 99, 235, 0.10)", borderWidth: 3, pointRadius: 3, pointHoverRadius: 5, tension: 0.18, fill: true }, { label: "発注点 130個", data: Array(12).fill(130), borderColor: palette.cyan, borderWidth: 2, borderDash: [7, 5], pointRadius: 0, fill: false }, { label: "安全在庫 30個", data: Array(12).fill(30), borderColor: palette.navy, borderWidth: 1.5, borderDash: [3, 5], pointRadius: 0, fill: false } ] }, options: { scales: { y: { min: 0, max: 260, ticks: { color: palette.muted, stepSize: 50 }, grid: { color: palette.grid }, title: { display: true, text: "在庫量（個）", color: palette.muted } } } } });  window.KozChart.create(document.getElementById("inventoryReplenishmentChart"), { type: "bar", data: { labels: ["発注時", "入荷後"], datasets: [ { label: "有効在庫", data: [80, 80], backgroundColor: palette.blue, borderRadius: 5 }, { label: "発注量（入荷分）", data: [0, 220], backgroundColor: palette.cyan, borderRadius: 5 } ] }, options: { scales: { x: { stacked: true, ticks: { color: palette.muted }, grid: { display: false } }, y: { stacked: true, beginAtZero: true, max: 350, ticks: { color: palette.muted, stepSize: 50 }, grid: { color: palette.grid }, title: { display: true, text: "数量（個）", color: palette.muted } } } } }); });
+</script>
 </body>
 </html>
