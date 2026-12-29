@@ -10,7 +10,7 @@
   },
   {
     "title": "個人情報の分類",
-    "description": "",
+    "description": "個人情報の定義(要配慮個人情報、個人情報データベース)、漏えい時の対応",
     "url": "./article/PII_define/index.html",
     "major_category": "Business",
     "middle_category": "法務",
@@ -28,7 +28,7 @@
   },
   {
     "title": "5S",
-    "description": "",
+    "description": "整理、整頓、清掃、清潔、躾",
     "url": "./article/5s/index.html",
     "major_category": "Business",
     "middle_category": "運営管理",
