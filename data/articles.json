@@ -478,6 +478,141 @@
   },
   {
     "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "情報漏えい",
+    "title": "「マイナポータル」不正アクセス、死角はどこにあったのか（2/2 ページ） - ITmedia NEWS",
+    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/2"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "tokyonewsmedia.com",
+    "identifier": "情報漏えい",
+    "title": "デジタル庁GSSで個人 情報 約6万件 漏えい か 政府基盤に外部アクセス - 東京報道新聞",
+    "url": "https://tokyonewsmedia.com/archives/32376"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "サイバー攻撃による 情報漏えい 今年は約9億件 去年の約18倍（TBS NEWS DIG）",
+    "url": "https://topics.smt.docomo.ne.jp/article/tbs/business/tbs-3189077"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "情報漏えい",
+    "title": "サイバー攻撃による 情報漏えい 今年は約9億件 去年の約18倍｜Infoseekニュース",
+    "url": "https://news.infoseek.co.jp/article/tbs_3189077/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "response.jp",
+    "identifier": "情報漏えい",
+    "title": "アステモ、採用候補者ら2477名の個人 情報 が 漏えい …委託先の管理システムに不正アクセス",
+    "url": "https://response.jp/article/2026/12/29/420862.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "三井住友海上火災 あいおいニッセイ同和 中途採用の候補者 情報漏えい の可能性 - 読売新聞",
+    "url": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00204/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "shinmai.co.jp",
+    "identifier": "情報漏えい",
+    "title": "MS＆AD、2万人分 情報漏えい 採用候補者の氏名や電話番号など - 信濃毎日新聞",
+    "url": "https://www.shinmai.co.jp/news/article/gfkn2026122901000718"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "中国当局、AI サイバー攻撃 で注意喚起 「企業が資金盗難被害」 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOGM2831D0Y6A221C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "orcarouter.ai",
+    "identifier": "サイバー攻撃",
+    "title": "オーストラリアの サイバー攻撃 の波：ARTEXが名指しされるも、被害者は特定されず - OrcaRouter",
+    "url": "https://www.orcarouter.ai/ja/blog/2026-12-11-australia-cyberattack-wave-artex-criminal-gangs"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "zaikei.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "2026年の国内 サイバー攻撃 による漏えい情報件数、25年の17.7倍に＝MM総研 | 財経新聞",
+    "url": "https://www.zaikei.co.jp/article/20261229/884919.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "みずほ銀行、１月１日午前２時から３日午前８時までネットバンキングなど一時休止… サイバー ...",
+    "url": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00242/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "みずほ銀ネットバンク年明け休止 サイバー攻撃 の予防で - 47NEWS",
+    "url": "https://www.47news.jp/15449673.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "shogakukan.co.jp",
+    "identifier": "情報漏えい",
+    "title": "不正アクセスによる個人 情報漏えい のおそれについて - 小学館",
+    "url": "https://www.shogakukan.co.jp/news/477810"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "英スタンチャート、ネット・モバイルバンキング復旧 システム障害 後 (ロイター) - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/e8aa3a223b88ff1e60b394da232aea76d94eab8b/images/000"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-29",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "システム障害",
+    "title": "「原子炉が一時制御不能になったことも…」 インフラ施設へのサイバー攻撃が激増 「アメリカで ...",
+    "url": "https://news.yahoo.co.jp/articles/6a1376c33fff1f58d15a91d2edc901d52ec735c2"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-28",
     "time": null,
     "organization": "nk.jiho.jp",
