@@ -8,31 +8,12 @@ fetch("./config/articles.json")
         const search = document.createElement("input");
         search.type = "search";
         search.className = "article-search";
-        search.placeholder = "記事名・カテゴリ・キーワードで検索";
+        search.placeholder = "記事名・紹介文・カテゴリ・キーワードで検索";
         search.setAttribute("aria-label", "記事を検索");
         const count = document.createElement("p");
         count.className = "article-count";
         const results = document.createElement("div");
         results.className = "article-tree";
-        const commentStorageKey = "koz-article-catalog-comments-v1";
-
-        function loadComments() {
-            try {
-                return JSON.parse(localStorage.getItem(commentStorageKey) || "{}");
-            } catch {
-                return {};
-            }
-        }
-
-        function saveComment(article, value) {
-            try {
-                const comments = loadComments();
-                comments[article.url] = value;
-                localStorage.setItem(commentStorageKey, JSON.stringify(comments));
-            } catch (error) {
-                console.warn("Could not save article comment in this browser:", error);
-            }
-        }
 
         function createGroup(label, className) {
             const details = document.createElement("details");
@@ -55,21 +36,18 @@ fetch("./config/articles.json")
             link.textContent = article.title;
             main.appendChild(link);
 
+            if (article.description) {
+                const description = document.createElement("span");
+                description.className = "article-description";
+                description.textContent = article.description;
+                main.appendChild(description);
+            }
+
             const updated = document.createElement("span");
             updated.className = "article-updated";
             updated.textContent = `（最終更新：${article.last_updated || "未確認"}）`;
             main.appendChild(updated);
             item.appendChild(main);
-
-            const comment = document.createElement("textarea");
-            comment.className = "article-comment";
-            comment.rows = 1;
-            comment.placeholder = "コメント・確認メモ";
-            comment.setAttribute("aria-label", `${article.title} のコメント`);
-            comment.value = loadComments()[article.url] || "";
-            comment.addEventListener("input", () => saveComment(article, comment.value));
-            item.appendChild(comment);
-
             parent.appendChild(item);
         }
 
@@ -77,7 +55,7 @@ fetch("./config/articles.json")
             const keyword = search.value.trim().toLocaleLowerCase("ja");
             const filtered = articles.filter(article => {
                 const searchable = [
-                    article.title, article.major_category,
+                    article.title, article.description, article.major_category,
                     article.middle_category, article.minor_category
                 ].filter(Boolean).join(" ").toLocaleLowerCase("ja");
                 return searchable.includes(keyword);
