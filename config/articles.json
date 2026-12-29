@@ -1,6 +1,7 @@
 [
   {
     "title": "BOD26-04",
+    "description": "",
     "url": "./article/BOD26-04/index.html",
     "major_category": "Security",
     "middle_category": "脆弱性管理",
@@ -9,6 +10,7 @@
   },
   {
     "title": "個人情報の分類",
+    "description": "",
     "url": "./article/PII_define/index.html",
     "major_category": "Business",
     "middle_category": "法務",
@@ -17,6 +19,7 @@
   },
   {
     "title": "Nmapでのネットワーク調査（Mac編）",
+    "description": "",
     "url": "./article/nmap/index.html",
     "major_category": "Security",
     "middle_category": "ツール",
@@ -25,6 +28,7 @@
   },
   {
     "title": "5S",
+    "description": "",
     "url": "./article/5s/index.html",
     "major_category": "Business",
     "middle_category": "運営管理",
