@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLP（Systematic Layout Planning）| Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">BUSINESS POST</p>
+          <div class="cover-line"></div>
+          <h1>SLP<br>Systematic Layout Planning</h1>
+          <p class="cover-title">工場や施設の配置を体系的に計画する手法</p>
+          <p class="cover-description">PQRST分析・アクティビティ相互関係・スペース計画</p>
+          <div class="cover-bottom">
+            <span>BUSINESS POST BY KOZ</span><span>Last update: 2026/12/30</span>
+          </div>
+        </header>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">01</span>SLPとは</h1>
+          <p class="lead">製品や作業の流れ、部門間の関係、必要な面積を分析し、施設内の最適な配置を検討する体系的な計画手法。</p>
+        </header>
+        <section class="article-section">
+          <h2>Systematic Layout Planning</h2>
+          <p>SLP（Systematic Layout Planning：体系的レイアウト計画）は、工場・倉庫・事務所などの施設において、設備や部門、作業区域をどのように配置するかを体系的に検討する手法です。米国のリチャード・ミューサー（Richard Muther）が提唱しました。</p>
+          <p>レイアウトを考える際、単に空いている場所へ設備を置くだけでは、工程間の運搬距離が長くなったり、作業者や情報の移動が複雑になったりします。SLPでは、物の流れだけでなく、部門間の連携、安全性、管理上の関係、必要な面積などを合わせて分析します。</p>
+          <h2>SLPで目指すこと</h2>
+          <ul>
+            <li>運搬距離や運搬回数を減らし、物流を効率化する。</li>
+            <li>工程や部門の連携を円滑にし、作業の停滞を減らす。</li>
+            <li>人・物・情報の動線を整理し、安全性や作業性を高める。</li>
+            <li>限られた床面積や設備などの資源を有効に利用する。</li>
+            <li>将来の生産量や製品構成の変化にも対応しやすくする。</li>
+          </ul>
+          <h2>対象は工場だけではない</h2>
+          <p>製造工場の機械配置だけでなく、倉庫の保管区域、病院の診療部門、店舗の売場、事務所の部署配置などにも応用できます。人や物の移動、部門間の連携、必要なスペースが存在する場所であれば、検討の考え方を活用できます。</p>
+        </section>
+        <section class="conversation">
+          <div class="chat-row chat-left">
+            <div class="avatar"><img src="../../asset/ceo_face1.png" alt=""></div>
+            <div class="chat-content">
+              <p class="character-name">社長</p>
+              <div class="bubble">工場のレイアウトなら、生産工程の順番に機械を並べればよいのではないか？</div>
+            </div>
+          </div>
+          <div class="chat-row chat-right">
+            <div class="chat-content">
+              <p class="character-name">社員</p>
+              <div class="bubble">工程の順番は重要ですが、それだけでは不十分です。検査部門や保全担当との距離、保管場所、安全上の制約なども考慮する必要があります。</div>
+            </div>
+            <div class="avatar"><img src="../../asset/employee_face1.png" alt=""></div>
+          </div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">02</span>計画の前提となるPQRST</h1>
+          <p class="lead">配置を検討する前に、何を、どれだけ、どのように作り、どのような支援が必要かを把握する。</p>
+        </header>
+        <section class="article-section">
+          <h2>PQRST分析</h2>
+          <p>SLPでは、レイアウトを決めるための基本情報をPQRSTの5つの観点で整理します。これらは配置計画の前提となる入力情報です。</p>
+          <table>
+            <tr><th>記号</th><th>英語</th><th>意味</th><th>確認する内容</th></tr>
+            <tr><td><strong>P</strong></td><td>Product</td><td>製品</td><td>何を製造・取り扱うのか。製品の種類、形状、仕様など。</td></tr>
+            <tr><td><strong>Q</strong></td><td>Quantity</td><td>生産量</td><td>どれだけ製造・取り扱うのか。生産数量、需要量、ロットなど。</td></tr>
+            <tr><td><strong>R</strong></td><td>Routing</td><td>工程・経路</td><td>どのような順序・経路で加工、検査、保管、出荷するのか。</td></tr>
+            <tr><td><strong>S</strong></td><td>Supporting Services</td><td>補助サービス</td><td>保全、検査、工具室、事務、休憩、受入・出荷など、工程を支える機能。</td></tr>
+            <tr><td><strong>T</strong></td><td>Time</td><td>時間</td><td>生産・運搬・保管に要する時間、稼働時間、将来の時間的変化など。</td></tr>
+          </table>
+          <h2>製品と数量から工程を把握する</h2>
+          <p>例えば、同じ工場で製品Aを月に1,000個、製品Bを月に100個製造する場合、製品ごとの工程や生産量によって、設備の配置や運搬方法は異なります。製品の種類と数量を確認せずに配置を決めると、一部の工程に負荷が集中したり、不要な移動が発生したりします。</p>
+          <h2>工程以外の支援機能も重要</h2>
+          <p>製造工程だけを直線的に並べても、検査、保全、工具供給、資材受入れなどの支援機能が離れすぎていれば、作業効率は低下します。SLPでは、こうした工程以外の活動も配置計画に含めます。</p>
+          <aside class="note-box">
+            <h3>PQRSTの覚え方</h3>
+            <p>Product（何を）・Quantity（どれだけ）・Routing（どの経路で）・Supporting Services（何の支援が必要か）・Time（いつ、どのくらいの時間で）。</p>
+          </aside>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">03</span>物の流れと部門間の関係</h1>
+          <p class="lead">工程間の物流量だけでなく、近接させるべき部門や、離すべき部門を明らかにする。</p>
+        </header>
+        <section class="article-section">
+          <h2>物の流れを分析する</h2>
+          <p>まず、製品が工場内をどのように移動するかを調べます。工程の順番、工程間の運搬量、運搬頻度、移動距離などを確認し、物の流れを把握します。</p>
+          <p>例えば、原材料の受入れから保管、加工、組立、検査、出荷へと進む工場であれば、各工程の間をどれだけの物が移動するかを調べます。移動量が多い工程同士が離れていると、運搬距離や運搬時間が増加します。</p>
+          <h2>アクティビティ相互関係</h2>
+          <p>一方、部門の関係は物の移動だけでは決まりません。品質上の相談が頻繁に発生する製造部門と品質管理部門、設備の修理依頼が多い製造部門と保全部門などは、物の流れが少なくても近くに配置した方がよい場合があります。</p>
+          <p>そこで、部門や作業区域をアクティビティ（活動単位）として捉え、各アクティビティ間でどの程度近接する必要があるかを評価します。</p>
+          <h2>近接度を表すA・E・I・O・U・X</h2>
+          <table>
+            <tr><th>記号</th><th>評価</th><th>意味</th></tr>
+            <tr><td><strong>A</strong></td><td>Absolutely necessary</td><td>絶対に近接させる必要がある</td></tr>
+            <tr><td><strong>E</strong></td><td>Especially important</td><td>特に重要である</td></tr>
+            <tr><td><strong>I</strong></td><td>Important</td><td>重要である</td></tr>
+            <tr><td><strong>O</strong></td><td>Ordinary closeness</td><td>通常の近接関係である</td></tr>
+            <tr><td><strong>U</strong></td><td>Unimportant</td><td>近接する重要性は低い</td></tr>
+            <tr><td><strong>X</strong></td><td>Undesirable</td><td>近接させることが望ましくない</td></tr>
+          </table>
+          <p>AからUに向かうほど近接の必要性が低くなり、Xは近接を避けるべき関係を示します。例えば、騒音や振動の影響を避けたい検査室とプレス工程、衛生上の理由から分離すべき区域などがXの候補になります。</p>
+          <p>評価には、物流量だけでなく、情報交換の頻度、安全、騒音、衛生、管理上の必要性など、判断理由を明確にしておきます。</p>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">04</span>相互関係図と必要面積</h1>
+          <p class="lead">近接度の評価を図にし、各区域の面積を加えて、実際に配置できる形へと具体化する。</p>
+        </header>
+        <section class="article-section">
+          <h2>アクティビティ相互関係図</h2>
+          <p>アクティビティ相互関係図（Activity Relationship Diagram）は、各部門・作業区域の近接関係を図で表したものです。A・E・I・O・U・Xの評価をもとに、近接させるべき区域同士を線などで結び、全体の関係を視覚化します。</p>
+          <p>この段階では、まだ正確な面積や建物の形に合わせた配置を決めません。どの区域とどの区域を近づけるべきかという関係を整理することが目的です。</p>
+          <h2>必要面積と利用可能面積</h2>
+          <p>次に、各区域に必要な面積を算出します。機械・設備の設置面積だけでなく、作業者の作業スペース、材料や仕掛品の保管場所、通路、安全距離、保全作業のスペースなども考慮します。</p>
+          <p>必要面積を合計しても、建物の利用可能面積を超えてしまえば配置できません。利用可能な床面積、柱や壁、出入口、搬入口、天井高、電源や配管などの条件も確認します。</p>
+          <h2>スペース相互関係図</h2>
+          <p>スペース相互関係図（Space Relationship Diagram）は、アクティビティ相互関係図に各区域の必要面積を反映した図です。近接関係を維持しながら、区域ごとの大きさを考慮した配置案を検討できるようになります。</p>
+          <aside class="note-box">
+            <h3>相互関係図とスペース相互関係図の違い</h3>
+            <ul>
+              <li>アクティビティ相互関係図：どの区域同士を近づけるべきかを表す。</li>
+              <li>スペース相互関係図：近接関係に加えて、各区域に必要な面積も表す。</li>
+            </ul>
+          </aside>
+        </section>
+        <section class="conversation">
+          <div class="chat-row chat-left">
+            <div class="avatar"><img src="../../asset/movi_face1.png" alt=""></div>
+            <div class="chat-content">
+              <p class="character-name">Movi</p>
+              <div class="bubble">近くに置きたい部門が分かっても、それぞれの部門が必要とする広さを無視したら、実際の工場には配置できないね。</div>
+            </div>
+          </div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">05</span>配置案の作成と評価</h1>
+          <p class="lead">制約条件を踏まえて複数の配置案を作り、評価したうえで最適な案を選択する。</p>
+        </header>
+        <section class="article-section">
+          <h2>修正条件と実際上の制約</h2>
+          <p>スペース相互関係図をそのまま建物に当てはめられるとは限りません。実際の配置では、建物の形状、柱、出入口、既存設備、電源・給排水、避難経路、防火・安全基準、予算などの制約を考慮します。</p>
+          <p>また、搬送設備の種類、作業手順、保管方法、将来の増産計画なども配置を調整する要素になります。</p>
+          <h2>複数のレイアウト案を作成する</h2>
+          <p>制約条件を反映しながら、異なる配置案を複数作成します。例えば、案Xは運搬距離を短くすることを優先し、案Yは既存設備の移設費用を抑え、案Zは将来の増産余地を確保する、といったように、案ごとに重視する条件を変えることもできます。</p>
+          <h2>評価して最終案を選ぶ</h2>
+          <p>各案を、運搬距離・運搬費用、設備の移設費、作業性、安全性、スペース利用率、将来の拡張性などの観点から比較します。評価基準や重み付けは、施設の目的や事業上の優先順位に応じて設定します。</p>
+          <p>最も見た目が整った案を選ぶのではなく、必要な機能を満たし、制約条件の中で総合的に優れた案を選ぶことが重要です。</p>
+          <h2>全体配置から詳細配置へ</h2>
+          <p>工場全体の区域配置を決めた後は、各区域の中で機械、作業台、保管棚、通路などを具体的に配置する詳細レイアウトへ進みます。計画した配置を実際に設置し、運用開始後も問題点や生産条件の変化に応じて見直します。</p>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">06</span>SLPの全体像と活用例</h1>
+          <p class="lead">データ収集から配置案の評価、詳細設計、導入までを段階的に進める。</p>
+        </header>
+        <section class="article-section">
+          <h2>SLPの大きな流れ</h2>
+          <ol>
+            <li><strong>基本情報の整理：</strong>PQRSTを用いて製品、数量、工程、支援機能、時間などを把握する。</li>
+            <li><strong>関係の分析：</strong>物の流れと部門間の近接関係を分析し、相互関係図を作成する。</li>
+            <li><strong>面積の検討：</strong>必要面積と利用可能面積を整理し、スペース相互関係図を作成する。</li>
+            <li><strong>配置案の作成：</strong>設備・建物・安全・費用などの制約を反映し、複数の配置案を作る。</li>
+            <li><strong>評価・選定：</strong>評価基準に基づいて比較し、採用するレイアウトを決定する。</li>
+            <li><strong>詳細設計・導入：</strong>設備単位の配置を決め、実際の設置・運用へ進む。</li>
+          </ol>
+          <h2>工場での簡単な活用例</h2>
+          <p>原材料の受入れ、倉庫、加工、組立、検査、出荷の6区域がある工場を考えます。まずPQRSTを整理し、製品ごとの工程と数量を把握します。次に、加工と組立、受入れと倉庫など、物の流れが多い区域の近接度を高く評価します。</p>
+          <p>さらに、品質管理部門は検査区域との連携が多いため近接させ、騒音や振動の影響を避けたい測定室は加工区域から離す、といった関係も加えます。そのうえで各区域の必要面積と建物の制約を反映し、複数の配置案を比較します。</p>
+          <p>このように、SLPは単純に工程順に設備を並べるのではなく、物流・部門間連携・面積・安全・費用などを総合的に検討して配置を決める方法です。</p>
+          <h2>SLPを使う際の注意点</h2>
+          <ul>
+            <li>生産量や製品構成の予測が不正確だと、将来の配置が実態に合わなくなる。</li>
+            <li>近接度の評価が担当者の主観に偏らないよう、判断理由を記録し関係者間で確認する。</li>
+            <li>運搬距離だけを最小化すると、安全性や作業性、保全性を損なう可能性がある。</li>
+            <li>導入後も実際の運用状況を確認し、必要に応じて配置を見直す。</li>
+          </ul>
+          <h2>参考資料</h2>
+          <ul>
+            <li>Richard Muther & Associates, <em>Systematic Layout Planning</em>（SLPの手順、PQRST、相互関係図、配置案評価）<br><a href="https://richardmuther.com/wp-content/uploads/2016/07/Systematic-Layout-Planning-SLP-4th-ed.pdf" target="_blank" rel="noopener noreferrer">Systematic Layout Planning（PDF）</a></li>
+            <li>Richard Muther & Associates, <em>SLP in Action</em>（立地、全体配置、詳細配置、導入の流れ）<br><a href="https://richardmuther.com/wp-content/uploads/2016/07/Systematic-Layout-Planning-SLP-4th-ed.pdf#page=33" target="_blank" rel="noopener noreferrer">SLP in Action（PDF）</a></li>
+            <li>Lawrence Loucka, “Simplified Systematic Layout Planning” （簡易SLPの手順と近接度記号）<br><a href="https://www.resourcesystemsconsulting.com/2006/10/22/simplified-systematic-layout-planning/" target="_blank" rel="noopener noreferrer">Simplified Systematic Layout Planning</a></li>
+          </ul>
+          <p class="note">SLPの手順や帳票の構成には、対象施設や計画段階に応じた複数の表現があります。本記事では、ミューサーのSLPに基づく基本的な考え方を整理しています。</p>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+      </article>
+    </main>
+    <script src="../../js/menu.js"></script>
+  </body>
+</html>
