@@ -27,6 +27,86 @@
     "url": "https://www.release.tdnet.info/inbs/140120261229504883.pdf"
   },
   {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "Trellix",
+    "product": "Trellix HX Console",
+    "identifier": "CVE-2026-107105",
+    "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-107105&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "Broadcom",
+    "product": "VMware vCenter",
+    "identifier": "CVE-2026-149566",
+    "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-149566&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "Trellix",
+    "product": "Trellix HX Console",
+    "identifier": "CVE-2026-13403",
+    "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-13403&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "Trellix",
+    "product": "Trellix HX Console",
+    "identifier": "CVE-2026-107101",
+    "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-107101&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "identifier": "CVE-2026-94182",
+    "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-94182&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "identifier": "CVE-2026-160616",
+    "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "PaperCut",
+    "product": "NG/MF",
+    "identifier": "CVE-2026-160618",
+    "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160618&field_cve=&sort_by=field_date_added"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "PaperCut",
+    "product": "MF",
+    "identifier": "CVE-2026-160619",
+    "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160619&field_cve=&sort_by=field_date_added"
+  },
+  {
     "source": "海外公的機関",
     "date": "2026-12-29",
     "time": "21:00",
@@ -3550,68 +3630,5 @@
     "identifier": "IR 8546 (Draft)",
     "title": "Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile",
     "url": "https://csrc.nist.gov/pubs/ir/8546/2pd"
-  },
-  {
-    "source": "海外公的機関",
-    "date": "2026-12-01",
-    "time": "21:00",
-    "organization": "CISA",
-    "identifier": null,
-    "title": "Nextgen Healthcare Mirth Connect",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
-  },
-  {
-    "source": "海外公的機関",
-    "date": "2026-12-01",
-    "time": "21:00",
-    "organization": "CISA",
-    "identifier": null,
-    "title": "OFFIS DCMTK (DICOM Toolkit)",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
-  },
-  {
-    "source": "海外公的機関",
-    "date": "2026-12-01",
-    "time": "21:00",
-    "organization": "CISA",
-    "identifier": null,
-    "title": "WAGO OS Linux",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
-  },
-  {
-    "source": "海外セキュリティベンダー",
-    "date": "2026-12-01",
-    "time": "07:00",
-    "organization": "Palo Alto Networks Unit 42",
-    "identifier": null,
-    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-    "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
-  },
-  {
-    "source": "IPA",
-    "date": "2026-12-01",
-    "time": null,
-    "organization": "IPA",
-    "identifier": "人材育成",
-    "title": "2026年12月1日 2027年度未踏ターゲット事業(量子コンピューティング技術を活用したソフトウェア開発分野)の公募を開始しました",
-    "url": "https://www.ipa.go.jp/jinzai/mitou/target/2027-quantum/koubo.html"
-  },
-  {
-    "source": "IPA",
-    "date": "2026-12-01",
-    "time": null,
-    "organization": "IPA",
-    "identifier": "人材育成",
-    "title": "2026年12月1日 2027年度未踏ターゲット事業(リザバーコンピューティング技術を活用したソフトウェア開発分野)の公募を開始しました",
-    "url": "https://www.ipa.go.jp/jinzai/mitou/target/2027-reservoir/koubo.html"
-  },
-  {
-    "source": "IPA",
-    "date": "2026-12-01",
-    "time": null,
-    "organization": "IPA",
-    "identifier": "セキュリティ",
-    "title": "2026年12月1日 制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）の募集を開始しました",
-    "url": "https://www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html"
   }
 ]
