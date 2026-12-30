@@ -1,6 +1,177 @@
 [
   {
     "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "yomiuri.co.jp",
+    "identifier": "情報漏えい",
+    "title": "兵庫県立人と自然の博物館、不正アクセス受けセミナー受講者や職員ら延べ２万６６００人分の ...",
+    "url": "https://www.yomiuri.co.jp/national/20261230-GYT1T00084/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "情報漏えい",
+    "title": "2026年の国内サイバー攻撃による 漏えい情報 件数、25年の17.7倍に＝MM総研 - Infoseek",
+    "url": "https://news.infoseek.co.jp/article/zaikei_884919/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "kenoh.com",
+    "identifier": "情報漏えい",
+    "title": "マイナポータル関連で約30万人分の 情報漏えい のおそれ 三条市が不審な連絡に注意喚起",
+    "url": "https://www.kenoh.com/news/140686/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "Googleに サイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出（ITmedia NEWS）",
+    "url": "https://news.yahoo.co.jp/articles/293e55e2b9c3a1464a5272f1592861eb8dea573d"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "サイバー攻撃",
+    "title": "生成ＡＩ「ジェミニ」のプログラムコード盗まれる、 サイバー攻撃 で サービスは正常稼働 - 47NEWS",
+    "url": "https://www.47news.jp/15452166.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "サイバー攻撃",
+    "title": "攻撃 も防御も「AI主導」へ--マシンスピード化が進んだ2026年のセキュリティ - ZDNET Japan",
+    "url": "https://japan.zdnet.com/article/35256996/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "台湾地方選に相次ぎ サイバー攻撃 アジアの金融や運輸インフラ脅かす - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOGM226QC0S6A221C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "不正アクセス",
+    "title": "みずほ、ネットバンク一時休止 元日から、サイバー攻撃に備え - 時事通信",
+    "url": "https://www.jiji.com/jc/article?k=2026122900625&g=eco"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "不正アクセス",
+    "title": "Googleに 不正アクセス 、AI「Gemini 4」2モデルのコードが流出 - CNET Japan",
+    "url": "https://japan.cnet.com/image/l/slider/storage/35257137/index.htm?utm_source=yahoonews&utm_medium=news_distribution&utm_campaign=contents_distribution_ynews_photo"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "ランサムウェア",
+    "title": "サイバー攻撃の被害、昨年の2倍超に AIで高度化、年末年始は警戒 - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDX1TJBVDXUTIL00KM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": "ランサムウェア",
+    "title": "SonicWall SMA1000の脆弱性CVE-2026-152654とは？影響と対処法",
+    "url": "https://cybersecurity-jp.com/column/121781"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "netshop.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "BASE、Eストアーへの 不正アクセス で対策本部を設置。「ショップサーブ」利用店舗の開設や商品 ...",
+    "url": "https://netshop.impress.co.jp/e/2026/12/30/17274"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "不正アクセス",
+    "title": "小学館に 不正アクセス 約228万人分の個人情報漏えいか | TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3190103"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "itmedia.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "Googleに サイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 - ITmedia NEWS",
+    "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "diamond.jp",
+    "identifier": "サイバー攻撃",
+    "title": "グーグル、 サイバー攻撃 でAI「ジェミニ」のコード流出 | The Wall Street Journal発",
+    "url": "https://diamond.jp/articles/-/407102"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "times.abema.tv",
+    "identifier": "情報漏えい",
+    "title": "マイナポータル関連システムで約30万人分の 情報漏えい か…AI時代のサイバー攻撃にどう備える",
+    "url": "https://times.abema.tv/articles/-/10301605"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "smart.shimotsuke.co.jp",
+    "identifier": "情報漏えい",
+    "title": "小学館に不正アクセス ２２８万人分の個人 情報漏えい か - 下野新聞",
+    "url": "https://smart.shimotsuke.co.jp/articles/-/1486799"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "小学館に不正アクセス 約228万人分の個人 情報漏えい の可能性（朝日新聞） - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/asahi/entertainment/ASVDY4DV1VDYUCVL019M"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-30",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "情報漏えい",
+    "title": "MS＆AD、2万人分 情報漏えい 採用候補者の氏名や電話番号など | チバテレ＋プラス",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122368990"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-29",
     "time": null,
     "organization": "kn.itmedia.co.jp",
