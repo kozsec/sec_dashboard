@@ -58,7 +58,7 @@
              「就業者数」と「雇用者数」は異なります。就業者数には自営業主や家族従業者も含まれます。本記事では労働力調査の就業者数を使用します。
           </div>
           <h2>
-             全体間のサマリ
+             全体感のサマリ
           </h2>
           <p>
              　全産業では女性の就業者数が増加傾向です。一方、製造業では女男ともに就業者数が長期的には減少しています。
@@ -186,31 +186,7 @@
       <article class="page">
         <header class="page-header">
           <h1>
-            <span class="chapter-number">04</span>全産業と製造業の比較
-          </h1>
-          <p class="lead">
-             製造業特有の状況
-          </p>
-        </header>
-        <section class="article-section">
-          <h2>
-             女性就業者の割合
-          </h2>
-          <div class="chart-wrap">
-            <canvas id="femaleShareChart" aria-label="全産業と製造業の女性就業者割合"></canvas>
-          </div>
-          <p class="graph-note">
-             単位：％。全産業は男女別就業者数から算出。製造業は男女別就業者数から算出。端数処理により公表資料の比率とわずかに異なる場合があります。
-          </p>
-        </section>
-        <footer class="page-footer">
-          <span>BUSINESS POST BY KOZ</span><span>04</span>
-        </footer>
-      </article>
-      <article class="page">
-        <header class="page-header">
-          <h1>
-            <span class="chapter-number">05</span>まとめ
+            <span class="chapter-number">04</span>まとめ
           </h1>
         </header>
         <section class="article-section">
@@ -218,11 +194,11 @@
              まとめ
           </h2>
           <p>
-             　全産業では、女性就業者数が増加し、就業者総数の拡大を支えてきました。しかし、製造業では女性就業者数も男性就業者数も減少しています。「女性の活躍によって就業者が増えている」という見方は産業全体では確認できますが、製造業にそのまま当てはめることはできません。
+             　全産業では、女性就業者数が増加し、就業者総数の拡大を支えてきました。一方、製造業では女性・男性ともに就業者数が減少しており、産業全体とは異なる動きが見られます。女性の就業状況を捉えるには、産業全体の傾向と製造業固有の状況を分けて見ることが重要です。
           </p>
         </section>
         <footer class="page-footer">
-          <span>BUSINESS POST BY KOZ</span><span>05</span>
+          <span>BUSINESS POST BY KOZ</span><span>04</span>
         </footer>
       </article>
       <article class="page">
@@ -260,12 +236,12 @@
           </ul>
         </section>
         <footer class="page-footer">
-          <span>BUSINESS POST BY KOZ</span><span>06</span>
+          <span>BUSINESS POST BY KOZ</span><span>05</span>
         </footer>
       </article>
     </main>
     <script>
-       const allYears = ["2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const allMale = [3723,3735,3763,3745,3666,3643,3639,3622,3620,3635,3639,3657,3677,3726,3744,3724,3711,3699,3696,3699,3702]; const allFemale = [2633,2654,2665,2664,2649,2656,2654,2658,2707,2737,2764,2813,2865,2956,3005,2986,3002,3024,3051,3082,3126]; const manufacturingYears = ["2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const manufacturingMale = [798,785,772,774,789,804,797,758,743,736,729,734,733,726,731,736,741,747,737,732,732,738,729,715]; const manufacturingFemale = [403,394,378,368,373,366,354,324,317,313,305,308,310,314,315,318,323,321,314,313,312,317,317,318]; const palette = window.KozChart.palette; const common = {responsive:true,maintainAspectRatio:false,interaction:{intersect:false,mode:"index"},plugins:{legend:{position:"bottom",labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+ctx.parsed.y.toLocaleString()+"万人"}}},scales:{x:{grid:{display:false}},y:{beginAtZero:false,title:{display:true,text:"万人"}}}}; window.KozChart.create(document.getElementById("allIndustryChart"),{type:"line",data:{labels:allYears,datasets:[{label:"男性",data:allMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:allFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); window.KozChart.create(document.getElementById("manufacturingChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"男性",data:manufacturingMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:manufacturingFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); const allShare = allYears.map((_,i)=>allFemale[i]/(allMale[i]+allFemale[i])*100); const manufacturingShare = manufacturingYears.map((_,i)=>manufacturingFemale[i]/(manufacturingMale[i]+manufacturingFemale[i])*100); window.KozChart.create(document.getElementById("femaleShareChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"全産業（2005年以降）",data:manufacturingYears.map((y,i)=>{const j=allYears.indexOf(y);return j<0?null:allShare[j]}),borderColor:palette.blue,backgroundColor:palette.blue,spanGaps:false,tension:.25,pointRadius:2},{label:"製造業",data:manufacturingShare,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:{...common,scales:{x:{grid:{display:false}},y:{min:25,max:50,title:{display:true,text:"女性比率（％）"}}},plugins:{...common.plugins,tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+(ctx.parsed.y===null?"—":ctx.parsed.y.toFixed(1)+"％")}}}}});
+       const allYears = ["2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const allMale = [3723,3735,3763,3745,3666,3643,3639,3622,3620,3635,3639,3657,3677,3726,3744,3724,3711,3699,3696,3699,3702]; const allFemale = [2633,2654,2665,2664,2649,2656,2654,2658,2707,2737,2764,2813,2865,2956,3005,2986,3002,3024,3051,3082,3126]; const manufacturingYears = ["2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"]; const manufacturingMale = [798,785,772,774,789,804,797,758,743,736,729,734,733,726,731,736,741,747,737,732,732,738,729,715]; const manufacturingFemale = [403,394,378,368,373,366,354,324,317,313,305,308,310,314,315,318,323,321,314,313,312,317,317,318]; const palette = window.KozChart.palette; const common = {responsive:true,maintainAspectRatio:false,interaction:{intersect:false,mode:"index"},plugins:{legend:{position:"bottom",labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+ctx.parsed.y.toLocaleString()+"万人"}}},scales:{x:{grid:{display:false}},y:{beginAtZero:false,title:{display:true,text:"万人"}}}}; window.KozChart.create(document.getElementById("allIndustryChart"),{type:"line",data:{labels:allYears,datasets:[{label:"男性",data:allMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:allFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); window.KozChart.create(document.getElementById("manufacturingChart"),{type:"line",data:{labels:manufacturingYears,datasets:[{label:"男性",data:manufacturingMale,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"女性",data:manufacturingFemale,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:common}); const allShare = allYears.map((_,i)=>allFemale[i]/(allMale[i]+allFemale[i])*100); const femaleShareYears = allYears; const manufacturingShare = femaleShareYears.map(y=>{const i=manufacturingYears.indexOf(y);return manufacturingFemale[i]/(manufacturingMale[i]+manufacturingFemale[i])*100;}); window.KozChart.create(document.getElementById("femaleShareChart"),{type:"line",data:{labels:femaleShareYears,datasets:[{label:"全産業",data:allShare,borderColor:palette.blue,backgroundColor:palette.blue,tension:.25,pointRadius:2},{label:"製造業",data:manufacturingShare,borderColor:"#d9468f",backgroundColor:"#d9468f",tension:.25,pointRadius:2}]},options:{...common,scales:{x:{grid:{display:false}},y:{min:25,max:50,title:{display:true,text:"女性比率（％）"}}},plugins:{...common.plugins,tooltip:{callbacks:{label:(ctx)=>ctx.dataset.label+": "+ctx.parsed.y.toFixed(1)+"％"}}}}});
     </script>
   </body>
 </html>
