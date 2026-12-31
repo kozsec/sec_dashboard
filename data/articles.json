@@ -1,6 +1,213 @@
 [
   {
     "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "ceoeconomy.com",
+    "identifier": "ランサムウェア",
+    "title": "西アフリカ開発銀行、 ランサムウェア 攻撃とデータ流出を確認 調査進行中 - CEO Economy",
+    "url": "https://ceoeconomy.com/jp/article/west-african-development-bank-confirms-ransomware-attack-and-data-leak"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "ceoeconomy.com",
+    "identifier": "ランサムウェア",
+    "title": "欧州・アジアの銀行、AI攻撃受けサイバー防御強化 - CEO Economy",
+    "url": "https://ceoeconomy.com/jp/article/banks-across-europe-and-asia-tighten-cyber-defenses-after-ai-driven-attack-wave"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "ceoeconomy.com",
+    "identifier": "サイバー攻撃",
+    "title": "ワイオミング州、AI悪用の サイバー攻撃 で非常事態宣言 州政府システムに相次ぐ被害",
+    "url": "https://ceoeconomy.com/jp/article/wyoming-declares-state-of-emergency-after-wave-of-ai-assisted-cyberattacks-on"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "businessinsider.jp",
+    "identifier": "サイバー攻撃",
+    "title": "AI時代に需要が高まる サイバー セキュリティ職。年収の中央値は約2110万円、求められる経験と ...",
+    "url": "https://www.businessinsider.jp/article/2612-cybersecurity-jobs-tech-ai-skills-training-salaries-career-paths/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "サイバー攻撃",
+    "title": "Google、テスト環境への サイバー攻撃 でGemini 4の一部コードが持ち出される",
+    "url": "https://news.livedoor.com/topics/detail/33189343/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "生成ＡＩ「ジェミニ」のプログラムのコード、 サイバー攻撃 で流出…モデル改ざんは確認されず",
+    "url": "https://news.infoseek.co.jp/article/yomiuri_20261230_gyt1t00186/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "NEC株が26年ぶり高値、 サイバー攻撃 懸念で買い 富士通も上昇（30日の株式市場）",
+    "url": "https://www.nikkei.com/article/DGXZQOUB301I50Q6A231C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "kabutan.jp",
+    "identifier": "サイバー攻撃",
+    "title": "前場に注目すべき3つのポイント～フィジカルAIや サイバー セキュリティ関連株への物色も",
+    "url": "https://kabutan.jp/news/marketnews/?b=n202612300137"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "trilltrill.jp",
+    "identifier": "システム障害",
+    "title": "入社初日、先輩「高卒はいらない」→異動となり、 システム障害 を解決。数週間後 - TRILL",
+    "url": "https://trilltrill.jp/articles/5297182"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "システム障害",
+    "title": "フランス首相、AIがサイバー攻撃を「工業化」と警告 1.3億ユーロを自動防御に投入",
+    "url": "https://finance.biggo.jp/news/68f35e2f-373c-4075-9e86-8127e0b022ca"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "中小企業のセキュリティ対策遅れ目立つ 半数近くが「取り組みせず」 | 石川県のニュース｜MRO ...",
+    "url": "https://newsdig.tbs.co.jp/articles/mro/3190297?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "topics.smt.docomo.ne.jp",
+    "identifier": "情報漏えい",
+    "title": "韓国入管サイトにサイバー攻撃、外国人39.8万人の 情報流出 か（ロイター） - ｄメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261230036"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "creative311.com",
+    "identifier": "情報漏洩",
+    "title": "仕事納め翌日の異例発表…マツダが2026年12月24日〜25日の不正アクセスを公表。最大 ...",
+    "url": "https://creative311.com/?p=178006"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "8億件超の情報漏えい、その先に何が起こるのか ―2027年、 サイバー 犯罪は第三のフェーズへ",
+    "url": "https://news.yahoo.co.jp/expert/articles/3ffa01260626a9d18fae872f2d2fa5ded7ece931"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "情報漏えい",
+    "title": "攻撃も防御も「AI主導」へ--マシンスピード化が進んだ2026年のセキュリティ - ZDNET Japan",
+    "url": "https://japan.zdnet.com/article/35256996/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nagasaki-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "【独自】ＧＭＯ攻撃、朝鮮労働党系の痕跡 不審なＸ、感染ソフトを海外拡散 - 長崎新聞",
+    "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=0b140bd899364309a25595088f7112a5"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "マツダ、取引先のメアドなど1万件情報漏洩か 不正アクセス で - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC3021Y0Q6A231C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "不正アクセス",
+    "title": "グーグル、 不正アクセス でGeminiのコードが流出 「Gemini 4 Carbon」など | チバテレ＋プラス",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122370504"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "不正アクセス",
+    "title": "[鎌倉新書 6184.T] 当社子会社への 不正アクセス による個人情報漏えいのおそれに関するお詫びと ...",
+    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261230505050"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "goal.com",
+    "identifier": "不正アクセス",
+    "title": "スペインサッカー連盟にサイバー攻撃、新たな 不正アクセス でデータ流出に懸念 | Goal.com 日本",
+    "url": "https://www.goal.com/jp/ニュース/スペインサッカー連盟にサイバー攻撃-新たな不正アクセスでデータ流出に懸念/blt5f6c00bd5eceb6d3"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "fukuishimbun.co.jp",
+    "identifier": "情報漏えい",
+    "title": "２２８万人個人 情報 小学館が 漏えい 不正アクセスで | 全国のニュース | 福井新聞Ｄ刊",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2785108"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "情報漏えい",
+    "title": "マイナポータル関連システムで約30万人分の 情報漏えい か…AI時代のサイバー攻撃にどう備える",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122370157"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "tradingview.com",
+    "identifier": "情報漏えい",
+    "title": "ＫＩＭＯＴＯ－もみ合い 外部からの不正アクセスによる 情報漏えい の可能性 — TradingView News",
+    "url": "https://www.tradingview.com/news/dzh_financial:3443f00178457:0/"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-30",
     "time": null,
     "organization": "yomiuri.co.jp",
@@ -43,15 +250,6 @@
     "identifier": "サイバー攻撃",
     "title": "生成ＡＩ「ジェミニ」のプログラムコード盗まれる、 サイバー攻撃 で サービスは正常稼働 - 47NEWS",
     "url": "https://www.47news.jp/15452166.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-30",
-    "time": null,
-    "organization": "japan.zdnet.com",
-    "identifier": "サイバー攻撃",
-    "title": "攻撃 も防御も「AI主導」へ--マシンスピード化が進んだ2026年のセキュリティ - ZDNET Japan",
-    "url": "https://japan.zdnet.com/article/35256996/"
   },
   {
     "source": "Web",

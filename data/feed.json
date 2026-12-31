@@ -1,5 +1,32 @@
 [
   {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-31",
+    "time": "06:00",
+    "organization": "Palo Alto Networks Unit 42",
+    "identifier": null,
+    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2026-12-31",
+    "time": "06:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+  },
+  {
+    "source": "海外公的機関",
+    "date": "2026-12-30",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+  },
+  {
     "source": "適時開示",
     "date": "2026-12-30",
     "time": "17:00",
