@@ -406,6 +406,114 @@
   },
   {
     "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "internet.watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "Google、テスト環境への 不正アクセス により「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "三菱UFJやみずほ、個人情報｢持たず｣に転換 8000万口座サイバー防御 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUB152AV0V11C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "情報漏洩",
+    "title": "サイバー攻撃被害、前年の2倍に 1カ月100件超 専門家「年末以降さらに増加の恐れ」",
+    "url": "https://news.ksb.co.jp/ann/article/17173809"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "CVE-2026-160795：SOPE脆弱性——未認証ファイル読取と対応手順",
+    "url": "https://crystal-method.com/ja/news/sope-cve-2026-160795/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "「AI災害」人の悪意6割 誤作動も多発、制御喪失で人類自滅に現実味 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUE266Y00W6A121C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "dempa-digital.com",
+    "identifier": "サイバー攻撃",
+    "title": "総務省、 サイバー攻撃 「踏み台」対策強化 通信情報で指令サーバー検知 27年通常国会へ法案 ...",
+    "url": "https://dempa-digital.com/article/735470?utm_source=rss&utm_medium=rss&utm_campaign=%e7%b7%8f%e5%8b%99%e7%9c%81%e3%80%81%e3%82%b5%e3%82%a4%e3%83%90%e3%83%bc%e6%94%bb%e6%92%83%e3%80%8c%e8%b8%8f%e3%81%bf%e5%8f%b0%e3%80%8d%e5%af%be%e7%ad%96%e5%bc%b7%e5%8c%96%e3%80%80%e9%80%9a%e4%bf%a1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "不正アクセス で「Ｅ：Ｎ ＢＡＳＥ」会員の個人情報が漏えいの可能性【愛媛】 - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/6c9493c86a2368390ac0058627487674d8e168c6"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "AI vs 驕れる人類 27年にも人知超え、「暴走」抑止・共存へ分岐点 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "venture-solution.jp",
+    "identifier": "情報漏えい",
+    "title": "三井住友海上など2損保、委託先TalentXへの不正アクセスで採用候補者 情報 が 漏えい",
+    "url": "https://venture-solution.jp/security/cs-121808/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "townnews.co.jp",
+    "identifier": "情報漏えい",
+    "title": "アクシス・ファーム 湘南の保険ランドマーク サイバーリスクに備えを | 茅ヶ崎・寒川",
+    "url": "https://www.townnews.co.jp/0603/2027/01/01/868552.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "s.kabutan.jp",
+    "identifier": "不正アクセス",
+    "title": "データドッグが下落 システムへの 不正アクセス が報じられる＝米国株個別 - 株探",
+    "url": "https://s.kabutan.jp/news/n202701010038/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "venture-solution.jp",
+    "identifier": "不正アクセス",
+    "title": "シャープ公式通販COCORO STOREが 不正アクセス を受け19万8466人分の情報流出",
+    "url": "https://venture-solution.jp/security/cs-121809/"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-30",
     "time": null,
     "organization": "yomiuri.co.jp",

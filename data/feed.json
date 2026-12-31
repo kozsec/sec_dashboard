@@ -9,6 +9,15 @@
     "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
   },
   {
+    "source": "海外公的機関",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "organization": "CISA",
+    "identifier": null,
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
     "source": "海外セキュリティベンダー",
     "date": "2026-12-31",
     "time": "06:00",
@@ -25,6 +34,16 @@
     "identifier": null,
     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+  },
+  {
+    "source": "CISA KEV",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "identifier": "CVE-2026-160777",
+    "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160777&field_cve=&sort_by=field_date_added"
   },
   {
     "source": "海外公的機関",
