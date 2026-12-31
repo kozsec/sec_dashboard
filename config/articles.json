@@ -52,5 +52,14 @@
     "middle_category": "法務",
     "minor_category": "知的財産",
     "last_updated": "2026/12/31"
+  },
+  {
+    "title": "VRIO分析",
+    "description": "Value（価値）、Rarity（希少性）、Imitability（模倣困難性）、Organization（組織）による競争優位性の分析",
+    "url": "./article/vrio-analysis/index.html",
+    "major_category": "Business",
+    "middle_category": "経営戦略",
+    "minor_category": "分析手法",
+    "last_updated": "2026/12/31"
   }
 ]
