@@ -208,6 +208,105 @@
   },
   {
     "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "グーグルのAIコードが サイバー攻撃 で外部に流出 改ざんの形跡はなし - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/2d7c4217ba9773e33fa4877a5e403fd2596ad73c"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "アンソロピックにも サイバー攻撃 アモデイCEO「被害はなし」 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOGN310710R31C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "ncctv.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 による情報漏洩8億7490万件 去年の18倍に激増 9月以降、被害連鎖広がる | 長崎 ...",
+    "url": "https://www.ncctv.co.jp/news/article/17173815"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.ksb.co.jp",
+    "identifier": "サイバー攻撃",
+    "title": "サイバー攻撃 による情報漏洩8億7490万件 去年の18倍に激増 9月以降、被害連鎖広がる",
+    "url": "https://news.ksb.co.jp/ann/article/17173810"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "biz.chosun.com",
+    "identifier": "サイバー攻撃",
+    "title": "米AI企業に サイバー攻撃 相次ぐ アンソロピックは侵入遮断 - ChosunBiz",
+    "url": "https://biz.chosun.com/jp/jp-it/2026/12/31/G4XVQNEYIRFZDDCSNVRQJVO2YQ/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "情報漏えい",
+    "title": "2026年は1人5回 情報漏えい 次は金融が止まる日に備えを - ライブドアニュース - Livedoor",
+    "url": "https://news.livedoor.com/topics/detail/33192910/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "teleport.jp",
+    "identifier": "情報漏えい",
+    "title": "小学館IDなどに不正アクセス、約228万人に影響の可能性。メールアドレスや氏名 - Teleport",
+    "url": "https://teleport.jp/dataiscity/news-shogakukan-id-leak/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "jiji.com",
+    "identifier": "不正アクセス",
+    "title": "当社サービスへの 不正アクセス に関するお詫びとご報告：時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=000000094.000161935&g=prt"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "k-tai.watch.impress.co.jp",
+    "identifier": "不正アクセス",
+    "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される - ケータイ Watch",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "不正アクセス",
+    "title": "社内と関係機関の個人情報192件流出 不正アクセス 受け、本四高速（山陽新聞デジタル）",
+    "url": "https://news.yahoo.co.jp/articles/6ded20554b751702cc1d9c5bcecf6d82d1847a68"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nagasaki-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "グーグルＡＩのコード盗難 従業員認証悪用で侵入 - 長崎新聞 2026/12/30 [18:54] 公開",
+    "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=5cca2cb67f0142ce82a6b9090d993127"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-30",
     "time": null,
     "organization": "yomiuri.co.jp",
