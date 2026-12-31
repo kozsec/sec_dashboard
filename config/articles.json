@@ -61,5 +61,14 @@
     "middle_category": "経営戦略",
     "minor_category": "分析手法",
     "last_updated": "2026/12/31"
+  },
+  {
+    "title": "スパン・オブ・コントロール",
+    "description": "管理者の管理範囲、狭い場合・広い場合の特徴、適切な管理範囲を左右する要因と組織設計",
+    "url": "./article/span-of-control/index.html",
+    "major_category": "Business",
+    "middle_category": "運営管理",
+    "minor_category": "組織",
+    "last_updated": "2026/12/31"
   }
 ]
