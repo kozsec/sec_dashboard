@@ -36,6 +36,11 @@ fetch("./config/articles.json")
             link.textContent = article.title;
             main.appendChild(link);
 
+            const updated = document.createElement("span");
+            updated.className = "article-updated";
+            updated.textContent = `（最終更新：${article.last_updated || "未確認"}）`;
+            main.appendChild(updated);
+
             if (article.description) {
                 const description = document.createElement("span");
                 description.className = "article-description";
@@ -43,10 +48,6 @@ fetch("./config/articles.json")
                 main.appendChild(description);
             }
 
-            const updated = document.createElement("span");
-            updated.className = "article-updated";
-            updated.textContent = `（最終更新：${article.last_updated || "未確認"}）`;
-            main.appendChild(updated);
             item.appendChild(main);
             parent.appendChild(item);
         }
@@ -83,7 +84,12 @@ fetch("./config/articles.json")
                 domains.get(domain).get(middle).get(minor).push(article);
             });
 
-            [...domains.keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach(domain => {
+            [...domains.keys()].sort((a, b) => a.localeCompare(b, "ja")).forEach((domain, index) => {
+                if (index > 0) {
+                    const divider = document.createElement("div");
+                    divider.className = "article-domain-divider";
+                    results.appendChild(divider);
+                }
                 const heading = document.createElement("h1");
                 heading.className = "article-domain-heading";
                 heading.textContent = domain;
