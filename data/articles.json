@@ -307,6 +307,105 @@
   },
   {
     "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "asahi.com",
+    "identifier": "情報漏洩",
+    "title": "グーグルに不正アクセス、「ジェミニ」のコード流出 顧客 情報 は無事 - 朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVD01343VD0SFVU3FYM.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "日鉄ソリューションズ、採用 情報 の配信登録者の個人 情報 が 漏洩",
+    "url": "https://www.nikkei.com/article/DGXZQOUC311LR0R31C26A2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "kn.itmedia.co.jp",
+    "identifier": "情報漏洩",
+    "title": "情報漏えい 、半数超がクラウドサービス経由 10月以降に広がった「飛び火リスク」",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004481/"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "media-innovation.jp",
+    "identifier": "情報漏洩",
+    "title": "ミンカブ、法人向け金融 情報 サービスで不正アクセス ID・パスワード約28万件流出",
+    "url": "https://media-innovation.jp/article/2026/12/31/144349.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏洩",
+    "title": "「E:N BASE」の施設利用システムに不正アクセス…29人分の個人 情報 流出の可能性 不審な ...",
+    "url": "https://news.yahoo.co.jp/articles/297d15c51dbde6c60665a0614726ddf4c6969c83"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "ceoeconomy.com",
+    "identifier": "ランサムウェア",
+    "title": "PaperCut、印刷管理ソフトの脆弱性7件に緊急パッチ ハッカーがゼロデイ連鎖悪用",
+    "url": "https://ceoeconomy.com/jp/article/papercut-patches-seven-flaws-in-print-software-after-hackers-chained-zero-days"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "網走バスHP、閲覧障害 外部サーバーに不正アクセス 運行 情報 はXで公表 - 47NEWS",
+    "url": "https://www.47news.jp/15456845.html"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "情報漏えい",
+    "title": "マツダ 社内システムに不正アクセス １万件超の個人 情報漏えい の可能性 - au Webポータル",
+    "url": "https://article.auone.jp/48f18efc-b866-402a-b1b7-c8c440e5198a"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "tokyo-np.co.jp",
+    "identifier": "不正アクセス",
+    "title": "個人情報流出の「見舞金」の金額、納得できる？ 免許証の漏えいでも企業により差も…救済の ...",
+    "url": "https://www.tokyo-np.co.jp/article/538334"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "不正アクセス",
+    "title": "グーグルのAIコードがサイバー攻撃で外部に流出 改ざんの形跡はなし - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3191021?device=smartphone&display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2026-12-31",
+    "time": null,
+    "organization": "togetter.com",
+    "identifier": "ランサムウェア",
+    "title": "「全員メジャーリーグで4番打てるのでは」2026年の国内セキュリティ事件で打線組んだら - Togetter",
+    "url": "https://togetter.com/li/2792881"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-30",
     "time": null,
     "organization": "yomiuri.co.jp",
@@ -14812,554 +14911,5 @@
     "identifier": "情報漏洩",
     "title": "ほぼ全国民が 情報 流出の被害者…生成AIの攻撃から身を守るため - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/154fe5ac04e5e8ee40beea69361122eb6322aa8f"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.yahoo.co.jp",
-    "identifier": "不正アクセス",
-    "title": "ＮＴＴデータ、京都銀に提供するローン申し込みサイトに 不正アクセス …１万６６４人分の情報 ...",
-    "url": "https://news.yahoo.co.jp/articles/5f30abfe388a8efcc9b2370287025705ead94cf8"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "dailyshincho.jp",
-    "identifier": "情報漏洩",
-    "title": "楽天証券の 情報漏洩 、集団訴訟に5万人超が参加…賠償請求は「1人5万円以上」？ それでも残る ...",
-    "url": "https://www.dailyshincho.jp/article/2026/12030459/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.yahoo.co.jp",
-    "identifier": "不正アクセス",
-    "title": "グーグル、Androidで詐欺電話や 不正アクセス への対策を強化（ケータイ Watch） - Yahoo!ニュース",
-    "url": "https://news.yahoo.co.jp/articles/db2c1961b60e95d872dd2f41a1424c6d1f9f3d22"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "okinawatimes.co.jp",
-    "identifier": "サイバー攻撃",
-    "title": "サイバー攻撃 の防御AI導入へ オープンAI | 沖縄タイムス＋プラス",
-    "url": "https://www.okinawatimes.co.jp/articles/-/1979775"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "es.tradingview.com",
-    "identifier": "サイバー攻撃",
-    "title": "各中央銀行、国際決済システムへの サイバー攻撃 懸念＝調査報告書 - TradingView",
-    "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47D05F:0/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "newsweekjapan.jp",
-    "identifier": "サイバー攻撃",
-    "title": "各中央銀行、国際決済システムへの サイバー攻撃 懸念＝調査報告書 | ニューズウィーク日本版 ...",
-    "url": "https://www.newsweekjapan.jp/articles/-/341972?display=b"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "サイバー攻撃",
-    "title": "英国の最難関 サイバー 防衛試験、米OpenAI最新モデルは5時間で突破",
-    "url": "https://www.nikkei.com/article/DGXZQOUB02CYR0S6A201C2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "novaist.jp",
-    "identifier": "サイバー攻撃",
-    "title": "カナダ政府にAI利用とみられる サイバー攻撃 輸出管理システムの約12万5000文書に影響",
-    "url": "https://novaist.jp/articles/canada-ai-cyberattack-data/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "tokyo-np.co.jp",
-    "identifier": "サイバー攻撃",
-    "title": "サイバー攻撃 「災害同様に対策」 小池東京知事、民泊条例検討表明 - 東京新聞",
-    "url": "https://www.tokyo-np.co.jp/article/531964"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "finance.biggo.jp",
-    "identifier": "サイバー攻撃",
-    "title": "カナダ政府網にAI 攻撃 、輸出許可システムから12万5000件流出 首相が認める",
-    "url": "https://finance.biggo.jp/news/3d89f060-7d76-4382-90b6-327bb87e9132"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "itmedia.co.jp",
-    "identifier": "サイバー攻撃",
-    "title": "全国の警察に「 サイバー 被害110番」 企業向け通報窓口、専門人材が受け付け - ITmedia NEWS",
-    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003615/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "prtimes.jp",
-    "identifier": "情報漏洩",
-    "title": "情報漏洩 ・脆弱性調査を25％OFFで提供するキャンペーンを開始 | 株式会社SMSデータテックの ...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000021.000136419.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "NVIDIAフアンCEO「機密 情報 の 漏洩 はない」 米議会で証言 - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOGN013JO0R01C26A2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "newsdig.tbs.co.jp",
-    "identifier": "情報漏洩",
-    "title": "郵便局で別の男性社員も居住者 情報 を探偵へ 漏洩 社員調査で判明し日本郵便が謝罪 ...",
-    "url": "https://newsdig.tbs.co.jp/articles/-/3126242?page=2"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "newsdig.tbs.co.jp",
-    "identifier": "情報漏洩",
-    "title": "ふるさと納税で約3万8000人分の個人 情報漏洩 か 受託業者に不正アクセス 熊本県",
-    "url": "https://newsdig.tbs.co.jp/articles/rkk/3127191"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "asahi.com",
-    "identifier": "情報漏洩",
-    "title": "ニュース検定 申込者53万件の 情報漏洩 システムに不正アクセス - 朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "japan.cnet.com",
-    "identifier": "情報漏えい",
-    "title": "ビューカードに不正アクセス、個人 情報 4838件が 漏えい 会員サイト・アプリ停止 - CNET Japan",
-    "url": "https://japan.cnet.com/article/35255720/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "kyoto-np.co.jp",
-    "identifier": "情報漏えい",
-    "title": "富国生命、最大５２万人 情報漏えい ｜全国の記事 - 京都新聞",
-    "url": "https://www.kyoto-np.co.jp/articles/biz/1837229"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "47news.jp",
-    "identifier": "情報漏えい",
-    "title": "【速報】ニュース検定申込者 情報 約53万件 漏えい - 47NEWS",
-    "url": "https://www.47news.jp/15320341.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "newsdig.tbs.co.jp",
-    "identifier": "情報漏えい",
-    "title": "県有施設で利用者の個人 情報漏えい 2施設合わせて48件 指定管理者のシステムに不正アクセス 山口",
-    "url": "https://newsdig.tbs.co.jp/articles/-/3129458"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "富国生命、顧客 情報 52万件 漏洩 の恐れ 不正アクセスで口座番号や住所",
-    "url": "https://www.nikkei.com/article/DGXZQOUB026YT0S6A201C2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.livedoor.com",
-    "identifier": "情報漏洩",
-    "title": "タイムズカー 個人 情報漏洩 に対するお見舞金の受取方法を公表 12月 1日から順次案内",
-    "url": "https://news.livedoor.com/topics/detail/32949823/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "topics.smt.docomo.ne.jp",
-    "identifier": "ランサムウェア",
-    "title": "全国の都道府県警察に、法人からのサイバー攻撃被害通報を受け付ける「サイバー被害110番」開設",
-    "url": "https://topics.smt.docomo.ne.jp/amp/article/internet_watch/trend/internet_watch-2160954"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.yahoo.co.jp",
-    "identifier": "ランサムウェア",
-    "title": "ZOZOが不正アクセスで個人情報漏えいの可能性。EC事業者が明日から見直すべき「4つの ...",
-    "url": "https://news.yahoo.co.jp/articles/92c175aea682341d96b68083639c1685644b371c/images/001"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "gamewith.jp",
-    "identifier": "ランサムウェア",
-    "title": "『うちの ランサムウェア がこんなに可愛いわけがない！？』のゲーム紹介【最新情報まとめ】",
-    "url": "https://gamewith.jp/gamedb/19378"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "dreamnews.jp",
-    "identifier": "ランサムウェア",
-    "title": "AIを活用したサイバー防御、 ランサムウェア 対策、重要インフラのセキュリティが新たなビジネス ...",
-    "url": "https://www.dreamnews.jp/press/0000370684"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "jiji.com",
-    "identifier": "情報漏洩",
-    "title": "USBを挿すだけで始められる 情報漏洩 対策の\"最後の砦\"。手元のUSBが\"鍵\"になり - 時事通信",
-    "url": "https://www.jiji.com/jc/article?k=000000005.000085413&g=prt"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "NTTデータ、京都銀行向けサイトで個人 情報漏洩 マイナンバー画像も",
-    "url": "https://www.nikkei.com/article/DGXZQOUC029150S6A201C2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "act1.co.jp",
-    "identifier": "不正アクセス",
-    "title": "MBSの素材搬入システム「MBSFLight」に海外から 不正アクセス 放送業務関係者の個人情報約 ...",
-    "url": "https://act1.co.jp/2026-12-02-02/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.ntv.co.jp",
-    "identifier": "不正アクセス",
-    "title": "山口きらら博記念公園や県立下関武道館で利用者の個人情報漏えい確認～施設運営管理 ...",
-    "url": "https://news.ntv.co.jp/category/society/kre8054e3c375f4bf3bf14304173f79145"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "watch.impress.co.jp",
-    "identifier": "不正アクセス",
-    "title": "ビューカードに 不正アクセス 個人情報4838件漏えい アプリ停止 - Impress Watch",
-    "url": "https://www.watch.impress.co.jp/docs/news/2161205.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "city.himeji.lg.jp",
-    "identifier": "不正アクセス",
-    "title": "大和工業アリーナ姫路における個人情報漏えいの可能性について",
-    "url": "https://www.city.himeji.lg.jp/sangyo/0000034861.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.yahoo.co.jp",
-    "identifier": "不正アクセス",
-    "title": "ビューカードに 不正アクセス 、個人情報4838件が流出 会員サイトとアプリを停止 - Yahoo!ニュース",
-    "url": "https://news.yahoo.co.jp/articles/480be15fded3925a2c1f43638b7d2f187c9b7a8b"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "venture-solution.jp",
-    "identifier": "サイバー攻撃",
-    "title": "英FTが日本の サイバー攻撃 被害報告件数は人口当たりで米国超えと報道",
-    "url": "https://venture-solution.jp/security/cs-119254/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "サイバー攻撃",
-    "title": "サイバー攻撃 多発でIT大手4社が対策事業強化、富士通は商談倍増",
-    "url": "https://www.nikkei.com/article/DGXZQOUC260PI0W6A121C2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "afpbb.com",
-    "identifier": "サイバー攻撃",
-    "title": "世界はAIの「転換点」に、英首相が警告 省庁への サイバー攻撃 受け - AFPBB News",
-    "url": "https://www.afpbb.com/articles/-/3665097"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "企業の不正アクセス、原因はほとんど「技術以前、ガバナンスの問題」 - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOUA304T20Q6A131C2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "情報漏洩 の楽天証券、顧客が他社に億円単位の移管 新事業延期で成長に影",
-    "url": "https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "predge.jp",
-    "identifier": "ランサムウェア",
-    "title": "『外部公開IT資産を狙う ランサムウェア 』というテーマのウェビナーを開催 | PR EDGE",
-    "url": "https://predge.jp/pr/367084/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "xtech.nikkei.com",
-    "identifier": "サイバー攻撃",
-    "title": "最先端AIによる サイバー攻撃 、NTTは通信サービス停止の選択肢も提起 | 日経クロステック ...",
-    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00687/113000262/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "kyoto-np.co.jp",
-    "identifier": "サイバー攻撃",
-    "title": "カナダ政府に サイバー攻撃 - 京都新聞",
-    "url": "https://www.kyoto-np.co.jp/articles/-/1836403"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "jiji.com",
-    "identifier": "サイバー攻撃",
-    "title": "カナダ政府に サイバー攻撃 一部データ流出、ＡＩ悪用懸念 - 時事通信",
-    "url": "https://www.jiji.com/jc/article?k=2026120200150&g=int"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "internet.watch.impress.co.jp",
-    "identifier": "サイバー攻撃",
-    "title": "全国の都道府県警察に、法人からの サイバー攻撃 被害通報を受け付ける「サイバー被害110番」開設",
-    "url": "https://internet.watch.impress.co.jp/docs/news/2160954.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nnn.co.jp",
-    "identifier": "情報漏えい",
-    "title": "「2026年の 情報漏えい から学ぶ！企業が今見直したい3つのセキュリティ対策」セミナーを ...",
-    "url": "https://www.nnn.co.jp/articles/-/838701"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "toyokeizai.net",
-    "identifier": "不正アクセス",
-    "title": "NTTドコモは値上げに見合う通信品質を取り戻せるか､ 不正アクセス と障害続発で問われる経営姿勢",
-    "url": "https://toyokeizai.net/articles/-/966347?display=b"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "unitis.jp",
-    "identifier": "不正アクセス",
-    "title": "2026年10月 セキュリティインシデントニュースまとめ 良品計画、ソースネクスト - UNITIS",
-    "url": "https://unitis.jp/articles/25479/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "jcp-yokohama.com",
-    "identifier": "サイバー攻撃",
-    "title": "横浜市民の個人情報をAI 攻撃 から守れ！横浜市の最高情報セキュリティ責任者に申し入れました！",
-    "url": "https://jcp-yokohama.com/archives/43516"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "finance.biggo.jp",
-    "identifier": "サイバー攻撃",
-    "title": "クラウドストライクのカーツCEO、AIが「破壊を民主化」と警告― サイバー攻撃 コストが防御側に ...",
-    "url": "https://finance.biggo.jp/news/d853a7e7865a84f7"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.yahoo.co.jp",
-    "identifier": "情報漏洩",
-    "title": "《陸自出身のサイバーセキュリティ専門家が警鐘》スマホの位置 情報 が 漏洩 し幹部自衛官の動線が ...",
-    "url": "https://news.yahoo.co.jp/articles/98ea492af54d44de9e503dbde7ead96406e53485"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.infoseek.co.jp",
-    "identifier": "情報漏洩",
-    "title": "帯広郵便局の顧客 情報漏洩 で日本郵便が謝罪会見 別の男性局員による新たな 情報漏洩 も判明",
-    "url": "https://news.infoseek.co.jp/article/htb_1500420834336506285/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "情報漏洩 時、有人電話窓口24時間以内に開設 アルティウスリンク - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOUC014D20R01C26A2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.infoseek.co.jp",
-    "identifier": "不正アクセス",
-    "title": "日経新聞、個人情報6353件流出か 不正アクセス の調査結果を公表 - Infoseek",
-    "url": "https://news.infoseek.co.jp/article/asciijp_4456478/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "cybersecurity-jp.com",
-    "identifier": "不正アクセス",
-    "title": "IIJのISP向けメール基盤に 不正アクセス 、最大30万9342件の情報漏えいの可能性",
-    "url": "https://cybersecurity-jp.com/news/119191"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "s.netsecurity.ne.jp",
-    "identifier": "不正アクセス",
-    "title": "異常な予約データの登録で 不正アクセス が発覚、「モスのネット注文」で最大10万件漏えいの可能性",
-    "url": "https://s.netsecurity.ne.jp/article/2026/12/02/56947.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "scan.netsecurity.ne.jp",
-    "identifier": "情報漏えい",
-    "title": "エポスカード利用者の個人 情報 が 漏えい ～ 丸井グループが利用するマーケティング支援ツール ...",
-    "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "scan.netsecurity.ne.jp",
-    "identifier": "情報漏えい",
-    "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件 漏えい の可能性",
-    "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "news.yahoo.co.jp",
-    "identifier": "情報漏えい",
-    "title": "島根県松江市、市税滞納の内部文書が 漏えい 個人 情報 ややり取り、ブログで閲覧可能に 職員全員 ...",
-    "url": "https://news.yahoo.co.jp/articles/23c7af5ecb83a0fc642bd7b35eb6cc78d2811e27"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "サイバー攻撃",
-    "title": "中国 サイバー攻撃 は「未知の破壊力」 台湾グレーゾーン事態、危機が連鎖 - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOUA231G00T21C26A1000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "nikkei.com",
-    "identifier": "情報漏洩",
-    "title": "「食べチョク」のビビッドガーデン、顧客 情報 など 漏洩 不正アクセスで - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOUC014AP0R01C26A2000000/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "rocketnews24.com",
-    "identifier": "情報漏洩",
-    "title": "次期リストラ候補一覧が流出!? カードゲーム「 情報漏洩 」を買ってみたが、ルールに自信がない ...",
-    "url": "https://rocketnews24.com/2026/12/02/2870443/"
-  },
-  {
-    "source": "Web",
-    "date": "2026-12-02",
-    "time": null,
-    "organization": "asahi.com",
-    "identifier": "情報漏洩",
-    "title": "個人 情報漏洩 、そのとき、わが社は? 不正アクセス相次ぎ相談も急増 - 朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVD11TJYVD1OIPE004M.html"
   }
 ]
