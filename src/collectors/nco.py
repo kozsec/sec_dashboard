@@ -33,6 +33,13 @@ def fetch_nco():
         headers=HEADERS
     )
 
+    if response.status_code == 404:
+        print(
+            f"NCO CSV is not published yet: {csv_url}. "
+            "Skipping NCO collection."
+        )
+        return []
+
     response.raise_for_status()
     response.encoding = "utf-8"
 
