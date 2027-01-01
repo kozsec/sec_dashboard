@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>予算制約線 | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+      .concept-box{margin:4mm 0;padding:4mm 5mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;line-height:1.8}
+      .formula-box{margin:4mm 0;padding:5mm;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px}
+      .formula-box strong{display:block;font-size:17pt;color:#244d70;margin:2mm 0}
+      .graph-box{margin:4mm 0;padding:3mm;border:1px solid #d7dee6;border-radius:9px;background:#fff}
+      .graph-box svg{display:block;width:100%;height:auto}
+      .graph-caption{margin:2mm 0 0;font-size:9pt;color:#475569;text-align:center;line-height:1.6}
+      .term-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4mm 0}
+      .term-card{padding:3mm;border:1px solid #d7dee6;border-radius:9px;background:#fff}
+      .term-card strong{display:block;color:#244d70;margin-bottom:1mm}
+      .term-card p{margin:0;font-size:9pt;line-height:1.65}
+      .data-note{margin:3mm 0;padding:3mm 4mm;background:#f8fafc;border:1px solid #d7dee6;border-radius:8px;font-size:9pt;line-height:1.75}
+      .dialogue{margin:4mm 0;padding:3mm 4mm;border:1px solid #d7dee6;border-radius:9px;background:#f8fafc}
+      .dialogue p{margin:2mm 0;font-size:9pt;line-height:1.7}
+      .source-list li{overflow-wrap:anywhere;margin-bottom:2mm}
+      @media(max-width:600px){.term-grid{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">BUSINESS POST</p>
+          <div class="cover-line"></div>
+          <h1>予算制約線</h1>
+          <p class="cover-title">限られた所得で選べる消費の組み合わせ</p>
+          <p class="cover-description">所得と価格から決まる消費の可能範囲を、式とグラフで理解する。</p>
+          <div class="cover-bottom">
+            <span>BUSINESS POST BY KOZ</span><span>Last update: 2027/01/01</span>
+          </div>
+        </header>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">01</span>予算制約線とは</h1>
+          <p class="lead">所得の範囲内で購入できる財の組み合わせ</p>
+        </header>
+        <section class="article-section">
+          <h2>予算制約</h2>
+          <p>　消費者が商品やサービスを購入するとき、使えるお金には限りがあります。所得をすべて消費に使うと仮定した場合、購入できる財の組み合わせには一定の限界があります。この限界を予算制約といいます。</p>
+          <p>　例えば、月に使えるお金が10,000円あり、商品Aと商品Bを購入するとします。Aを多く購入すれば、Bに使えるお金は少なくなります。反対にBを多く購入すれば、Aに使えるお金は少なくなります。</p>
+          <h2>予算制約線（Budget Line）</h2>
+          <p>　予算制約線は、所得をすべて使い切ることができる財の組み合わせを示す直線です。線上の組み合わせは予算をちょうど使い切り、線の内側（原点側）は所得の範囲内、線の外側は予算を超える組み合わせを表します。</p>
+          <div class="graph-box">
+            <svg viewBox="0 0 520 330" role="img" aria-label="予算制約線と購入可能な範囲の図">
+              <defs><marker id="arrow-a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#334155" stroke-width="1.2"/></marker></defs>
+              <path d="M65 270 L65 35 M65 270 L480 270" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow-a)"/>
+              <path d="M65 270 L65 70 L420 270 Z" fill="#dbeafe" opacity=".8"/>
+              <path d="M65 70 L420 270" stroke="#2563eb" stroke-width="3" fill="none"/>
+              <path d="M65 70 L65 270 L420 270" stroke="#94a3b8" stroke-dasharray="4 4" fill="none"/>
+              <text x="52" y="55" text-anchor="end" font-size="13" fill="#334155">Y財</text>
+              <text x="480" y="291" text-anchor="end" font-size="13" fill="#334155">X財</text>
+              <text x="54" y="290" text-anchor="end" font-size="11" fill="#475569">0</text>
+              <text x="65" y="57" text-anchor="middle" font-size="12" fill="#2563eb">M / Pᵧ</text>
+              <text x="420" y="290" text-anchor="middle" font-size="12" fill="#2563eb">M / Pₓ</text>
+              <text x="235" y="145" font-size="13" fill="#1d4ed8" font-weight="bold">予算制約線</text>
+              <text x="170" y="230" font-size="12" fill="#1e40af">購入可能な範囲</text>
+              <text x="300" y="75" font-size="12" fill="#64748b">予算を超える範囲</text>
+            </svg>
+            <p class="graph-caption">予算制約線上は所得を使い切る組み合わせ。原点側は予算内で購入できる範囲。</p>
+          </div>
+          <h2>予算制約線の基本式</h2>
+          <div class="formula-box">
+            <strong>M = PₓX + PᵧY</strong>
+            <span>所得 ＝ X財への支出 ＋ Y財への支出</span>
+          </div>
+          <div class="term-grid">
+            <div class="term-card"><strong>M（所得）</strong><p>消費に使える金額。</p></div>
+            <div class="term-card"><strong>Pₓ・Pᵧ（価格）</strong><p>X財とY財それぞれの単価。</p></div>
+            <div class="term-card"><strong>X・Y（数量）</strong><p>購入するX財とY財の数量。</p></div>
+            <div class="term-card"><strong>予算制約線</strong><p>所得をすべて使い切る数量の組み合わせ。</p></div>
+          </div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">02</span>切片と傾き</h1>
+          <p class="lead">所得と価格が予算制約線の位置・角度を決める</p>
+        </header>
+        <section class="article-section">
+          <h2>縦軸・横軸との交点（切片）</h2>
+          <p>　予算制約線が縦軸と交わる点は、所得をすべてY財の購入に使った場合の数量です。横軸との交点は、所得をすべてX財の購入に使った場合の数量です。</p>
+          <div class="formula-box">
+            <strong>縦軸の切片：M / Pᵧ</strong>
+            <strong>横軸の切片：M / Pₓ</strong>
+          </div>
+          <p>　例えば、所得が1,000円、X財の価格が100円、Y財の価格が200円の場合、X財だけなら10個、Y財だけなら5個購入できます。</p>
+          <div class="data-note">X財の最大購入数量：1,000 ÷ 100 ＝ 10個<br>Y財の最大購入数量：1,000 ÷ 200 ＝ 5個</div>
+          <h2>予算制約線の傾き</h2>
+          <p>　予算制約式をYについて整理すると、次のようになります。</p>
+          <div class="formula-box"><strong>Y = M / Pᵧ − (Pₓ / Pᵧ)X</strong></div>
+          <p>　傾きは −Pₓ / Pᵧ です。X財を1単位多く購入するためには、その分の支出を補うためにY財をどれだけ減らす必要があるかを示します。つまり、2つの財の相対価格を表しています。</p>
+          <div class="concept-box"><strong>押さえるポイント</strong><br>切片は所得と各財の価格によって決まり、傾きは2つの財の価格比によって決まる。</div>
+          <div class="dialogue">
+            <p>社長「予算制約線の傾きが急なら、Y財をたくさん買えるということかね？」</p>
+            <p>社員「いいえ。傾きの絶対値が大きいほど、X財を1単位増やすために諦めるY財の量が多いということです。」</p>
+            <p>社長「なるほど。傾きまで見栄を張っても、予算は増えないわけだ。」</p>
+          </div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">03</span>所得が変化した場合</h1>
+          <p class="lead">価格が一定なら、予算制約線は平行移動する</p>
+        </header>
+        <section class="article-section">
+          <h2>所得が増加した場合</h2>
+          <p>　X財とY財の価格が変わらず、所得だけが増加すると、どちらの財も以前より多く購入できるようになります。縦軸・横軸の切片がともに大きくなり、予算制約線は外側へ平行移動します。</p>
+          <h2>所得が減少した場合</h2>
+          <p>　反対に所得が減少すると、購入できる数量が減るため、両方の切片が小さくなります。予算制約線は原点に近づく方向へ平行移動します。</p>
+          <div class="graph-box">
+            <svg viewBox="0 0 520 315" role="img" aria-label="所得の増減による予算制約線の平行移動">
+              <path d="M55 260 L55 30 M55 260 L480 260" stroke="#334155" stroke-width="1.5" fill="none"/>
+              <path d="M55 65 L405 260" stroke="#2563eb" stroke-width="3" fill="none"/>
+              <path d="M55 115 L315 260" stroke="#64748b" stroke-width="2.5" fill="none"/>
+              <path d="M55 165 L225 260" stroke="#94a3b8" stroke-width="2.5" fill="none"/>
+              <text x="65" y="53" font-size="12" fill="#2563eb">所得増加</text>
+              <text x="65" y="105" font-size="12" fill="#475569">当初</text>
+              <text x="65" y="155" font-size="12" fill="#64748b">所得減少</text>
+              <text x="15" y="30" font-size="12" fill="#334155">Y財</text>
+              <text x="480" y="280" font-size="12" text-anchor="end" fill="#334155">X財</text>
+              <text x="260" y="120" font-size="12" fill="#2563eb">外側へ平行移動</text>
+              <text x="205" y="220" font-size="12" fill="#64748b">内側へ</text>
+            </svg>
+            <p class="graph-caption">価格比が変わらないため傾きは一定。所得の増減に応じて平行移動する。</p>
+          </div>
+          <div class="concept-box"><strong>試験での着眼点</strong><br>所得だけが変化し、財の価格が一定であれば、予算制約線は平行移動する。所得増加は外側、所得減少は内側への移動である。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">04</span>財の価格が変化した場合</h1>
+          <p class="lead">一方の財の価格が変わると、予算制約線は回転する</p>
+        </header>
+        <section class="article-section">
+          <h2>X財の価格が変化した場合</h2>
+          <p>　所得とY財の価格が一定で、X財の価格が下がると、X財をより多く購入できるようになります。横軸の切片は右へ移動しますが、Y財だけを購入する場合の数量は変わらないため、縦軸の切片を中心に予算制約線が外側へ回転します。</p>
+          <p>　X財の価格が上がった場合は、横軸の切片が左へ移動し、縦軸の切片を中心に内側へ回転します。</p>
+          <div class="graph-box">
+            <svg viewBox="0 0 520 315" role="img" aria-label="X財の価格変化による予算制約線の回転">
+              <path d="M55 260 L55 30 M55 260 L480 260" stroke="#334155" stroke-width="1.5" fill="none"/>
+              <path d="M55 65 L405 260" stroke="#2563eb" stroke-width="3" fill="none"/>
+              <path d="M55 65 L300 260" stroke="#64748b" stroke-width="2.5" fill="none"/>
+              <path d="M55 65 L225 260" stroke="#94a3b8" stroke-width="2.5" fill="none"/>
+              <circle cx="55" cy="65" r="4" fill="#334155"/>
+              <text x="67" y="52" font-size="12" fill="#334155">縦軸の切片は一定</text>
+              <text x="410" y="250" font-size="12" fill="#2563eb">X財の価格低下</text>
+              <text x="300" y="280" font-size="12" fill="#475569">当初</text>
+              <text x="220" y="300" font-size="12" fill="#64748b">価格上昇</text>
+              <text x="15" y="30" font-size="12" fill="#334155">Y財</text>
+              <text x="480" y="280" font-size="12" text-anchor="end" fill="#334155">X財</text>
+            </svg>
+            <p class="graph-caption">X財の価格が変化すると、Y財の切片を固定したまま横軸側が動く。</p>
+          </div>
+          <h2>Y財の価格が変化した場合</h2>
+          <p>　Y財の価格が下がると、Y財をより多く購入できるため、縦軸の切片が上へ移動します。横軸の切片は変わらず、予算制約線は横軸の切片を中心に外側へ回転します。価格が上がれば反対に内側へ回転します。</p>
+          <div class="term-grid">
+            <div class="term-card"><strong>価格低下</strong><p>その財の最大購入数量が増加し、該当する軸の切片が外側へ移動。</p></div>
+            <div class="term-card"><strong>価格上昇</strong><p>その財の最大購入数量が減少し、該当する軸の切片が原点側へ移動。</p></div>
+          </div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header">
+          <h1><span class="chapter-number">05</span>無差別曲線との関係</h1>
+          <p class="lead">予算制約のもとで、消費者はどの組み合わせを選ぶか</p>
+        </header>
+        <section class="article-section">
+          <h2>無差別曲線</h2>
+          <p>　無差別曲線は、消費者にとって同じ効用（満足度）をもたらす財の組み合わせを結んだ曲線です。一般に、右下がりで原点に対して凸の形をとります。</p>
+          <h2>消費者の最適選択</h2>
+          <p>　消費者は予算制約の範囲内で、できるだけ高い効用を得ようとします。一般的な内点解では、予算制約線と到達可能な最も高い無差別曲線が接する点が最適な消費の組み合わせになります。</p>
+          <div class="graph-box">
+            <svg viewBox="0 0 520 330" role="img" aria-label="予算制約線と無差別曲線の接点">
+              <path d="M55 275 L55 30 M55 275 L480 275" stroke="#334155" stroke-width="1.5" fill="none"/>
+              <path d="M55 65 L405 275" stroke="#2563eb" stroke-width="3" fill="none"/>
+              <path d="M95 90 C145 130 220 205 330 235" stroke="#0f766e" stroke-width="2.5" fill="none"/>
+              <path d="M130 45 C190 105 270 180 390 205" stroke="#94a3b8" stroke-width="2.5" fill="none"/>
+              <circle cx="245" cy="179" r="4.5" fill="#dc2626"/>
+              <path d="M245 179 L245 275 M55 179 L245 179" stroke="#94a3b8" stroke-dasharray="4 4"/>
+              <text x="260" y="170" font-size="12" fill="#dc2626">最適選択点</text>
+              <text x="335" y="240" font-size="12" fill="#0f766e">無差別曲線</text>
+              <text x="315" y="95" font-size="12" fill="#64748b">より高い効用</text>
+              <text x="15" y="30" font-size="12" fill="#334155">Y財</text>
+              <text x="480" y="295" font-size="12" text-anchor="end" fill="#334155">X財</text>
+              <text x="270" y="290" font-size="11" fill="#475569">予算制約線</text>
+            </svg>
+            <p class="graph-caption">概念図。一般的な内点解では、予算制約線と無差別曲線の接点が最適選択となる。</p>
+          </div>
+          <p>　この接点では、無差別曲線の傾き（限界代替率）と予算制約線の傾き（相対価格）が一致します。ただし、財の消費量がゼロとなる端点解などでは、接点にならない場合もあります。</p>
+          <div class="concept-box"><strong>まとめ</strong><br>予算制約線は「購入できる範囲」を示し、無差別曲線は「消費者の好み」を示す。両者を組み合わせることで、限られた所得のもとでの消費者の最適選択を分析できる。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1>参考資料</h1></header>
+        <section class="article-section">
+          <h2>参考資料</h2>
+          <ul class="source-list">
+            <li>OpenStax, <i>Principles of Economics 3e</i>, “How Changes in Income and Prices Affect Consumption Choices.” <a href="https://openstax.org/books/principles-economics-3e/pages/6-2-how-changes-in-income-and-prices-affect-consumption-choices" target="_blank" rel="noopener">解説ページ</a></li>
+            <li>OpenStax, <i>Principles of Economics 3e</i>, “The Consumer’s Budget Constraint.” <a href="https://openstax.org/books/principles-economics-3e/pages/6-1-consumption-choices" target="_blank" rel="noopener">解説ページ</a></li>
+          </ul>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+      </article>
+    </main>
+  </body>
+</html>
