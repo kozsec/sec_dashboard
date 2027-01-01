@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ピッチタイム | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+      .concept-box{margin:4mm 0;padding:4mm 5mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;line-height:1.8}
+      .data-note{margin:3mm 0;padding:3mm 4mm;background:#f8fafc;border:1px solid #d7dee6;border-radius:8px;font-size:9pt;line-height:1.75}
+      .source-list li{overflow-wrap:anywhere;margin-bottom:2mm}
+      table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:9pt}
+      th,td{border:1px solid #cbd5e1;padding:2.5mm;text-align:left;vertical-align:top}
+      th{background:#eef3f7}
+    </style>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+          <h1>ピッチタイム</h1>
+          <p class="cover-title">一定数量を生産・搬送する時間間隔</p>
+          <p class="cover-description">タクトタイムとの関係や計算方法を理解し、生産現場の進捗管理に活用する考え方を解説します。</p>
+          <div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2027/01/01</span></div>
+        </header>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">01</span>ピッチタイムとは</h1><p class="lead">生産の進み具合を一定の間隔で管理する考え方です</p></header>
+        <section class="article-section">
+
+          <h2>ピッチタイムの意味</h2>
+          <p>　ピッチタイムは、生産ラインにおいて、一定数量の製品を完成させたり、次の工程・出荷場所へ送り出したりする時間間隔を表す考え方です。生産の進捗を一定のリズムで把握し、計画と実績のずれを確認するために使われます。</p>
+          <p>　製造現場では、製品を1個ずつ管理するだけでなく、箱や台車などにまとめた数量を単位として生産・搬送することがあります。その場合、1個当たりの生産ペースを、まとまった数量の管理間隔に換算すると、現場で扱いやすくなります。</p>
+          <h2>タクトタイムとの関係</h2>
+          <p>　タクトタイムは、顧客の需要を満たすために、製品を何秒・何分に1個のペースで生産する必要があるかを示す時間です。ピッチタイムは、タクトタイムを基準に、一定数量を扱う場合の時間間隔として設定されます。</p>
+          <div class="data-note"><strong>基本的な計算</strong><br>ピッチタイム ＝ タクトタイム × まとめる数量</div>
+          <div class="concept-box"><strong>例</strong><br>タクトタイムが1分／個で、10個を1単位として扱う場合、ピッチタイムは10分です。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">02</span>計算例と使い方</h1><p class="lead">数量単位に合わせて生産のリズムを管理します</p></header>
+        <section class="article-section">
+
+          <h2>計算例</h2>
+          <p>　ある工場では、1日の実稼働時間が7時間、顧客からの必要数量が420個であるとします。タクトタイムは、420分÷420個＝1分／個です。</p>
+          <p>　製品を20個ずつ箱詰めして出荷する場合、ピッチタイムは1分×20個＝20分となります。つまり、20分ごとに20個を完成させ、次の単位へ引き渡すペースが目安になります。</p>
+          <table><thead><tr><th>項目</th><th>値</th></tr></thead><tbody><tr><td>実稼働時間</td><td>420分</td></tr><tr><td>必要数量</td><td>420個</td></tr><tr><td>タクトタイム</td><td>1分／個</td></tr><tr><td>まとめる数量</td><td>20個</td></tr><tr><td>ピッチタイム</td><td>20分</td></tr></tbody></table>
+          <h2>現場での活用</h2>
+          <p>　ピッチタイムを設定すると、一定の時間ごとに生産数や搬送状況を確認できます。計画した数量に届いていない場合は、設備停止、材料待ち、作業の遅れなどを早期に把握し、原因を調べるきっかけになります。</p>
+          <p>　また、箱詰めや部品補充、工程間搬送の周期をそろえることで、現場の作業や物流を同期させやすくなります。</p>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">03</span>タクトタイム・サイクルタイムとの違い</h1><p class="lead">似た時間指標を混同しないことが大切です</p></header>
+        <section class="article-section">
+
+          <table><thead><tr><th>用語</th><th>意味</th><th>基準</th></tr></thead><tbody>
+            <tr><td>タクトタイム</td><td>需要を満たすために必要な生産間隔</td><td>顧客需要と実稼働時間</td></tr>
+            <tr><td>サイクルタイム</td><td>実際に製品1個を作るのにかかる時間</td><td>現場の実績</td></tr>
+            <tr><td>ピッチタイム</td><td>一定数量を生産・搬送する時間間隔</td><td>タクトタイムと単位数量など</td></tr>
+          </tbody></table>
+          <h2>サイクルタイムとの比較</h2>
+          <p>　サイクルタイムがタクトタイムより長い場合、需要に対して生産能力が不足する可能性があります。反対に、サイクルタイムが短ければ、需要を満たせる余力が生まれます。ただし、設備停止や段取り替え、不良なども考慮する必要があります。</p>
+          <h2>ピッチタイムを使う際の注意</h2>
+          <p>　ピッチタイムの定義や管理単位は、工場や生産方式によって異なる場合があります。1個単位なのか、箱単位なのか、工程間の搬送単位なのかを明確にしてから比較することが重要です。</p>
+          <div class="concept-box"><strong>整理</strong><br>タクトタイムは「需要から決まる目標ペース」、サイクルタイムは「実際にかかる時間」、ピッチタイムは「一定数量を扱う管理間隔」と捉えると整理できます。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">04</span>生産管理への活用</h1><p class="lead">計画と実績のずれを見つけ、改善につなげます</p></header>
+        <section class="article-section">
+
+          <h2>進捗管理</h2>
+          <p>　一定のピッチタイムごとに完成数量を確認すれば、計画に対する進捗を把握できます。遅れが生じた場合は、どの工程で滞留しているかを調べ、応援配置や作業順序の見直しなどを検討します。</p>
+          <h2>工程間の同期</h2>
+          <p>　前工程と後工程で生産・搬送の周期が大きく異なると、仕掛品が増えたり、後工程が材料待ちになったりします。ピッチタイムを共有することで、工程間の受け渡しを調整しやすくなります。</p>
+          <h2>改善に使う</h2>
+          <p>　ピッチタイムは、単に作業者へ急ぐよう求めるための数字ではありません。実績が目標に届かない場合、作業負荷の偏り、設備能力、品質不良、材料供給などの要因を確認し、仕組みを改善するために使います。</p>
+          <div class="concept-box"><strong>まとめ</strong><br>ピッチタイムは、生産や搬送を一定のリズムで管理するための時間間隔です。管理単位を明確にし、タクトタイムなどと区別して活用します。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">06</span>参考資料</h1><p class="lead"></p></header>
+        <section class="article-section">
+          <h2>参考資料</h2>
+          <ul class="source-list">
+            <li>経済産業省「ものづくり白書」— 製造業の生産性や現場改善に関する背景情報。<a href="https://www.meti.go.jp/report/whitepaper/mono/" target="_blank" rel="noopener">ものづくり白書</a></li>
+            <li>日本能率協会コンサルティング（JMAC）— 生産管理・現場改善に関する解説。<a href="https://www.jmac.co.jp/" target="_blank" rel="noopener">JMAC</a></li>
+            <li>トヨタ自動車「トヨタ生産方式」— 生産の流れや同期化を理解するための参考。<a href="https://global.toyota/jp/company/vision-and-philosophy/production-system/" target="_blank" rel="noopener">トヨタ生産方式</a></li>
+          </ul>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+      </article>
+    </main>
+  </body>
+</html>
