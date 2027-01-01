@@ -1,6 +1,33 @@
 [
   {
     "source": "Web",
+    "date": "2027-01-01",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "Claude チャットタイトル誤共有――企業が確認すべき 情報漏洩 リスクの実態",
+    "url": "https://crystal-method.com/ja/news/anthropic-claude-chat-title-leak-2-5-years/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-01",
+    "time": null,
+    "organization": "crystal-method.com",
+    "identifier": "情報漏洩",
+    "title": "Anthropicプライバシー監査開始——日本企業がAIベンダー選定で確認すべきデータ収集の論点",
+    "url": "https://crystal-method.com/ja/news/anthropic-privacy-audit-data-collection-policy/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-01",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "情報漏洩",
+    "title": "AI主権、Europe2031で描かれた「絶望シナリオ」 日本への教訓は",
+    "url": "https://www.nikkei.com/article/DGXZQOUC104I40Q6A211C2000000/"
+  },
+  {
+    "source": "Web",
     "date": "2026-12-31",
     "time": null,
     "organization": "ceoeconomy.com",

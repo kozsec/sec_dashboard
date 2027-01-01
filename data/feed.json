@@ -2,6 +2,15 @@
   {
     "source": "海外セキュリティベンダー",
     "date": "2027-01-01",
+    "time": "05:00",
+    "organization": "Microsoft Security",
+    "identifier": null,
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+  },
+  {
+    "source": "海外セキュリティベンダー",
+    "date": "2027-01-01",
     "time": "00:00",
     "organization": "Palo Alto Networks Unit 42",
     "identifier": null,
