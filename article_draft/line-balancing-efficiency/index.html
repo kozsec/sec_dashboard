@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>編成効率 | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+      .concept-box{margin:4mm 0;padding:4mm 5mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;line-height:1.8}
+      .data-note{margin:3mm 0;padding:3mm 4mm;background:#f8fafc;border:1px solid #d7dee6;border-radius:8px;font-size:9pt;line-height:1.75}
+      .source-list li{overflow-wrap:anywhere;margin-bottom:2mm}
+      table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:9pt}
+      th,td{border:1px solid #cbd5e1;padding:2.5mm;text-align:left;vertical-align:top}
+      th{background:#eef3f7}
+    </style>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+          <h1>編成効率</h1>
+          <p class="cover-title">生産ラインの作業配分を評価する指標</p>
+          <p class="cover-description">工程ごとの作業時間をもとに編成効率を計算し、ラインバランシングによる改善方法を解説します。</p>
+          <div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2027/01/01</span></div>
+        </header>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">01</span>編成効率とは</h1><p class="lead">作業を工程に割り振ったときの時間的な効率を表します</p></header>
+        <section class="article-section">
+
+          <h2>編成効率の意味</h2>
+          <p>　編成効率は、生産ラインを構成する各工程に作業を割り振ったとき、ライン全体の作業時間が、工程に割り当てられた時間に対してどの程度有効に使われているかを示す指標です。ラインバランシングの良し悪しを評価する際に用いられます。</p>
+          <p>　各工程の作業時間に大きな差があると、作業時間の短い工程では手待ちが発生し、長い工程がライン全体の生産ペースを制約することがあります。作業を適切に分割・配分し、工程間の負荷をそろえることが重要です。</p>
+          <h2>基本的な計算式</h2>
+          <div class="data-note"><strong>編成効率</strong><br>編成効率（％）＝ 各工程の作業時間の合計 ÷（サイクルタイム × 工程数）× 100</div>
+          <p>　分母は、各工程がサイクルタイムいっぱいまで作業した場合に使える時間の合計です。分子は、実際に各工程へ割り当てた作業時間の合計です。</p>
+          <div class="concept-box"><strong>ポイント</strong><br>編成効率が高いほど、工程間の時間的なムダが少なく、作業負荷が均等に配分されている状態に近いと評価できます。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">02</span>編成効率の計算</h1><p class="lead">作業時間の合計と工程数から求めます</p></header>
+        <section class="article-section">
+
+          <h2>計算例</h2>
+          <p>　ある生産ラインで、4つの工程に作業を割り振り、各工程のサイクルタイムを10秒とします。各工程の作業時間が、8秒、9秒、7秒、6秒であった場合、作業時間の合計は30秒です。</p>
+          <div class="data-note"><strong>計算</strong><br>編成効率 ＝ 30 ÷（10 × 4）× 100<br>＝ 75％</div>
+          <table><thead><tr><th>工程</th><th>作業時間</th><th>手待ち時間</th></tr></thead><tbody><tr><td>第1工程</td><td>8秒</td><td>2秒</td></tr><tr><td>第2工程</td><td>9秒</td><td>1秒</td></tr><tr><td>第3工程</td><td>7秒</td><td>3秒</td></tr><tr><td>第4工程</td><td>6秒</td><td>4秒</td></tr><tr><td>合計</td><td>30秒</td><td>10秒</td></tr></tbody></table>
+          <p>　4工程の利用可能時間は合計40秒であり、そのうち30秒が作業に使われています。残りの10秒は工程ごとの手待ち時間に相当します。</p>
+          <h2>編成効率の見方</h2>
+          <p>　この例では編成効率は75％です。残りの25％が、工程間の作業時間の差などによって生じる時間的な余裕です。ただし、手待ち時間がすべて無駄とは限らず、品質確認や安全上必要な時間が含まれる場合もあります。</p>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">03</span>ラインバランシング</h1><p class="lead">工程ごとの作業負荷をできるだけ均等にします</p></header>
+        <section class="article-section">
+
+          <h2>ラインバランシングとは</h2>
+          <p>　ラインバランシングは、生産ラインの各工程に作業を適切に配分し、工程間の負荷の偏りを小さくする取り組みです。作業時間の長い工程に負荷が集中すると、その工程がボトルネックとなり、ライン全体の生産量を制約します。</p>
+          <h2>作業の配分を見直す</h2>
+          <p>　例えば、ある工程の作業時間がサイクルタイムに近い一方、別の工程に大きな手待ち時間がある場合、作業を分割して移すことができないか検討します。ただし、作業には順序関係や設備・技能上の制約があるため、単純に時間だけで再配分できるわけではありません。</p>
+          <table><thead><tr><th>確認事項</th><th>内容</th></tr></thead><tbody><tr><td>作業時間</td><td>工程ごとの負荷に偏りがないか</td></tr><tr><td>作業順序</td><td>先行作業・後続作業の関係を守れるか</td></tr><tr><td>設備制約</td><td>特定の設備や場所が必要な作業か</td></tr><tr><td>技能・安全</td><td>担当者の技能や安全条件を満たせるか</td></tr></tbody></table>
+          <div class="concept-box"><strong>ポイント</strong><br>編成効率を高めるには、作業時間の合計を減らすだけでなく、工程間の負荷の偏りを調整することが重要です。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">04</span>編成効率を高める方法と注意点</h1><p class="lead">数値だけでなく品質や安全も考慮します</p></header>
+        <section class="article-section">
+
+          <h2>改善の方法</h2>
+          <p>　編成効率を高めるには、まず工程ごとの作業内容と時間を測定し、負荷の偏りを把握します。そのうえで、作業の分割・統合、配置の変更、作業手順の標準化、治具や設備の改善などを検討します。</p>
+          <ul>
+            <li>作業時間を測定し、工程ごとの負荷を可視化する</li>
+            <li>作業順序や設備制約を踏まえて、作業を再配分する</li>
+            <li>標準作業や治具の改善によって、作業時間のばらつきを抑える</li>
+            <li>改善後も実績を確認し、必要に応じて再調整する</li>
+          </ul>
+          <h2>編成効率が高ければよいとは限らない</h2>
+          <p>　編成効率を高めることだけを優先すると、作業者の負担が過度に大きくなったり、工程間の余裕がなくなって小さな遅れがライン全体に波及したりする可能性があります。品質、安全性、設備の安定稼働、需要変動への対応力も合わせて評価する必要があります。</p>
+          <h2>まとめ</h2>
+          <p>　編成効率は、ラインの作業時間がどの程度有効に配分されているかを示す指標です。ラインバランシングによって工程間の負荷を調整し、効率と現場の安定性を両立させることが大切です。</p>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+      </article>
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">06</span>参考資料</h1><p class="lead"></p></header>
+        <section class="article-section">
+          <h2>参考資料</h2>
+          <ul class="source-list">
+            <li>経済産業省「ものづくり白書」— 製造業の生産性向上や現場改善に関する背景情報。<a href="https://www.meti.go.jp/report/whitepaper/mono/" target="_blank" rel="noopener">ものづくり白書</a></li>
+            <li>日本能率協会コンサルティング（JMAC）— 生産ラインの改善や生産管理に関する参考情報。<a href="https://www.jmac.co.jp/" target="_blank" rel="noopener">JMAC</a></li>
+            <li>トヨタ自動車「トヨタ生産方式」— 生産の流れ、標準作業、ムダの低減に関する参考。<a href="https://global.toyota/jp/company/vision-and-philosophy/production-system/" target="_blank" rel="noopener">トヨタ生産方式</a></li>
+          </ul>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+      </article>
+    </main>
+  </body>
+</html>
