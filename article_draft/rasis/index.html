@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RASIS | Business Post</title>
+    <link rel="stylesheet" href="../../css/post.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+      .concept-box{margin:4mm 0;padding:4mm 5mm;border-left:4px solid #48e0dc;background:#f2f6f9;border-radius:0 8px 8px 0;line-height:1.8}
+      .term-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4mm 0}
+      .term-card{padding:3mm;border:1px solid #d7dee6;border-radius:9px;background:#fff}
+      .term-card strong{display:block;color:#244d70;margin-bottom:1mm}
+      .term-card p{margin:0;font-size:9pt;line-height:1.65}
+      .data-note{margin:3mm 0;padding:3mm 4mm;background:#f8fafc;border:1px solid #d7dee6;border-radius:8px;font-size:9pt;line-height:1.75}
+      .source-list li{overflow-wrap:anywhere;margin-bottom:2mm}
+      table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:9pt}
+      th,td{border:1px solid #cbd5e1;padding:2.5mm;text-align:left;vertical-align:top}
+      th{background:#eef3f7}
+      @media(max-width:600px){.term-grid{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <main class="book">
+      <article class="page cover-page">
+        <header class="cover-header">
+          <p class="cover-label">BUSINESS POST</p><div class="cover-line"></div>
+          <h1>RASIS</h1>
+          <p class="cover-title">コンピュータシステムの品質を評価する5つの観点</p>
+          <p class="cover-description">信頼性・可用性・保守性・保全性・安全性。システムを安心して使い続けるための評価軸を解説します。</p>
+          <div class="cover-bottom"><span>BUSINESS POST BY KOZ</span><span>Last update: 2027/01/01</span></div>
+        </header>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">01</span>RASISとは</h1><p class="lead">システムの品質を5つの観点から捉えます</p></header>
+        <section class="article-section">
+          <h2>RASISの意味</h2>
+          <p>　RASIS（レイシス）は、コンピュータシステムの品質や信頼性を評価するための代表的な考え方です。5つの英単語の頭文字を組み合わせた名称であり、システムが安定して動作し、必要なときに利用でき、問題が起きた際にも適切に対応できるかなどを確認します。</p>
+          <table>
+            <thead><tr><th>略称</th><th>英語</th><th>日本語</th><th>着目する点</th></tr></thead>
+            <tbody>
+              <tr><td>R</td><td>Reliability</td><td>信頼性</td><td>故障せずに動作し続けるか</td></tr>
+              <tr><td>A</td><td>Availability</td><td>可用性</td><td>必要なときに利用できるか</td></tr>
+              <tr><td>S</td><td>Serviceability</td><td>保守性</td><td>保守や復旧を容易に行えるか</td></tr>
+              <tr><td>I</td><td>Integrity</td><td>保全性</td><td>データや処理の正確性を保てるか</td></tr>
+              <tr><td>S</td><td>Security</td><td>安全性</td><td>不正利用や脅威から守れるか</td></tr>
+            </tbody>
+          </table>
+          <h2>5つの観点は何が違うのか</h2>
+          <p>　例えば、企業の受発注システムを考えてみましょう。故障しにくいことは信頼性、注文が必要なときに使えることは可用性、障害から早く復旧できることは保守性に関係します。注文データが正確に保たれることは保全性、不正アクセスからシステムを守ることは安全性に関係します。</p>
+          <div class="concept-box"><strong>ポイント</strong><br>RASISは、単に「システムが動くか」だけでなく、動作の安定性、利用可能性、復旧のしやすさ、データの正確性、脅威への耐性を幅広く評価する考え方です。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>01</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">02</span>信頼性と可用性</h1><p class="lead">故障しにくさと、必要なときに使えることは別の観点です</p></header>
+        <section class="article-section">
+          <h2>① Reliability：信頼性</h2>
+          <p>　信頼性は、システムや機器が故障せず、要求された機能を一定期間にわたって正常に実行できる度合いです。故障の発生頻度や、故障するまでの時間などを使って評価します。</p>
+          <p>　信頼性を表す代表的な指標に、MTBF（Mean Time Between Failures：平均故障間隔）があります。修理して再び利用するシステムについて、故障と故障の間の平均稼働時間を示します。</p>
+          <div class="data-note"><strong>MTBFの考え方</strong><br>MTBF ＝ 総稼働時間 ÷ 故障回数<br>MTBFが長いほど、平均的に故障の間隔が長いことを表します。</div>
+          <h2>② Availability：可用性</h2>
+          <p>　可用性は、システムが必要なときに利用できる度合いです。故障しにくいことだけでなく、障害が発生した場合にどれだけ早く復旧できるかも影響します。</p>
+          <p>　可用性を表す代表的な指標が稼働率です。修理を伴うシステムでは、MTBFとMTTRを用いて定常的な稼働率を概算できます。</p>
+          <div class="data-note"><strong>稼働率の計算</strong><br>稼働率 ＝ MTBF ÷（MTBF ＋ MTTR）</div>
+          <p>　例えば、MTBFが90時間、MTTRが10時間の場合、稼働率は90÷（90＋10）＝0.9となり、90％です。</p>
+          <h2>信頼性と可用性の違い</h2>
+          <p>　故障が少なくても、一度故障すると復旧に長い時間がかかるシステムは、利用できない時間が長くなる可能性があります。反対に、故障が発生しても短時間で復旧できれば、可用性を高く保てます。</p>
+          <div class="concept-box"><strong>整理</strong><br>信頼性は「故障しにくさ」、可用性は「使いたいときに使える度合い」です。両者は関係していますが、同じ意味ではありません。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>02</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">03</span>保守性</h1><p class="lead">故障の予防や、障害発生後の復旧のしやすさを評価します</p></header>
+        <section class="article-section">
+          <h2>③ Serviceability：保守性</h2>
+          <p>　保守性は、システムに障害が発生した際の修理や復旧、定期的な点検、変更などを、どれだけ容易かつ効率的に行えるかを表します。保守に必要な時間や作業のしやすさなどが評価の対象です。</p>
+          <p>　例えば、障害の発生箇所をすぐに特定できるログが整備されている、部品を交換しやすい構造になっている、ソフトウェアの更新手順が標準化されている、といった仕組みは保守性を高めます。</p>
+          <h2>MTTR：平均修理時間</h2>
+          <p>　MTTR（Mean Time To Repair：平均修理時間）は、故障が発生してから修理・復旧するまでにかかる時間の平均を表す指標です。一般にMTTRが短いほど、障害から早く復旧できることを意味します。</p>
+          <div class="data-note"><strong>MTTRの考え方</strong><br>MTTR ＝ 修理・復旧に要した時間の合計 ÷ 修理回数</div>
+          <h2>保守性を高める取り組み</h2>
+          <div class="term-grid">
+            <div class="term-card"><strong>障害の検知</strong><p>監視やアラートによって、異常を早期に把握します。</p></div>
+            <div class="term-card"><strong>原因の特定</strong><p>ログや監視データを活用し、原因調査を容易にします。</p></div>
+            <div class="term-card"><strong>交換・修理</strong><p>部品やモジュールを交換しやすい構成にします。</p></div>
+            <div class="term-card"><strong>手順の整備</strong><p>復旧手順や変更管理を標準化し、作業のばらつきを抑えます。</p></div>
+          </div>
+          <p>　保守性を高めることは、復旧時間の短縮につながり、結果として可用性の向上にも役立ちます。ただし、保守性そのものは、復旧や保守を行いやすいかという観点です。</p>
+          <div class="concept-box"><strong>ポイント</strong><br>MTTRは保守性や復旧の状況を評価する際に使われる指標です。MTTRが短くなると、一般に稼働率の向上にもつながります。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>03</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">04</span>保全性と安全性</h1><p class="lead">データの正確性と、脅威からの保護を確認します</p></header>
+        <section class="article-section">
+          <h2>④ Integrity：保全性</h2>
+          <p>　保全性は、データやシステムの状態が正確で、一貫性を保っている度合いです。誤った変更や不整合によって、情報の正確性が損なわれないことが重要です。</p>
+          <p>　例えば、受注データの金額が処理の途中で変わらないこと、データベースの更新が途中で失敗して不整合を起こさないこと、権限のない利用者によって情報が改ざんされないことなどが関係します。</p>
+          <p>　保全性を確保するには、入力値の検証、アクセス制御、変更履歴の記録、バックアップ、データベースのトランザクション管理などが役立ちます。</p>
+          <h2>⑤ Security：安全性</h2>
+          <p>　安全性は、システムや情報を、故意または偶発的な脅威から保護する度合いです。不正アクセス、情報漏えい、改ざん、破壊、サービス妨害などへの対策が含まれます。</p>
+          <p>　例えば、利用者認証やアクセス権限の設定、通信の暗号化、脆弱性への対応、ログの監視、マルウェア対策などによって安全性を高めます。</p>
+          <h2>保全性と安全性の関係</h2>
+          <p>　保全性は、データや処理が正確で一貫していることに着目します。安全性は、情報やシステムを脅威から守ることに着目します。不正アクセス対策は安全性を高めると同時に、データの改ざんを防ぐことで保全性にも貢献します。</p>
+          <div class="concept-box"><strong>混同に注意</strong><br>保全性は「情報や処理の正確性・一貫性」、安全性は「脅威や不正な行為からの保護」です。関連する場面はありますが、評価する観点は異なります。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>04</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1><span class="chapter-number">05</span>RASISを使った評価</h1><p class="lead">5つの観点を組み合わせて、システムの品質を確認します</p></header>
+        <section class="article-section">
+          <h2>指標を使って評価する</h2>
+          <p>　RASISの各観点は、システムの目的や利用環境に応じて、具体的な指標や確認項目に落とし込んで評価します。すべての観点を一つの数値だけで判断することはできません。</p>
+          <table>
+            <thead><tr><th>観点</th><th>評価の例</th><th>確認する内容</th></tr></thead>
+            <tbody>
+              <tr><td>信頼性</td><td>MTBF、故障率</td><td>故障の頻度や発生間隔</td></tr>
+              <tr><td>可用性</td><td>稼働率、停止時間</td><td>必要なときに利用できるか</td></tr>
+              <tr><td>保守性</td><td>MTTR、復旧時間</td><td>障害対応や保守の容易さ</td></tr>
+              <tr><td>保全性</td><td>データ検証、整合性確認</td><td>情報の正確性や一貫性</td></tr>
+              <tr><td>安全性</td><td>脆弱性、アクセス制御の評価</td><td>脅威や不正利用への耐性</td></tr>
+            </tbody>
+          </table>
+          <h2>システムの目的に合わせる</h2>
+          <p>　例えば、オンライン決済システムでは、停止せずに利用できる可用性に加え、取引データの保全性や不正利用を防ぐ安全性が重要です。一方、研究用の計算システムでは、計算結果の正確性や処理の信頼性が特に重視される場合があります。</p>
+          <p>　このように、RASISの5つの観点は、どれか一つだけを高めればよいというものではありません。システムの用途や業務上の重要性を踏まえて、必要な品質水準を決めることが大切です。</p>
+          <div class="concept-box"><strong>まとめ</strong><br>RASISは、信頼性・可用性・保守性・保全性・安全性の5つの観点からシステム品質を捉える考え方です。MTBFやMTTR、稼働率などの指標も活用し、目的に合った評価を行います。</div>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>05</span></footer>
+      </article>
+
+      <article class="page">
+        <header class="page-header"><h1>参考資料</h1></header>
+        <section class="article-section">
+          <h2>参考資料</h2>
+          <ul class="source-list">
+            <li>独立行政法人情報処理推進機構（IPA）「システムの信頼性・可用性に関する資料」— システムの信頼性や稼働率を考える際の参考。<a href="https://www.ipa.go.jp/" target="_blank" rel="noopener">IPA</a></li>
+            <li>日本産業標準調査会「JIS規格検索」— 信頼性、保全性、可用性などに関する用語・規格の確認。<a href="https://www.jisc.go.jp/app/jis/general/GnrJISSearch.html" target="_blank" rel="noopener">JISC</a></li>
+            <li>総務省「情報通信白書」— 情報通信システムの安定運用や情報セキュリティに関する背景情報。<a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/" target="_blank" rel="noopener">総務省</a></li>
+          </ul>
+        </section>
+        <footer class="page-footer"><span>BUSINESS POST BY KOZ</span><span>06</span></footer>
+      </article>
+    </main>
+  </body>
+</html>
