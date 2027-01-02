@@ -91,6 +91,123 @@
   },
   {
     "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "cybersecurity-jp.com",
+    "identifier": null,
+    "title": "AIモデル窃取とは？Gemini流出に学ぶ手口と企業の対策 - サイバーセキュリティ.com",
+    "url": "https://cybersecurity-jp.com/column/121860"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "不正アクセス",
+    "title": "佐川急便に 不正アクセス 山形県の百歳祝い品配送先などの情報が漏洩か - ライブドアニュース",
+    "url": "https://news.livedoor.com/article/detail/33205891/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "不正アクセス",
+    "title": "米沢市の県の施設 システムに 不正アクセス で個人情報漏えいのおそれ（山形） - TBS NEWS DIG",
+    "url": "https://newsdig.tbs.co.jp/articles/tuy/3192790"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "不正アクセス",
+    "title": "佐川急便サイトに 不正アクセス 山形県の百歳祝い品配送先などの情報が漏えいのおそれ",
+    "url": "https://news.livedoor.com/topics/detail/33205891/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "不正アクセス",
+    "title": "AIボイスレコーダーの「PLAUD」に 不正アクセス 一部録音データなどに | チバテレ＋プラス",
+    "url": "https://www.chiba-tv.com/plus/detail/2027012377095"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "AIボイスレコーダーの「PLAUD」に 不正アクセス 一部録音データなどに | au Webポータル",
+    "url": "https://article.auone.jp/906c8233-68d3-4cbd-b75f-2edb251bb6ec"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "newsdig.tbs.co.jp",
+    "identifier": "情報漏えい",
+    "title": "佐川急便サイトに不正アクセス 山形県の百歳祝い品配送先などの 情報 が 漏えい のおそれ",
+    "url": "https://newsdig.tbs.co.jp/articles/tuy/3192797?display=1"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "remio.ai",
+    "identifier": "システム障害",
+    "title": "Orlando Health、サイバー攻撃後にEpicの中核 システム へのアクセスを復旧 - remio AI",
+    "url": "https://www.remio.ai/ja/articles/orlando-health-cyberattack-epic-access-returns"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "news.yahoo.co.jp",
+    "identifier": "情報漏えい",
+    "title": "米沢市の県の施設 システムに不正アクセスで個人 情報漏えい のおそれ（山形）",
+    "url": "https://news.yahoo.co.jp/articles/d33b1de5c664ad01964c0e458dbbc751f16531e2"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "finance.biggo.jp",
+    "identifier": "サイバー攻撃",
+    "title": "AIハッキングで米40州に被害…Virginia州まで5州が非常事態宣言 - BigGo ファイナンス",
+    "url": "https://finance.biggo.jp/news/80503687-d378-48ec-a84d-23af96554205"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "remio.ai",
+    "identifier": "サイバー攻撃",
+    "title": "バージニア州、行政機関への サイバー攻撃 で非常事態を宣言 - remio AI",
+    "url": "https://www.remio.ai/ja/articles/virginia-cyber-emergency-follows-agency-attacks"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "digital.kentsu.co.jp",
+    "identifier": "ランサムウェア",
+    "title": "建設業でも広がる被害 サイバー対策が経営課題に | 建通新聞 電子版",
+    "url": "https://digital.kentsu.co.jp/articles/artcl_rglr/01M8843RRZHT4CYNDDX6RFX6B5"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "remio.ai",
+    "identifier": "情報漏えい",
+    "title": "Chemist Warehouseで顧客 情報流出 ウェブサイトを停止 - remio AI",
+    "url": "https://www.remio.ai/ja/articles/chemist-warehouse-data-breach-takes-website-offline"
+  },
+  {
+    "source": "Web",
     "date": "2027-01-01",
     "time": null,
     "organization": "crystal-method.com",
