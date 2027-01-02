@@ -1,6 +1,96 @@
 [
   {
     "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "t.co",
+    "identifier": "ランサムウェア",
+    "title": "2027年1月 セキュリティインシデントまとめ - Think Twice - t.co / X",
+    "url": "https://t.co/lZF6apGYzr"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "なえなの、２年間続く非通知電話と 不正アクセス を告白！ - au Webポータル",
+    "url": "https://article.auone.jp/4f8d99ac-4543-4929-af59-43eeb87bb3b7"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "innovatopia.jp",
+    "identifier": "不正アクセス",
+    "title": "Zapier・Foxit・Datadogに 不正アクセス 預けた鍵を確かめる - innovaTopia",
+    "url": "https://innovatopia.jp/cyber-security/cyber-security-news/127148/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "japan.zdnet.com",
+    "identifier": "情報漏えい",
+    "title": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 - ZDNET Japan",
+    "url": "https://japan.zdnet.com/article/35257201/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "japan.cnet.com",
+    "identifier": "不正アクセス",
+    "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに 不正アクセス を確認 - CNET Japan",
+    "url": "https://japan.cnet.com/article/35257204/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "innovatopia.jp",
+    "identifier": "不正アクセス",
+    "title": "録音AIのPlaudに 不正アクセス 録音・文字起こし・要約も対象に - innovaTopia",
+    "url": "https://innovatopia.jp/ai/ai-news/127141/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "chiba-tv.com",
+    "identifier": "不正アクセス",
+    "title": "なえなの、２年間続く非通知電話と 不正アクセス を告白！ - 千葉テレビ",
+    "url": "https://www.chiba-tv.com/plus/detail/2027012375037"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "business.nikkei.com",
+    "identifier": "サイバー攻撃",
+    "title": "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 - 日経ビジネス",
+    "url": "https://business.nikkei.com/atcl/gen/19/00971/122300005/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "atpress.ne.jp",
+    "identifier": "サイバー攻撃",
+    "title": "電子防御・ 攻撃 システムの世界市場（2026年～2032年）、市場規模（電子支援 - アットプレス",
+    "url": "https://www.atpress.ne.jp/news/7790908"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "news.infoseek.co.jp",
+    "identifier": "情報漏えい",
+    "title": "サイバー攻撃、２０２６年に 流出 した個人 情報 は７億６７９４万件、前年の２３倍…４割は１０月 ...",
+    "url": "https://news.infoseek.co.jp/article/yomiuri_20270101_gyt1t00017/"
+  },
+  {
+    "source": "Web",
     "date": "2027-01-01",
     "time": null,
     "organization": "crystal-method.com",
