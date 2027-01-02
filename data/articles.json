@@ -208,6 +208,60 @@
   },
   {
     "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "nikkei.com",
+    "identifier": "不正アクセス",
+    "title": "JAL、第三者によりワンタイムパスワード送信 情報漏洩は否定 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC021P20S7A100C2000000/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "ランサムウェア",
+    "title": "63歳女性の11年前の診療写真まで流出…AIの悪用で企業だけでなく個人にも迫る恐喝の脅威",
+    "url": "https://article.auone.jp/88acfa7e-92a5-4de8-aba1-8b7812817b22"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "47news.jp",
+    "identifier": "情報漏えい",
+    "title": "【速報】米のイラン攻撃受け、官邸に 情報 連絡室設置 - 47NEWS",
+    "url": "https://www.47news.jp/15461410.html"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "webun.jp",
+    "identifier": "不正アクセス",
+    "title": "県利用のシステムで情報漏えい １１３人被害｜北日本新聞webunプラス",
+    "url": "https://webun.jp/articles/-/1157164"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "news.livedoor.com",
+    "identifier": "不正アクセス",
+    "title": "AIレコーダーPlaudに 不正アクセス 録音や要約が流出か - ライブドアニュース - Livedoor",
+    "url": "https://news.livedoor.com/topics/detail/33206439/"
+  },
+  {
+    "source": "Web",
+    "date": "2027-01-02",
+    "time": null,
+    "organization": "article.auone.jp",
+    "identifier": "不正アクセス",
+    "title": "AIボイスレコーダーのPlaudに 不正アクセス 、録音データ・文字起こし・AI要約が流出か",
+    "url": "https://article.auone.jp/d87a85b6-ad5f-4a98-baa7-f09357580fe6"
+  },
+  {
+    "source": "Web",
     "date": "2027-01-01",
     "time": null,
     "organization": "crystal-method.com",
